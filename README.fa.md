@@ -69,7 +69,27 @@
 | آیدی گیت‌هاب توی اسم همه‌ی کانفیگ‌ها | `GITHUB_ID` در `scripts/geo.py` |
 | منبع نودها | `sources.txt` (هر خط یک URL) |
 | variantهای منتشرشده | `scripts/transform.py` |
+| تعداد ریلیزهای نگه‌داشته‌شده | عدد `14` در مرحله‌ی `Prune old releases` فایل `build.yml` |
 | سرویس‌های GEO | `scripts/geoscan.py` |
+
+## ریلیزها
+
+هر build منتشرشده یک [ریلیز](https://github.com/AmirVoid12/Free-Configs/releases) هم می‌شه، با ورژن تاریخی (`v2026.12.04` و برای build دوم همون روز `v2026.12.04.2`). هر ریلیز یک فایل برای هر کشور و فهرست‌های کامل رو داره:
+
+| فایل | چیه |
+| --- | --- |
+| `US.txt`، `DE.txt`، ... | اشتراک هر کشور |
+| `configs.txt` / `configs_base64.txt` | همه‌ی کشورها با هم |
+| `index.json` | کشورها، تعدادها و لینک‌ها |
+
+لینک‌های زیر هیچ‌وقت عوض نمی‌شن و همیشه آخرین ریلیز رو می‌دن:
+
+```
+https://github.com/AmirVoid12/Free-Configs/releases/latest/download/US.txt
+https://github.com/AmirVoid12/Free-Configs/releases/latest/download/configs.txt
+```
+
+۱۴ ریلیز آخر نگه داشته می‌شن و قدیمی‌ترها خودکار پاک می‌شن. اگه یک build چیزی رو تغییر نده، ریلیز جدیدی ساخته نمی‌شه.
 
 ## اجرا روی سیستم خودت
 

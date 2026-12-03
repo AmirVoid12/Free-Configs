@@ -43,7 +43,6 @@ from __future__ import annotations
 import http.client
 import json
 import os
-import re
 import socket
 import threading
 import statistics

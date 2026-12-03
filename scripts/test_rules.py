@@ -9,7 +9,6 @@ test named after it, plus parser edge cases and end-to-end properties.
 from __future__ import annotations
 
 import base64
-import collections
 import contextlib
 import http.client
 import io
@@ -1526,8 +1525,6 @@ for node in grpc:
 # everything else rests on: a node must only be able to pass by carrying real
 # traffic through its own outbound.
 
-import healthcheck  # noqa: E402
-
 batch = [n for spec in ({}, {"host": "b.example"}, {"host": "c.example"}) for n in one(**{**BASE, **spec})]
 batch_ports = healthcheck._placeholder_ports(len(batch))
 config = healthcheck._build_config(batch, batch_ports)
@@ -2756,7 +2753,7 @@ try:
         with open(os.path.join(staging_, "configs_base64.txt"), encoding="ascii") as fh:
             check(base64.b64decode(fh.read()).decode("utf-8") == main_text,
                   "countries e2e: the base64 file decodes to configs.txt")
-        for readme, lang in (("README.md", "en"), ("README.fa.md", "fa")):
+        for readme in ("README.md", "README.fa.md"):
             with open(os.path.join(staging_, readme), encoding="utf-8") as fh:
                 check(geo.country_url("US") in fh.read(),
                       f"countries e2e: {readme} got its country table")
@@ -2867,6 +2864,67 @@ try:
 finally:
     healthcheck._ask = _real_ask
     healthcheck._ip_countries.clear()
+
+# --- releases ------------------------------------------------------------------
+import datetime  # noqa: E402
+import release  # noqa: E402
+
+_day = datetime.date(2026, 12, 4)
+check(release.next_version([], _day) == "v2026.12.04", "release: the version is the date")
+check(release.next_version(["v2026.12.03"], _day) == "v2026.12.04", "release: another day's tag does not matter")
+check(release.next_version(["v2026.12.04"], _day) == "v2026.12.04.2", "release: a second one that day gets .2")
+check(release.next_version(["v2026.12.04", "v2026.12.04.2", "v2026.12.04.3"], _day) == "v2026.12.04.4",
+      "release: and the next free number after that")
+check(release.is_release_tag("v2026.12.04.2") and not release.is_release_tag("v1.0")
+      and not release.is_release_tag("latest"), "release: only date tags count")
+check(release.asset_url("US.txt") == f"https://github.com/{geo.REPO}/releases/latest/download/US.txt",
+      "release: asset links point at the newest release")
+
+_index = {"total_configs": 6, "countries": [
+    {"code": "US", "name": "United States", "nodes": 2, "configs": 4, "url": "u"},
+    {"code": "DE", "name": "Germany", "nodes": 1, "configs": 2, "url": "d"},
+    {"code": geo.UNKNOWN, "name": "Unknown", "nodes": 3, "configs": 6, "url": None}]}
+_notes = release.render_notes(_index, "v2026.12.04")
+check("v2026.12.04" in _notes and release.asset_url("US.txt") in _notes and release.asset_url("DE.txt") in _notes,
+      "release notes: version and every country link")
+check("Unknown" not in _notes.split("---")[0].split("(`ZZ`)")[0] and "ZZ" not in _notes,
+      "release notes: Unknown has no link")
+check("ایالات متحده" in _notes and "United States" in _notes, "release notes: English and Persian")
+check(release.render_notes({}, "v1").count("| - | - | - |") == 2, "release notes: an empty index still renders")
+
+_root = tempfile.mkdtemp(prefix="free-configs-rel-")
+try:
+    check_raised = False
+    try:
+        release.stage(_root, os.path.join(_root, "release"))
+    except FileNotFoundError:
+        check_raised = True
+    check(check_raised, "release: no countries/ means no release")
+    os.makedirs(os.path.join(_root, "countries"))
+    for _name in ("US.txt", "DE.txt", "notes.txt", "us.txt"):
+        open(os.path.join(_root, "countries", _name), "w").write("x")
+    open(os.path.join(_root, "countries", "index.json"), "w").write("{}")
+    open(os.path.join(_root, "configs.txt"), "w").write("x")
+    _names = release.stage(_root, os.path.join(_root, "release"))
+    check(_names == ["DE.txt", "US.txt", "configs.txt", "index.json"]
+          and sorted(os.listdir(os.path.join(_root, "release"))) == sorted(_names),
+          "release: stages country files, configs and the index, nothing else")
+    os.remove(os.path.join(_root, "countries", "US.txt"))
+    os.remove(os.path.join(_root, "countries", "DE.txt"))
+    _raised = False
+    try:
+        release.stage(_root, os.path.join(_root, "release"))
+    except FileNotFoundError:
+        _raised = True
+    check(_raised, "release: an index without any country file is not released")
+finally:
+    shutil.rmtree(_root, ignore_errors=True)
+
+_wf = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".github", "workflows", "build.yml"),
+           encoding="utf-8").read()
+check("gh release create" in _wf and "steps.commit.outputs.committed == 'true'" in _wf
+      and "--notes-file release-notes.md" in _wf, "workflow: publishes a release only after a real commit")
+check("countries/index.json" in _wf, "workflow: fails loudly when countries/ was not written")
 
 # --- report ----------------------------------------------------------------
 

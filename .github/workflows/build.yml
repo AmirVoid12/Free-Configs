@@ -98,9 +98,20 @@ jobs:
         run: python scripts/build.py
 
       - name: Commit and push
+        id: commit
         run: |
           set -euo pipefail
-          outputs=(configs.txt configs_base64.txt countries README.md README.fa.md)
+          echo "committed=false" >> "$GITHUB_OUTPUT"
+          # Only paths that exist: "git add" on a missing path is fatal, and a
+          # build that wrote no countries/ must fail loudly below, not here.
+          outputs=()
+          for path in configs.txt configs_base64.txt countries README.md README.fa.md; do
+            if [ -e "$path" ]; then outputs+=("$path"); fi
+          done
+          if [ ! -f countries/index.json ]; then
+            echo "::error::build.py did not write countries/index.json" >&2
+            exit 1
+          fi
           if [ -z "$(git status --porcelain -- "${outputs[@]}")" ]; then
             echo "configs unchanged; nothing to commit."
             exit 0
@@ -119,6 +130,7 @@ jobs:
             # Explicit refspec: does not rely on the checkout having configured
             # an upstream for the local branch.
             if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              echo "committed=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
             echo "push failed (attempt ${attempt}); rebasing onto origin"
@@ -127,3 +139,41 @@ jobs:
           done
           echo "could not push after 3 attempts" >&2
           exit 1
+
+      # A release per published build: one asset per country (US.txt, DE.txt,
+      # ...) plus configs.txt, configs_base64.txt and index.json. The version
+      # is the date and is worked out by scripts/release.py; the links
+      #   https://github.com/<repo>/releases/latest/download/<asset>
+      # never change. Skipped when the build changed nothing.
+      - name: Package release
+        id: package
+        if: steps.commit.outputs.committed == 'true'
+        run: python scripts/release.py
+
+      - name: Publish release
+        if: steps.commit.outputs.committed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ steps.package.outputs.version }}
+        run: |
+          set -euo pipefail
+          gh release create "$VERSION" release/* \
+            --repo "$GITHUB_REPOSITORY" \
+            --target "$(git rev-parse HEAD)" \
+            --title "Free-Configs $VERSION" \
+            --notes-file release-notes.md \
+            --latest
+
+      # Keep the newest 14 releases (and drop their tags); a new one is made
+      # every day, and nobody needs last month's dead nodes.
+      - name: Prune old releases
+        if: steps.commit.outputs.committed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh release list --repo "$GITHUB_REPOSITORY" --limit 200 --json tagName,createdAt \
+            --jq 'sort_by(.createdAt) | reverse | .[14:] | .[].tagName' |
+          while read -r tag; do
+            [ -n "$tag" ] && gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag
+          done || true
