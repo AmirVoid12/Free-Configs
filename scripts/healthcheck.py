@@ -43,7 +43,9 @@ from __future__ import annotations
 import http.client
 import json
 import os
+import re
 import socket
+import threading
 import statistics
 import subprocess
 import tempfile
@@ -51,6 +53,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from typing import NamedTuple
 
+import geoscan
 import transform
 from nodes import Node
 
@@ -588,3 +591,141 @@ def check(
     for index in ordered:
         accepted[index].latency_ms = round(statistics.median(latencies[index]))
     return [accepted[i] for i in ordered]
+
+
+# -- exit country -----------------------------------------------------------
+#
+# Where a node *exits* is not where its address is: every node here is pointed
+# at the same Cloudflare address, so geolocating the address says the same
+# thing about all of them. The only honest answer comes from asking the
+# internet "where am I coming from" through the node itself -- the idea behind
+# the probe in the Scanner project, which asks ip-api.
+#
+# No single database is right about every IP, so several independent services
+# are asked and must agree (see geoscan.py for the providers and the vote).
+# Nodes that share an exit IP share the answer, which also keeps the load on
+# the free APIs low.
+
+GEO_TIMEOUT = 8.0          # seconds per request
+GEO_MAX_ASKS = len({p.name for p in geoscan.PROVIDERS})   # every provider once, at most
+parse_trace = geoscan.parse_trace
+
+_ip_countries: dict[str, str] = {}
+_ip_lock = threading.Lock()
+
+
+def _ask(port: int, provider: geoscan.Provider) -> tuple[str, str]:
+    """One provider's ``(ip, country)`` as seen through the node on ``port``."""
+    connection = http.client.HTTPSConnection("127.0.0.1", port, timeout=GEO_TIMEOUT)
+    try:
+        connection.set_tunnel(provider.host, 443)
+        connection.request(
+            "GET", provider.path,
+            headers={"User-Agent": USER_AGENT, "Accept": "*/*", "Connection": "close"},
+        )
+        response = connection.getresponse()
+        body = response.read(16384).decode("utf-8", "replace")
+        return provider.parse(body) if response.status == 200 else ("", "")
+    except Exception:
+        return "", ""
+    finally:
+        try:
+            connection.close()
+        except Exception:
+            pass
+
+
+def _probe_country(job: tuple[int, int]) -> tuple[str, str]:
+    """``(ip, country)`` for the node on a port: ask providers, in an order
+    that differs per node, until two agree or GEO_MAX_ASKS are used up."""
+    port, offset = job
+    answers: dict[str, str] = {}
+    exit_ip = ""
+    asked = 0
+    for provider in geoscan.rotated(offset):
+        if asked >= GEO_MAX_ASKS:
+            break
+        if provider.name in answers:
+            continue          # a fallback hostname for a provider already heard
+        asked += 1
+        ip, country = _ask(port, provider)
+        if not country:
+            # A failed provider may still have a fallback hostname later in the
+            # list; do not count the miss against the budget twice.
+            continue
+        answers[provider.name] = country
+        exit_ip = exit_ip or ip
+        with _ip_lock:
+            known = _ip_countries.get(ip)
+        if known and ip:
+            return ip, known
+        if geoscan.decide(answers):
+            break
+    country = geoscan.best_effort(answers)
+    if country and exit_ip and geoscan.decide(answers):
+        with _ip_lock:
+            _ip_countries[exit_ip] = country
+    return (exit_ip, country) if country else ("", "")
+
+
+def _locate_batch(xray: str, batch: list[Node], directory: str, label: str) -> list[tuple[str, str]]:
+    """Exit ``(ip, country)`` for each node of ``batch``, in order; ``("", "")``
+    where it could not be told. One Xray process serves the whole batch, as in
+    the health check."""
+    unknown = [("", "")] * len(batch)
+    try:
+        ports = reserve_ports(len(batch))
+    except (OSError, HealthCheckError) as error:
+        print(f"  ! {label}: could not reserve {len(batch)} ports ({error})")
+        return unknown
+    config = _build_config(batch, ports)
+    config_path = _write_config(config, directory, f"{label}.json")
+    log_path = os.path.join(directory, f"{label}.log")
+
+    with open(log_path, "wb") as log_handle:
+        process = subprocess.Popen(
+            [xray, "run", "-c", config_path],
+            stdin=subprocess.DEVNULL,
+            stdout=log_handle,
+            stderr=subprocess.STDOUT,
+        )
+        try:
+            deadline = time.monotonic() + STARTUP_TIMEOUT
+            if not _wait_until_listening([ports[0], ports[-1]], deadline, process):
+                print(f"  ! {label}: Xray did not start (exit={process.poll()})")
+                print(_log_tail(log_path))
+                return unknown
+            with ThreadPoolExecutor(max_workers=PROBE_WORKERS) as pool:
+                return list(pool.map(_probe_country, [(p, i) for i, p in enumerate(ports)]))
+        finally:
+            process.terminate()
+            try:
+                process.wait(timeout=SHUTDOWN_TIMEOUT)
+            except subprocess.TimeoutExpired:
+                process.kill()
+                process.wait()
+
+
+def locate(xray: str, nodes: list[Node], stats: dict | None = None) -> dict[int, str]:
+    """Exit country code per node: ``{index into nodes: "US"}``.
+
+    A node whose country could not be determined is simply absent from the
+    result -- it stays published, as "Unknown". This never raises for a probe
+    that fails: the nodes have already proven themselves in :func:`check`, and
+    a geolocation hiccup is no reason to lose them.
+    """
+    counts: dict = stats if stats is not None else {}
+    found: dict[int, str] = {}
+    if not nodes:
+        counts["located"] = 0
+        return found
+
+    with tempfile.TemporaryDirectory(prefix="xray-geo-") as directory:
+        for start in range(0, len(nodes), BATCH_SIZE):
+            batch = nodes[start : start + BATCH_SIZE]
+            results = _locate_batch(xray, batch, directory, f"geo-b{start // BATCH_SIZE}")
+            for offset, (_ip, country) in enumerate(results):
+                if country:
+                    found[start + offset] = country
+    counts["located"] = len(found)
+    return found

@@ -28,6 +28,8 @@ from urllib.parse import quote
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import build  # noqa: E402
+import geo  # noqa: E402
+import healthcheck  # noqa: E402
 import transform  # noqa: E402
 from nodes import Node, parse_line  # noqa: E402
 
@@ -937,7 +939,7 @@ try:
           "endpoints: an IPv6 address is bracketed in the published link")
     check(parse_line(v6.to_link()).address == "2606:4700::1",
           "endpoints: and parses back to the bare address")
-    check(v6.to_outbound("t")["settings"]["vnext"][0]["address"] == "2606:4700::1",
+    check(v6.to_outbound("t")["settings"]["address"] == "2606:4700::1",
           "endpoints: the outbound gets the bare IPv6 address")
     check("@cf.example.net:2096?" in published[3].to_link(),
           "endpoints: a hostname is published as written")
@@ -1422,10 +1424,10 @@ for key in ("type", "security", "host", "path", "sni", "headerType"):
 check(again.extra.get("scy") == "aes-128-gcm", "vmess: the cipher survives a round trip")
 
 outbound = vm.to_outbound("t")
-user = outbound["settings"]["vnext"][0]["users"][0]
+user = outbound["settings"]
 check(outbound["protocol"] == "vmess", "vmess: outbound protocol")
-check(user["alterId"] == 0 and user["security"] == "aes-128-gcm",
-      "vmess: alterId and cipher reach the outbound")
+check(user["id"] == vm.uid and user["security"] == "aes-128-gcm",
+      "vmess: id and cipher reach the outbound")
 check(outbound["streamSettings"]["network"] == "ws", "vmess: net maps to the stream network")
 
 real_include = transform.INCLUDE_VMESS
@@ -1566,10 +1568,8 @@ mixed = batch[:2] + [poisoned] + batch[2:]
 def _stub_accepted(xray, cfg, directory):
     """Stand in for Xray: reject any config containing the poisoned node."""
     for outbound in cfg["outbounds"]:
-        for target in outbound.get("settings", {}).get("vnext", []):
-            for user in target.get("users", []):
-                if user.get("id") == POISON:
-                    return False
+        if outbound.get("settings", {}).get("id") == POISON:
+            return False
     return True
 
 
@@ -2336,10 +2336,10 @@ check(all(
     and all(node.get(key) == value for key, value in variant.params.items())
     for node, variant in zip((parse_line(line) for line in emitted), SHIPPED_VARIANTS)
 ), "finalise: each published line carries its own shipped variant, in order")
-check(all(
-    named(parse_line(line).tag, f"{variant.prefix_name} ok" if variant.prefix_name else "ok")
-    for line, variant in zip(emitted, SHIPPED_VARIANTS)
-), "finalise: each published line is named with its own shipped variant's prefix_name")
+check([parse_line(line).tag for line in emitted] == [
+    geo.clean_name(geo.UNKNOWN, 1, 2, label)
+    for label in geo.variant_labels([v.prefix_name for v in SHIPPED_VARIANTS])
+], "finalise: each published line is named by country, rank, its own variant and the GitHub ID")
 published = parse_line(emitted[0])
 # Byte-exact: each shipped parameter appears in its line exactly as written in
 # VARIANTS_ENCODED -- whatever it is, empty or not.
@@ -2385,9 +2385,9 @@ check(len(emitted) == len(SHIPPED_VARIANTS),
       "dedup: four spellings of one node yield one published node per variant")
 # Names are percent-encoded on the wire, so decode before comparing.
 names = [parse_line(l).tag for l in emitted]
-check(all(named(n, f"{v.prefix_name} FIRST NAME" if v.prefix_name else "FIRST NAME")
-          for n, v in zip(names, SHIPPED_VARIANTS)),
-      "dedup: the surviving copy keeps its source comment in the published name")
+check(names == [geo.clean_name(geo.UNKNOWN, 1, 2, label)
+                for label in geo.variant_labels([v.prefix_name for v in SHIPPED_VARIANTS])],
+      "dedup: the surviving copy is published under a clean name, not its source comment")
 
 # Order-insensitivity at the identity level, independent of the build.
 a = parse_line(f"vless://{UID}@9.9.9.9:443?security=tls&type=ws&host=x.example#one")
@@ -2521,6 +2521,352 @@ finally:
     os.environ.pop("XRAY_BIN", None)
     if _saved_xray_bin is not None:
         os.environ["XRAY_BIN"] = _saved_xray_bin
+
+
+# --- the outbound shape -----------------------------------------------------
+# Xray-core v26.11.30 stopped reading the nested vnext/servers form, and the
+# flat one is accepted back to v26.10.27 -- so the flat one is the only shape
+# emitted. These pin it, because a regression here fails every build at the
+# preflight with "address is not set", on whichever day the newest core drops
+# the old form.
+_flat_vless = parse_line("vless://11111111-1111-1111-1111-111111111111@1.2.3.4:443"
+                         "?security=tls&type=ws&host=h.example&path=/&flow=xtls-rprx-vision#n")
+_o = _flat_vless.to_outbound("t")["settings"]
+check(_o == {"address": "1.2.3.4", "port": 443, "id": "11111111-1111-1111-1111-111111111111",
+             "encryption": "none", "flow": "xtls-rprx-vision"},
+      "outbound: vless is flat -- address, port, id, encryption and flow side by side")
+check("vnext" not in _o, "outbound: vless has no nested vnext")
+_flat_trojan = parse_line("trojan://secret@1.2.3.4:443?security=tls&type=ws&host=h.example&path=/#n")
+check(_flat_trojan.to_outbound("t")["settings"] == {"address": "1.2.3.4", "port": 443, "password": "secret"},
+      "outbound: trojan is flat -- address, port and password, no nested servers")
+check("flow" not in parse_line("vless://u@1.2.3.4:443?security=tls&type=ws&host=h&path=/#n"
+                               ).to_outbound("t")["settings"],
+      "outbound: no flow key when the node has none")
+
+# --- countries, names and country files ------------------------------------
+# The published list is grouped by exit country and every config gets a short,
+# readable name. None of this needs Xray: the pure parts are checked directly,
+# and build.main() is run in-process with the health check and the country
+# probe replaced by stand-ins.
+
+check(geo.flag("US") == "\U0001F1FA\U0001F1F8" and geo.flag("DE") == "\U0001F1E9\U0001F1EA",
+      "geo: a country code becomes its flag")
+check(geo.flag(geo.UNKNOWN) == geo.UNKNOWN_FLAG and geo.flag("nope") == geo.UNKNOWN_FLAG,
+      "geo: an unknown or malformed code gets the neutral flag")
+check(geo.country_name("US") == "United States" and geo.country_name("US", "fa") == "ایالات متحده",
+      "geo: country names in English and Persian")
+check(geo.country_name("QQ") == "QQ" and geo.country_name("QQ", "fa") == "QQ",
+      "geo: a code without a name falls back to the code")
+check([geo.normalise_code(v) for v in ("us", " DE ", "XX", "T1", "", None, "USA", "1A")]
+      == ["US", "DE"] + [geo.UNKNOWN] * 6,
+      "geo: only a real two-letter code is a country; XX, T1 and junk are unknown")
+
+nodes_ = ["a", "b", "c", "d", "e", "f"]
+arranged_ = geo.arrange(nodes_, {0: "DE", 1: "US", 2: "US", 3: "us", 4: "XX"})
+check(arranged_.nodes == ["b", "c", "d", "a", "e", "f"]
+      and arranged_.codes == ["US", "US", "US", "DE", geo.UNKNOWN, geo.UNKNOWN],
+      "arrange: the biggest country first, unknown last, input order kept inside each")
+check(arranged_.ranks == [1, 2, 3, 1, 1, 2], "arrange: ranks count from 1 inside each country")
+check(geo.arrange(["a", "b"], {0: "FR", 1: "DE"}).codes == ["DE", "FR"],
+      "arrange: equal-sized countries are ordered by code, so the order is stable")
+check(geo.arrange([], {}).nodes == [], "arrange: an empty list is fine")
+
+check(geo.variant_labels(["F&F", "ECH"]) == ["F&F", "ECH"], "labels: prefix_names are used")
+check(geo.variant_labels(["", "x"]) == ["V1", "x"], "labels: a variant without a prefix gets its position")
+check(geo.variant_labels(["a", "a"]) == ["a", "a #2"], "labels: two with one prefix are told apart")
+check(geo.variant_labels([""]) == [""], "labels: a single unnamed variant needs none")
+
+check(geo.clean_name("US", 1, 2, "F&F") == "\U0001F1FA\U0001F1F8 US-01 | F&F | " + geo.GITHUB_ID,
+      "name: flag, code-rank, variant, GitHub ID")
+check(geo.clean_name(geo.UNKNOWN, 12, 2, "") == f"{geo.UNKNOWN_FLAG} Unknown-12 | {geo.GITHUB_ID}",
+      "name: unknown country is spelled out, and no empty variant slot is left")
+check(geo.GITHUB_ID == "AmirVoid12", "name: the GitHub ID is AmirVoid12")
+check(all(geo.country_of_tag(geo.clean_name(c, 3, 2, "F&F")) == c for c in ("US", "DE", geo.UNKNOWN)),
+      "name: the country survives a round trip through a name")
+check(geo.country_of_tag("some old | name") == "" and geo.country_of_tag("") == "",
+      "name: a name this project did not make carries no country")
+
+class _N:
+    tag = ""
+
+published_ = [_N() for _ in range(6)]
+codes_ = geo.name_published(published_, geo.Arranged(["x", "y"], ["US", "DE"], [1, 1]), ["A", "B", "C"])
+check(codes_ == ["US"] * 3 + ["DE"] * 3, "name_published: a node's variants share its country")
+check([p.tag.split(" | ")[1] for p in published_] == ["A", "B", "C"] * 2,
+      "name_published: each variant keeps its own label")
+check(len({p.tag for p in published_}) == 6, "name_published: every config has a distinct name")
+try:
+    geo.name_published(published_[:5], geo.Arranged(["x", "y"], ["US", "DE"], [1, 1]), ["A", "B", "C"])
+    check(False, "name_published: a miscount is rejected")
+except ValueError:
+    check(True, "name_published: a miscount is rejected")
+
+check(geo.link_without_name("vless://u@h:1?a=b#US-01") == "vless://u@h:1?a=b",
+      "signature: a link minus its name")
+
+# -- reading Cloudflare's trace
+check(healthcheck.parse_trace("fl=1\nip=1.2.3.4\nloc=nl\ncolo=AMS\n") == ("1.2.3.4", "NL"),
+      "trace: ip and country are read, country upper-cased")
+check(healthcheck.parse_trace("ip=1.2.3.4\nloc=XX\n") == ("", ""), "trace: XX is not a country")
+check(healthcheck.parse_trace("ip=1.2.3.4\nloc=T1\n") == ("", ""), "trace: Tor is not a country")
+check(healthcheck.parse_trace("<html>blocked</html>") == ("", ""), "trace: an error page is not a trace")
+check(healthcheck.parse_trace("") == ("", ""), "trace: an empty body is not a trace")
+
+# -- locate(): indices map back to the right nodes, across batches, and a node
+#    that cannot be placed is absent rather than an error
+real_locate_batch = healthcheck._locate_batch
+real_batch_size = healthcheck.BATCH_SIZE
+try:
+    healthcheck.BATCH_SIZE = 2
+    healthcheck._locate_batch = lambda xray, batch, directory, label: [
+        ("9.9.9.9", "US") if node.uid.endswith("1") or node.uid.endswith("4")
+        else ("", "") if node.uid.endswith("2") else ("8.8.8.8", "DE")
+        for node in batch
+    ]
+    five = [Node("vless", f"u{i}", "a", "443", {}) for i in range(1, 6)]
+    located_ = healthcheck.locate("xray", five)
+    check(located_ == {0: "US", 2: "DE", 3: "US", 4: "DE"},
+          "locate: results map back to the right nodes across batches; a failure is absent")
+    check(healthcheck.locate("xray", []) == {}, "locate: nothing to locate is not an error")
+finally:
+    healthcheck._locate_batch = real_locate_batch
+    healthcheck.BATCH_SIZE = real_batch_size
+
+# -- README table
+table_en = geo.readme_table(
+    [{"code": "US", "nodes": 2, "configs": 6}, {"code": geo.UNKNOWN, "nodes": 1, "configs": 3}], "en")
+check("United States (`US`) | 2 | 6 | `" + geo.country_url("US") + "`" in table_en,
+      "readme: a country row has its name, counts and subscription link")
+check("Unknown" not in table_en, "readme: unknown-country nodes have no file, so no row")
+check("ایالات متحده" in geo.readme_table([{"code": "US", "nodes": 1, "configs": 3}], "fa"),
+      "readme: the Persian table uses Persian names")
+check(geo.replace_between_markers("a\n" + geo.README_MARKER_START + "\nold\n" + geo.README_MARKER_END + "\nz",
+                                  "NEW")
+      == "a\n" + geo.README_MARKER_START + "\nNEW\n" + geo.README_MARKER_END + "\nz",
+      "readme: only what lies between the markers is replaced")
+check(geo.replace_between_markers("no markers", "x") is None
+      and geo.replace_between_markers(geo.README_MARKER_END + geo.README_MARKER_START, "x") is None,
+      "readme: missing or reversed markers are refused, not guessed at")
+
+# -- build.main(), in-process, with the health check and the probe stood in
+class _StandIn:
+    """Replaces what needs Xray, and restores it afterwards."""
+
+    def __enter__(self):
+        self.saved = (build.locate_xray, healthcheck.preflight, healthcheck.check,
+                      healthcheck.locate, build.OUTPUT_DIR, dict(os.environ),
+                      transform.VARIANTS)
+        # Earlier tests leave a reference variant installed; run as shipped.
+        transform.VARIANTS = SHIPPED_VARIANTS
+        build.locate_xray = lambda: "fake-xray"
+        healthcheck.preflight = lambda xray: []
+        return self
+
+    def __exit__(self, *exc):
+        (build.locate_xray, healthcheck.preflight, healthcheck.check,
+         healthcheck.locate, build.OUTPUT_DIR, env, transform.VARIANTS) = self.saved
+        os.environ.clear()
+        os.environ.update(env)
+
+
+FIVE_BODY = "".join(
+    f"vless://66666666-6666-6666-6666-66666666666{i}@9.9.9.9:2053"
+    f"?security=tls&type=ws&host=n{i}.example&path=/#src{i}\n"
+    for i in range(5)
+).encode()
+COUNTRY_OF_HOST = {"n0": "US", "n1": "DE", "n2": "US", "n3": "US", "n4": "DE"}
+
+
+def run_main(staging: str, url: str, fastest_first: bool) -> tuple[int, str]:
+    def fake_check(xray, nodes, stats=None, rounds=3):
+        ordered = sorted(nodes, key=lambda n: n.host)
+        if not fastest_first:
+            ordered.reverse()
+        for latency, node in enumerate(ordered, start=10):
+            node.latency_ms = latency
+        return ordered
+
+    def fake_locate(xray, nodes, stats=None):
+        return {i: COUNTRY_OF_HOST[n.host.split(".")[0]] for i, n in enumerate(nodes)}
+
+    healthcheck.check = fake_check
+    healthcheck.locate = fake_locate
+    build.OUTPUT_DIR = staging
+    os.environ.pop("SKIP_HEALTHCHECK", None)
+    os.environ["SOURCE_URLS"] = url
+    out = io.StringIO()
+    with contextlib.redirect_stdout(out):
+        code = build.main()
+    return code, out.getvalue()
+
+
+V_ = len(SHIPPED_VARIANTS)
+staging_ = tempfile.mkdtemp(prefix="free-configs-geo-")
+try:
+    with _StandIn():
+        for name, text in (("README.md", "# t\n" + geo.README_MARKER_START + "\nx\n" + geo.README_MARKER_END + "\n"),
+                           ("README.fa.md", "# ت\n" + geo.README_MARKER_START + "\nx\n" + geo.README_MARKER_END + "\n")):
+            with open(os.path.join(staging_, name), "w", encoding="utf-8", newline="\n") as fh:
+                fh.write(text)
+        os.makedirs(os.path.join(staging_, "countries"))
+        for stale in ("FR.txt", "keep.me"):
+            with open(os.path.join(staging_, "countries", stale), "w") as fh:
+                fh.write("stale\n")
+
+        url_ = serve(FIVE_BODY)
+        code, out = run_main(staging_, url_, fastest_first=True)
+        check(code == 0, "countries e2e: the build succeeds")
+        with open(os.path.join(staging_, "configs.txt"), encoding="utf-8") as fh:
+            main_text = fh.read()
+        main_links = [l for l in main_text.splitlines() if l and not l.startswith("#")]
+        tags = [parse_line(l).tag for l in main_links]
+        check(len(main_links) == 5 * V_, "countries e2e: every healthy node is published once per variant")
+        check([geo.country_of_tag(t) for t in tags] == ["US"] * 3 * V_ + ["DE"] * 2 * V_,
+              "countries e2e: configs.txt is grouped by country, biggest first")
+        check(all(t.endswith(" | " + geo.GITHUB_ID) for t in tags),
+              "countries e2e: every config name ends with the GitHub ID")
+        check(len(set(tags)) == len(tags), "countries e2e: every config name is distinct")
+        check(tags[0].split(" | ")[0].endswith("US-01") and tags[V_].split(" | ")[0].endswith("US-02")
+              and tags[3 * V_].split(" | ")[0].endswith("DE-01"),
+              "countries e2e: ranks count up from 01 inside each country")
+        check("src0" not in main_text and "# countries:" in main_text,
+              "countries e2e: source comments are gone and the header lists the countries")
+        check(main_text.count("\n#") < 12 and "raw.githubusercontent.com/0xRadikal" not in main_text,
+              "countries e2e: the header is short and does not list every source URL")
+
+        us_path = os.path.join(staging_, "countries", "US.txt")
+        de_path = os.path.join(staging_, "countries", "DE.txt")
+        check(os.path.exists(us_path) and os.path.exists(de_path), "countries e2e: one file per country")
+        with open(us_path, encoding="utf-8") as fh:
+            us_text = fh.read()
+        us_links = [l for l in us_text.splitlines() if l and not l.startswith("#")]
+        check(len(us_links) == 3 * V_ and all(geo.country_of_tag(parse_line(l).tag) == "US" for l in us_links),
+              "countries e2e: the US file holds exactly the US configs")
+        check("#profile-title: " + geo.profile_title("US") in us_text
+              and geo.GITHUB_ID in us_text.splitlines()[0],
+              "countries e2e: a country file carries its own profile title with the GitHub ID")
+        check(not os.path.exists(os.path.join(staging_, "countries", "FR.txt"))
+              and os.path.exists(os.path.join(staging_, "countries", "keep.me")),
+              "countries e2e: a stale country file is removed, other files are left alone")
+        with open(os.path.join(staging_, "countries", "index.json"), encoding="utf-8") as fh:
+            index_ = json.load(fh)
+        check([(c["code"], c["nodes"], c["configs"]) for c in index_["countries"]]
+              == [("US", 3, 3 * V_), ("DE", 2, 2 * V_)] and index_["total_configs"] == 5 * V_,
+              "countries e2e: index.json lists each country with its counts")
+        with open(os.path.join(staging_, "configs_base64.txt"), encoding="ascii") as fh:
+            check(base64.b64decode(fh.read()).decode("utf-8") == main_text,
+                  "countries e2e: the base64 file decodes to configs.txt")
+        for readme, lang in (("README.md", "en"), ("README.fa.md", "fa")):
+            with open(os.path.join(staging_, readme), encoding="utf-8") as fh:
+                check(geo.country_url("US") in fh.read(),
+                      f"countries e2e: {readme} got its country table")
+
+        # Same nodes, same countries, only the latency order moved: the names
+        # are renumbered, but that is not a change worth a rewrite and a commit.
+        before = os.path.getmtime(os.path.join(staging_, "configs.txt"))
+        time.sleep(0.05)
+        code, out = run_main(staging_, url_, fastest_first=False)
+        check(code == 0 and "already up to date" in out
+              and os.path.getmtime(os.path.join(staging_, "configs.txt")) == before,
+              "countries e2e: a run that only reorders latency rewrites nothing")
+
+        # A node that moves country is a real change.
+        COUNTRY_OF_HOST["n0"] = "FR"
+        code, out = run_main(staging_, url_, fastest_first=True)
+        check(code == 0 and "already up to date" not in out
+              and os.path.exists(os.path.join(staging_, "countries", "FR.txt")),
+              "countries e2e: a node that changes country is rewritten into the right file")
+        COUNTRY_OF_HOST["n0"] = "US"
+
+        # Missing country files must come back even when the list is unchanged.
+        shutil.rmtree(os.path.join(staging_, "countries"))
+        code, out = run_main(staging_, url_, fastest_first=True)
+        check(code == 0 and os.path.exists(os.path.join(staging_, "countries", "US.txt")),
+              "countries e2e: deleted country files are regenerated")
+
+        # A README without markers must never fail the build.
+        with open(os.path.join(staging_, "README.md"), "w", encoding="utf-8") as fh:
+            fh.write("# no markers here\n")
+        code, out = run_main(staging_, url_, fastest_first=False)
+        check(code == 0, "countries e2e: a README without markers does not fail the build")
+finally:
+    shutil.rmtree(staging_, ignore_errors=True)
+
+# Nodes that cannot be placed are still published, as Unknown.
+staging_ = tempfile.mkdtemp(prefix="free-configs-geo-")
+try:
+    with _StandIn():
+        run_main(staging_, serve(FIVE_BODY), fastest_first=True)
+        healthcheck.locate = lambda xray, nodes, stats=None: {}
+        build.OUTPUT_DIR = staging_
+        os.makedirs(os.path.join(staging_, "x"), exist_ok=True)
+        shutil.rmtree(os.path.join(staging_, "countries"), ignore_errors=True)
+        os.remove(os.path.join(staging_, "configs.txt"))
+        with contextlib.redirect_stdout(io.StringIO()):
+            code = build.main()
+        with open(os.path.join(staging_, "configs.txt"), encoding="utf-8") as fh:
+            unknown_links = [l for l in fh.read().splitlines() if l and not l.startswith("#")]
+        check(code == 0 and len(unknown_links) == 5 * V_
+              and all(geo.country_of_tag(parse_line(l).tag) == geo.UNKNOWN for l in unknown_links),
+              "countries e2e: nodes with no country are published as Unknown, not lost")
+        check(not [f for f in os.listdir(os.path.join(staging_, "countries")) if f.endswith(".txt")],
+              "countries e2e: Unknown gets no country file of its own")
+finally:
+    shutil.rmtree(staging_, ignore_errors=True)
+
+# --- GEO providers vote ------------------------------------------------------
+import geoscan  # noqa: E402
+
+check(geoscan.parse_trace("ip=1.2.3.4\nloc=de\n") == ("1.2.3.4", "DE"), "geoscan: trace body parsed")
+check(geoscan.parse_trace("loc=XX") == ("", "") and geoscan.parse_trace("loc=T1") == ("", "")
+      and geoscan.parse_trace("<html>") == ("", ""), "geoscan: XX, Tor and junk are not countries")
+_by_name = {p.name: p for p in geoscan.PROVIDERS}
+check(_by_name["ipinfo"].parse('{"ip":"1.1.1.1","country":"us"}') == ("1.1.1.1", "US"), "geoscan: ipinfo reply")
+check(_by_name["ipwho"].parse('{"success":false,"country_code":"US"}') == ("", ""),
+      "geoscan: ipwho failure reply is ignored")
+check(_by_name["geojs"].parse("not json") == ("", "") and _by_name["geojs"].parse("[1]") == ("", ""),
+      "geoscan: non-object replies are ignored")
+check(len({p.name for p in geoscan.PROVIDERS}) >= 5, "geoscan: at least five independent providers")
+check(all(p.host and p.path.startswith("/") for p in geoscan.PROVIDERS), "geoscan: providers are well formed")
+check(sorted(p.name for p in geoscan.rotated(3)) == sorted(p.name for p in geoscan.PROVIDERS)
+      and geoscan.rotated(0)[0] != geoscan.rotated(1)[0], "geoscan: rotation keeps all providers, changes the start")
+check(geoscan.decide({"a": "DE", "b": "AE"}) == "" and geoscan.decide({"a": "DE", "b": "DE", "c": "AE"}) == "DE",
+      "geoscan: a country needs two agreeing providers")
+check(geoscan.best_effort({"a": "DE"}) == "DE" and geoscan.best_effort({}) == "",
+      "geoscan: a lone answer is used rather than Unknown")
+check(geoscan.tally({"a": "DE", "cloudflare": "AE"})[0] == "AE", "geoscan: a tie goes to Cloudflare")
+check(geoscan.tally({"a": "DE", "b": "AE"}) == geoscan.tally({"b": "AE", "a": "DE"}),
+      "geoscan: the vote does not depend on dict order")
+
+_real_ask = healthcheck._ask
+try:
+    def _fake(replies):
+        def ask(port, provider):
+            reply = replies.get(provider.name)
+            return reply if reply else ("", "")
+        return ask
+
+    healthcheck._ip_countries.clear()
+    healthcheck._ask = _fake({"cloudflare": ("9.9.9.9", "DE"), "ipinfo": ("9.9.9.9", "DE"),
+                              "ipwho": ("9.9.9.9", "AE")})
+    check(healthcheck._probe_country((1, 0)) == ("9.9.9.9", "DE"), "probe: two of three agree, outlier outvoted")
+    healthcheck._ip_countries.clear()
+    healthcheck._ask = _fake({"ip.sb": ("8.8.8.8", "US")})
+    check(healthcheck._probe_country((1, 0)) == ("8.8.8.8", "US"), "probe: one working provider is enough")
+    check("8.8.8.8" not in healthcheck._ip_countries, "probe: an unconfirmed answer is not cached")
+    healthcheck._ask = _fake({})
+    check(healthcheck._probe_country((1, 0)) == ("", ""), "probe: no provider answering means unknown")
+    healthcheck._ip_countries.clear()
+    healthcheck._ask = _fake({"cloudflare": ("7.7.7.7", "FR"), "geojs": ("7.7.7.7", "FR")})
+    healthcheck._probe_country((1, 0))
+    check(healthcheck._ip_countries.get("7.7.7.7") == "FR", "probe: an agreed exit IP is remembered")
+    calls = []
+    healthcheck._ask = lambda port, provider: (calls.append(provider.name) or ("7.7.7.7", "XX"))[1:] and ("", "")
+    healthcheck._probe_country((1, 0))
+    check(len(calls) <= healthcheck.GEO_MAX_ASKS + 1, "probe: the number of requests per node is capped")
+finally:
+    healthcheck._ask = _real_ask
+    healthcheck._ip_countries.clear()
 
 # --- report ----------------------------------------------------------------
 

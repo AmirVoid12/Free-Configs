@@ -20,7 +20,9 @@ from __future__ import annotations
 import base64
 import binascii
 import http.client
+import json
 import os
+import re
 import shutil
 import sys
 import time
@@ -30,6 +32,7 @@ from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+import geo  # noqa: E402
 import healthcheck  # noqa: E402
 import transform  # noqa: E402
 from nodes import parse_line  # noqa: E402
@@ -45,9 +48,14 @@ DEFAULT_SOURCES = (
 OUTPUT_DIR = os.environ.get("OUTPUT_DIR", REPO_ROOT)
 OUTPUT_FILE = "configs.txt"
 OUTPUT_FILE_BASE64 = "configs_base64.txt"
+COUNTRIES_DIR = "countries"
+COUNTRIES_INDEX = "index.json"
+README_FILES = (("README.md", "en"), ("README.fa.md", "fa"))
 
-PROFILE_TITLE = "Free-Configs"
-PROFILE_PAGE = "https://github.com/patterniha/Free-Configs"
+# Branding lives in scripts/geo.py (GITHUB_ID, REPO) so there is one place to
+# change it.
+PROFILE_TITLE = geo.profile_title()
+PROFILE_PAGE = f"https://github.com/{geo.REPO}"
 # How often a client should re-fetch, in days, matching the workflow's cadence.
 UPDATE_INTERVAL_DAYS = 1
 
@@ -173,7 +181,7 @@ def fetch(url: str) -> str:
     for attempt in range(1, FETCH_ATTEMPTS + 1):
         try:
             request = urllib.request.Request(
-                url, headers={"User-Agent": "Free-Configs/1.0 (+https://github.com/patterniha)"}
+                url, headers={"User-Agent": f"Free-Configs/1.0 (+https://github.com/{geo.GITHUB_ID})"}
             )
             with urllib.request.urlopen(request, timeout=FETCH_TIMEOUT) as response:
                 return response.read().decode("utf-8", "replace")
@@ -236,8 +244,12 @@ def existing_links(path: str) -> list[str]:
         return [line.strip() for line in handle if line.strip() and not line.startswith("#")]
 
 
+def _stamp() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+
+
 def render(links: list[str], counts: dict, sources: list[str]) -> str:
-    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    """configs.txt: a short, readable header, then every config."""
     header = [
         f"#profile-title: {PROFILE_TITLE}",
         f"#profile-update-interval: {UPDATE_INTERVAL_DAYS}",
@@ -249,18 +261,16 @@ def render(links: list[str], counts: dict, sources: list[str]) -> str:
             if counts.get("published_variants", 1) > 1
             else f"# {len(links)} nodes, from {counts.get('final_total', 0)} tested"
         ),
-        f"# generated {stamp} from {len(sources)} source(s):",
-        *(f"#   {url}" for url in sources),
-        f"# criterion: a real proxied request succeeded in all"
-        f" {counts.get('rounds', healthcheck.ROUNDS)} independent runs,"
-        " one per endpoint:",
-        *(
-            f"#   https://{host}"
-            for host in counts.get(
-                "endpoints", [e.host for e in healthcheck.TEST_ENDPOINTS]
-            )
-        ),
+        f"# generated {_stamp()} from {len(sources)} source(s), listed in sources.txt",
     ]
+    if counts.get("country_summary"):
+        header.append(f"# countries: {counts['country_summary']}")
+    endpoints = counts.get("endpoints", [e.host for e in healthcheck.TEST_ENDPOINTS])
+    header.append(
+        f"# criterion: a real proxied request succeeded in all"
+        f" {counts.get('rounds', healthcheck.ROUNDS)} independent runs"
+        f" ({', '.join(endpoints)})"
+    )
     # Say plainly what was tested and what was not: fm and dialMode go on after
     # the check, so the criterion above is a claim about the nodes, not about
     # the masking they ship with.
@@ -281,6 +291,113 @@ def render(links: list[str], counts: dict, sources: list[str]) -> str:
             " failed at least one run"
         )
     return "\n".join(header + links) + "\n"
+
+
+def render_country(code: str, links: list[str], variants: int) -> str:
+    """countries/XX.txt: the same subscription format, one country only."""
+    header = [
+        f"#profile-title: {geo.profile_title(code)}",
+        f"#profile-update-interval: {UPDATE_INTERVAL_DAYS}",
+        f"#profile-web-page-url: {PROFILE_PAGE}",
+        (
+            f"# {len(links)} configs from {len(links) // variants} nodes x {variants} variants"
+            if variants > 1
+            else f"# {len(links)} nodes"
+        )
+        + f" exiting from {geo.country_name(code)}",
+        f"# generated {_stamp()} -- every country: {geo.RAW_BASE}/{OUTPUT_FILE}",
+    ]
+    return "\n".join(header + links) + "\n"
+
+
+def signature(links: list[str]) -> set:
+    """What a list *is*, ignoring how its configs are numbered.
+
+    A config's name carries its rank inside its country, and ranks follow
+    latency, which drifts run to run. Comparing names would rewrite -- and
+    commit -- the whole list every day for nothing. This compares each config
+    without its name, plus the country that name says it belongs to, so a real
+    change (a new node, a dead node, a node that moved country) still counts.
+    """
+    result = set()
+    for link in links:
+        node = parse_line(link)
+        result.add((geo.link_without_name(link), geo.country_of_tag(node.tag) if node else ""))
+    return result
+
+
+def country_entries(links: list[str], codes: list[str], variants: int) -> list[dict]:
+    """One entry per country, in published order (biggest first)."""
+    return [
+        {"code": code, "nodes": len(group) // variants, "configs": len(group)}
+        for code, group in geo.group_by_country(links, codes).items()
+    ]
+
+
+def write_text(path: str, text: str) -> None:
+    with open(path, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(text)
+
+
+def write_countries(links: list[str], codes: list[str], variants: int, entries: list[dict]) -> None:
+    """countries/XX.txt per known country, plus countries/index.json.
+
+    A country that has no healthy node this run loses its file rather than
+    keeping a stale one: a subscription that quietly serves yesterday's dead
+    nodes is worse than one that is gone.
+    """
+    directory = os.path.join(OUTPUT_DIR, COUNTRIES_DIR)
+    os.makedirs(directory, exist_ok=True)
+    groups = geo.group_by_country(links, codes)
+    written = set()
+    for code, group in groups.items():
+        if code == geo.UNKNOWN:
+            continue
+        write_text(os.path.join(directory, f"{code}.txt"), render_country(code, group, variants))
+        written.add(f"{code}.txt")
+    for name in os.listdir(directory):
+        if re.fullmatch(r"[A-Z]{2}\.txt", name) and name not in written:
+            os.remove(os.path.join(directory, name))
+
+    index = {
+        "generated": _stamp(),
+        "total_configs": len(links),
+        "countries": [
+            {
+                "code": entry["code"],
+                "name": geo.country_name(entry["code"]),
+                "flag": geo.flag(entry["code"]),
+                "nodes": entry["nodes"],
+                "configs": entry["configs"],
+                "url": None if entry["code"] == geo.UNKNOWN else geo.country_url(entry["code"]),
+            }
+            for entry in entries
+        ],
+    }
+    write_text(
+        os.path.join(directory, COUNTRIES_INDEX),
+        json.dumps(index, ensure_ascii=False, indent=2) + "\n",
+    )
+
+
+def update_readmes(entries: list[dict]) -> None:
+    """Refresh the country tables in the READMEs, between their markers.
+
+    A README that does not exist, or has no markers, is left alone: this must
+    never be the reason a build fails.
+    """
+    for name, lang in README_FILES:
+        path = os.path.join(OUTPUT_DIR, name)
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding="utf-8") as handle:
+            text = handle.read()
+        updated = geo.replace_between_markers(text, geo.readme_table(entries, lang))
+        if updated is None:
+            print(f"  ! {name} has no {geo.README_MARKER_START} markers; table not updated")
+        elif updated != text:
+            write_text(path, updated)
+            print(f"  updated the country table in {name}")
 
 
 def main() -> int:
@@ -370,6 +487,7 @@ def main() -> int:
         print(f"  capped to {MAX_NODES_TO_TEST} nodes for the health check"
               f" ({dropped} dropped)")
 
+    xray = None
     if os.environ.get("SKIP_HEALTHCHECK") == "1":
         print("Skipping rule 14 (SKIP_HEALTHCHECK=1)")
         healthy = transformed
@@ -405,7 +523,18 @@ def main() -> int:
     # and the output endpoint is a separate setting from the tested one. One
     # survivor becomes one config per FM/DIAL_MODE pair, so this is also where
     # the published list can grow past the number of nodes tested.
-    published = transform.finalise(healthy, counts)
+    located: dict[int, str] = {}
+    if xray is None:
+        print("Skipping country detection (it needs the health check's Xray)")
+    elif os.environ.get("SKIP_GEO") == "1":
+        print("Skipping country detection (SKIP_GEO=1)")
+    else:
+        print("Detecting the exit country of every healthy node")
+        located = healthcheck.locate(xray, healthy, counts)
+        print(f"  {len(located)}/{len(healthy)} located")
+    arranged = geo.arrange(healthy, located)
+
+    published = transform.finalise(arranged.nodes, counts)
     variants = counts.get("published_variants", 1)
     endpoints = list(dict.fromkeys(
         transform.endpoint_text(v.ip, v.port) + ("" if v.security == "tls" else " without TLS")
@@ -417,16 +546,30 @@ def main() -> int:
         + f", publishing on {', '.join(endpoints)}"
     )
 
+    codes = geo.name_published(published, arranged, [v.prefix_name for v in transform.VARIANTS])
     links = [node.to_link() for node in published]
+    entries = country_entries(links, codes, variants)
+    counts["country_summary"] = " · ".join(
+        f"{geo.flag(entry['code'])} {entry['code'] if entry['code'] != geo.UNKNOWN else geo.UNKNOWN_NAME}"
+        f" {entry['nodes']}"
+        for entry in entries
+    )
+    print(f"  countries: {counts['country_summary']}")
     output_path = os.path.join(OUTPUT_DIR, OUTPUT_FILE)
     base64_path = os.path.join(OUTPUT_DIR, OUTPUT_FILE_BASE64)
+    countries_ready = os.path.exists(base64_path) and os.path.exists(
+        os.path.join(OUTPUT_DIR, COUNTRIES_DIR, COUNTRIES_INDEX)
+    )
 
-    # Compared as a set, not a list: the health check orders by measured
-    # latency, which drifts run to run, so an order-sensitive comparison would
-    # rewrite the file and commit every day even when nothing actually changed.
-    # The base64 file must exist too, or a deleted one would never come back.
-    if set(links) == set(existing_links(output_path)) and os.path.exists(base64_path):
-        print(f"{OUTPUT_FILE} already up to date ({len(links)} nodes); not rewriting")
+    # Compared by what the configs are, not by what they are called: the health
+    # check orders by measured latency, which drifts run to run, and the names
+    # carry that order. An order-sensitive or name-sensitive comparison would
+    # rewrite the files and commit every day even when nothing actually
+    # changed. The base64 file and the country files must exist too, or a
+    # deleted one would never come back.
+    if countries_ready and signature(links) == signature(existing_links(output_path)):
+        print(f"{OUTPUT_FILE} already up to date ({len(links)} configs); not rewriting")
+        update_readmes(entries)
         return 0
 
     os.makedirs(OUTPUT_DIR, exist_ok=True)
@@ -435,6 +578,8 @@ def main() -> int:
         handle.write(document)
     with open(base64_path, "w", encoding="ascii", newline="\n") as handle:
         handle.write(base64.b64encode(document.encode("utf-8")).decode("ascii") + "\n")
+    write_countries(links, codes, variants, entries)
+    update_readmes(entries)
 
     print(f"Wrote {output_path} ({len(links)} nodes) and {base64_path}")
     return 0

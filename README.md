@@ -1,91 +1,92 @@
-# Free-Configs
+# Free-Configs · AmirVoid12
 
-Just add subscription link to [PattNG](https://github.com/patterniha/PattNG)/[PattN](https://github.com/patterniha/PattN) and enjoy !
- 
+[English](README.md) · [فارسی](README.fa.md)
+
+Free, health-checked proxy subscriptions, rebuilt every day, **grouped by the country each node really exits from** and named cleanly:
+
 ```
-https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt#Patterniha-F
+🇺🇸 US-01 | F&F | AmirVoid12
+🇩🇪 DE-03 | ECH | AmirVoid12
+ ^flag  ^country-rank  ^variant  ^GitHub ID
 ```
 
-Updated every 24 hours.
+`US-01` is the fastest node in the United States. The same node keeps the same rank across its variants.
 
-## توضیحات
+## Subscriptions
 
-پروژه های خوبی وجود دارند که کانفیگهای رایگان را جمع‌آوری و تست میکنند و سپس کانفیگهای سالم را فیلتر و در اختیار قرار میدهند.
-اما این پروژه‌ها دو مشکل اساسی دارند، اول اینکه تست کانفیگها باید از طریق اینترنت و فایروال ایران انجام شود ولی در حال حاضر تست کانفیگها در این پروژه‌ها از طریق گیتهاب انجام میشود، دوم اینکه روی نت‌های آپلود محدود (در حال حاضر در بسیاری از نت ها در ایران محدودیت شدید آپلود روی آیپی های خارجی اعمال میشود) عملا اکثر کانفیگهای این پروژه‌ها آپلود محدود هستند و کیفیت بسیار پایینی دارند.
+Add one link to a client such as [PattNG](https://github.com/patterniha/PattNG) / [PattN](https://github.com/patterniha/PattN).
 
-از آنجا که با روشهای زیادی میتوان محدودیت آپلود را روی کلودفلر دور زد، من در پروژه‌ی خودم اومدم کانفیگهای کلودفلر سالم را از پروژه‌‌های اصلی جدا کردم و تغییراتی را برای دور زدن محدودیت آپلود (و همچنین دور زدن فیلتر دامنه) اعمال کردم. بنابراین کانفیگهای نهایی سالم و با حداکثر سرعت در تمامی نتها قابل استفاده هستند.
+| What you want | Link |
+| --- | --- |
+| Everything, country by country | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt` |
+| Everything, base64 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_base64.txt` |
+| One country only | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/US.txt` (replace `US` with any code below) |
 
-برای دور زدن محدودیت آپلود در نتهای آپلود محدود در حال حاضر فقط باید از کلاینت [PattNG](https://github.com/patterniha/PattNG)/[PattN](https://github.com/patterniha/PattN) استفاده کنید، بزودی در سایر کلاینتها نیز این مورد پشتیبانی میشود.
+`countries/index.json` lists every country that currently has a node, with counts and links.
 
-### منابع استفاده شده
+### Countries right now
 
-https://github.com/0xRadikal/Free-v2ray-Configs
+<!-- COUNTRIES:START -->
+| Country | Nodes | Configs | Subscription link |
+| --- | ---: | ---: | --- |
+| - | - | - | - |
+<!-- COUNTRIES:END -->
 
-https://github.com/itsyebekhe/PSG
+The table is rewritten by every build. Nodes whose country could not be determined are still published in `configs.txt`, named `🌐 Unknown-NN`, but get no country file.
 
-https://github.com/Delta-Kronecker/V2ray-Config
+## How it works
 
-https://github.com/mahsanet/MahsaFreeConfig
+1. **Collect** node lists from the sources in `sources.txt` (plain or base64, merged and deduplicated).
+2. **Transform** every node: Cloudflare-only, TLS, fixed endpoints, masking parameters, several published variants (`scripts/transform.py`).
+3. **Health check** each node through a real Xray-core, several rounds, from the build machine (`scripts/healthcheck.py`).
+4. **Locate** every healthy node by its real exit IP (see below).
+5. **Arrange and name**: biggest country first, fastest node first inside a country, one clean name per config (`scripts/geo.py`).
+6. **Publish** `configs.txt`, `configs_base64.txt`, `countries/XX.txt` and the tables above, and commit them.
 
-https://github.com/iampedii/whitedns-sub
+A GitHub Action runs this daily at 10:00 UTC (`.github/workflows/build.yml`) and can be started by hand from the Actions tab.
 
-https://openproxylist.com/v2ray
+### GEO scanners: how the country is found
 
-https://github.com/4n0nymou3/multi-proxy-config-fetcher
+A node's address says nothing about where it exits (all of them point at Cloudflare), so each node is asked **through itself**: "what is my IP and where is it?". No single IP database is always right. In a side-by-side test six services answered `DE` for one IP and one answered `AE`. So several independent services are asked, and a country is accepted only when **two agree**:
 
-https://github.com/roosterkid/openproxylist
+| Provider | Endpoint |
+| --- | --- |
+| Cloudflare | `www.cloudflare.com/cdn-cgi/trace` (fallback `one.one.one.one`) |
+| ipinfo | `ipinfo.io/json` |
+| ipwho.is | `ipwho.is` |
+| country.is | `api.country.is` |
+| GeoJS | `get.geojs.io/v1/ip/country.json` |
+| ip.sb | `api.ip.sb/geoip` |
 
-https://github.com/iampedii/whitedns-sub
+All are HTTPS and need no API key. The starting provider rotates per node so the load is spread, nodes sharing an exit IP share one answer, and a lone answer is still used if the others are unreachable. `ip-api.com` (used by the Scanner project) is left out: its free tier is HTTP-only and capped at 45 requests/minute.
 
-https://github.com/arshiacomplus/v2rayExtractor
+To add a provider, append one `Provider(...)` line to `PROVIDERS` in `scripts/geoscan.py`.
 
-https://github.com/ShadowException/VPN
+## Customise
 
-https://github.com/zieng2/wl
+| Want to change | Edit |
+| --- | --- |
+| The GitHub ID in every name | `GITHUB_ID` in `scripts/geo.py` |
+| Where nodes come from | `sources.txt` (one URL per line) |
+| Published variants | `scripts/transform.py` |
+| GEO providers | `scripts/geoscan.py` |
 
-https://github.com/v2FreeHub/v2hub-configs
+## Run it locally
 
-https://github.com/prominbro/sub
+```bash
+python3 scripts/test_rules.py                     # 900+ checks, no network, no Xray
+SKIP_HEALTHCHECK=1 python3 scripts/build.py       # build without testing nodes
+XRAY_BIN=/path/to/xray python3 scripts/build.py   # full build
+```
 
-https://github.com/Mahdi0024/ProxyCollector
+`SKIP_GEO=1` skips country detection. Python 3.12, standard library only.
 
-https://github.com/luxxuria/harvester
+## Why this exists
 
-https://github.com/barry-far/v2ray-config
+Projects that collect free configs usually test them from GitHub's servers, outside Iran's firewall, and many networks in Iran heavily throttle uploads to foreign IPs, so most such configs are slow. This project keeps only Cloudflare nodes and rewrites them with parameters that get around the upload limit and domain filtering. The upload-limit bypass currently needs [PattNG](https://github.com/patterniha/PattNG) / [PattN](https://github.com/patterniha/PattN).
 
-https://github.com/Epodonios/v2ray-configs
+## Credits and license
 
-https://github.com/ebrasha/free-v2ray-public-list
+Based on [patterniha/Free-Configs](https://github.com/patterniha/Free-Configs); all of the transform and health-check design is his work. Country grouping, naming and the GEO scanners were added here. Node lists come from the repositories listed in `sources.txt`.
 
-https://github.com/MatinGhanbari/v2ray-configs
-
-https://github.com/SoliSpirit/v2ray-configs
-
-https://github.com/ripaojiedian/freenode
-
-https://github.com/Pawdroid/Free-servers
-
-https://github.com/Leon406/SubCrawler
-
-https://github.com/ermaozi/get_subscribe
-
-https://github.com/peasoft/NoMoreWalls
-
-https://github.com/HnCgs/HomayounConfigs
-
-https://github.com/igareck/vpn-configs-for-russia
-
-https://github.com/SoliSpirit/v2ray-configs
-
-
-## حمایت
-
-اگر کارهای بنده باعث دسترسی شما به اینترنت آزاد شده است ممنون میشم حمایتی هم از اینجانب انجام دهید
-
-`USDT (BEP20)`: 0x76a768B53Ca77B43086946315f0BDF21156bF424
-
-`USDT (TRC20)`: TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o
-
-`TON (TON)`: UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i
-
-@patterniha
+MIT, see [LICENSE](LICENSE). Use responsibly and within the law where you live.

@@ -308,26 +308,32 @@ class Node:
             stream["sockopt"] = sockopt
 
         port = int(self.port)
+        # The flat form: address and port beside the credentials, not nested
+        # in vnext/servers. Xray-core v26.11.30 stopped reading the nested form
+        # ("VLESS: "address" is not set"), and the flat one is accepted all the
+        # way back to v26.10.27, the oldest core this project supports -- so
+        # one shape works with every core, and an unattended build is not
+        # broken by whichever release happens to be newest on the day.
         if self.scheme == "vless":
-            user = {"id": self.uid, "encryption": self.get("encryption") or "none"}
-            if self.get("flow"):
-                user["flow"] = self.get("flow")
-            settings = {"vnext": [{"address": self.address, "port": port, "users": [user]}]}
-        elif self.scheme == "trojan":
             settings = {
-                "servers": [{"address": self.address, "port": port, "password": self.uid}]
-            }
-        else:  # vmess
-            try:
-                alter_id = int(self.extra.get("aid", 0) or 0)
-            except (TypeError, ValueError):
-                alter_id = 0
-            user = {
+                "address": self.address,
+                "port": port,
                 "id": self.uid,
-                "alterId": alter_id,
+                "encryption": self.get("encryption") or "none",
+            }
+            if self.get("flow"):
+                settings["flow"] = self.get("flow")
+        elif self.scheme == "trojan":
+            settings = {"address": self.address, "port": port, "password": self.uid}
+        else:  # vmess
+            # alterId is not sent: legacy vmess is gone from current cores, and
+            # the flat form has no field for it.
+            settings = {
+                "address": self.address,
+                "port": port,
+                "id": self.uid,
                 "security": self.extra.get("scy") or "auto",
             }
-            settings = {"vnext": [{"address": self.address, "port": port, "users": [user]}]}
 
         return {
             "tag": tag,
