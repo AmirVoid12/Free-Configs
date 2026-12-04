@@ -48,6 +48,8 @@ import base64
 import binascii
 import hashlib
 import ipaddress
+import socket
+from concurrent.futures import ThreadPoolExecutor
 import json
 import re
 import unicodedata
@@ -610,7 +612,7 @@ INCLUDE_VMESS = False
 # KEEP_SOURCE_COMMENT False for generated names only, or RENAME_NODES False to
 # publish every source's own name untouched: no prefix and no hash.
 RENAME_NODES = True
-KEEP_SOURCE_COMMENT = True
+KEEP_SOURCE_COMMENT = False
 
 
 def _self_check() -> None:
@@ -717,6 +719,183 @@ _self_check()
 
 
 # --- filters (rules 1-4) --------------------------------------------------
+
+
+# --- Cloudflare detection and Telegram clean-up --------------------------
+
+_CF_NETS = [ipaddress.ip_network(n) for n in (
+    "173.245.48.0/20", "103.21.244.0/22", "103.22.200.0/22", "103.31.4.0/22",
+    "141.101.64.0/18", "108.162.192.0/18", "190.93.240.0/20", "188.114.96.0/20",
+    "197.234.240.0/22", "198.41.128.0/17", "162.158.0.0/15", "104.16.0.0/13",
+    "104.24.0.0/14", "172.64.0.0/13", "131.0.72.0/22", "2400:cb00::/32",
+    "2606:4700::/32", "2803:f800::/32", "2405:b500::/32", "2405:8100::/32",
+    "2a06:98c0::/29", "2c0f:f248::/32")]
+_CF_SUFFIXES = (".pages.dev", ".workers.dev", ".trycloudflare.com", ".cloudflare.com")
+_cf_cache: dict[str, bool] = {}
+_cf_dns_failed: set[str] = set()   # names that did not resolve (timeout/NXDOMAIN)
+
+
+def _name_is_cf(name: str) -> bool:
+    name = name.strip().strip("[]").lower()
+    if not name:
+        return False
+    if name in _cf_cache:
+        return _cf_cache[name]
+    result = False
+    try:
+        ips = [ipaddress.ip_address(name)]
+    except ValueError:
+        if name.endswith(_CF_SUFFIXES):
+            _cf_cache[name] = True
+            return True
+        try:
+            socket.setdefaulttimeout(4)
+            ips = [ipaddress.ip_address(i[4][0]) for i in socket.getaddrinfo(name, None)]
+        except (OSError, ValueError):
+            ips = []
+            _cf_dns_failed.add(name)
+    result = any(ip in net for ip in ips for net in _CF_NETS if ip.version == net.version)
+    _cf_cache[name] = result
+    return result
+
+
+def _cf_names(node: Node) -> list[str]:
+    return [node.address, node.host, node.get("sni")]
+
+
+def prefetch_cloudflare(nodes: list[Node]) -> None:
+    """Resolve every distinct name once, in parallel, before the rules run."""
+    names = sorted({n for node in nodes for n in _cf_names(node) if n})
+    with ThreadPoolExecutor(max_workers=64) as pool:
+        list(pool.map(_name_is_cf, names))
+
+
+def is_cloudflare(node: Node) -> bool:
+    """True when ANY of address, host or SNI is (or resolves to) a Cloudflare IP.
+
+    Documented edge cases:
+    * address is a CF IP but SNI/host is not: CF lane (traffic enters the CF edge).
+    * a hostname resolving to both CF and non-CF IPs: CF lane (any CF IP wins).
+    * DNS timeout/failure: that name counts as non-CF and never raises; if no
+      other name is CF the node goes to the direct lane with ``cf_unknown`` set.
+    """
+    return any(_name_is_cf(n) for n in _cf_names(node) if n)
+
+
+def has_unresolved_name(node: Node) -> bool:
+    return any(n.strip().strip("[]").lower() in _cf_dns_failed for n in _cf_names(node) if n)
+
+
+_TELEGRAM = re.compile(
+    r"telegram|t\.me|tg://|@[A-Za-z0-9_]{3,}|(?<![a-z0-9])tg[-_]\w"
+    r"|(?:https?://|www\.)\S+"
+    r"|\b(?:join|channel|support|vip|proxy[-_ ]?channel)\b[\W_]*@?\w{3,}",
+    re.I,
+)
+# Query keys that are display text: an ad there is simply cleared.
+_NAME_KEYS = ("remark", "remarks", "ps", "name", "title", "description")
+# Fields that carry the connection itself: an ad inside cannot be cleaned.
+_FUNCTIONAL_KEYS = ("host", "sni", "authority", "pbk", "sid", "spx", "flow", "security",
+                    "type", "encryption", "alpn", "mode", "headertype", "fp")
+
+
+def _has_ad(text: str) -> bool:
+    return bool(text) and bool(_TELEGRAM.search(text))
+
+
+def _clean_path(path: str) -> str:
+    base, _, query = path.partition("?")
+    early = re.search(r"(?:^|[?&])(ed=\d+)", path)
+    if _has_ad(base):
+        base = "/"
+    return (base or "/") + (f"?{early.group(1)}" if early else (f"?{query}" if query and not _has_ad(query) else ""))
+
+
+def clean_ads(node: Node) -> bool:
+    """Strip advertising from every editable field; False means drop the node.
+
+    Cleaned: the name, ws/httpupgrade ``path`` (``ed=N`` kept), grpc
+    ``serviceName`` (dropped node if nothing real is left) and any other
+    editable query value. A functional field that cannot be rewritten (address,
+    uuid/password, host, sni, ...) holding an ad means the node is dropped.
+    """
+    if _has_ad(node.tag):
+        node.tag = ""
+    if any(_has_ad(v) for v in (node.address, node.uid)):
+        return False
+    for key in list(node.params):
+        value = node.params[key]
+        if not _has_ad(value):
+            continue
+        low = key.lower()
+        if low in _FUNCTIONAL_KEYS:
+            return False
+        if low == "path":
+            node.params[key] = _clean_path(value)
+        elif low == "servicename":
+            rest = _TELEGRAM.sub("", value).strip(" -_/.")
+            if not rest:
+                return False
+            node.params[key] = rest
+        else:
+            del node.params[key]
+    return True
+
+
+
+_UUID = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$", re.I)
+_HOST_OK = re.compile(r"^[A-Za-z0-9]([A-Za-z0-9.-]{0,251}[A-Za-z0-9])?$")
+MAX_NAME_LEN = 200
+MAX_PATH_LEN = 512
+
+
+def _bad_address(addr: str) -> bool:
+    addr = addr.strip().strip("[]").lower()
+    if addr in ("localhost", "") or addr.endswith((".local", ".localhost", ".internal")):
+        return True
+    try:
+        ip = ipaddress.ip_address(addr)
+    except ValueError:
+        return False
+    return ip.is_private or ip.is_loopback or ip.is_unspecified or ip.is_link_local or ip.is_multicast or ip.is_reserved
+
+
+def cleanliness_problem(node: Node) -> str | None:
+    """Reason a node is not clean enough to test, or None. Run before any test."""
+    if node.scheme in ("vless", "vmess"):
+        if not _UUID.match(node.uid or ""):
+            return "invalid_uuid"
+    elif not node.uid:
+        return "empty_password"
+    try:
+        port = int(node.port)
+    except (TypeError, ValueError):
+        return "bad_port"
+    if not 1 <= port <= 65535:
+        return "bad_port"
+    if _bad_address(node.address) and node.address.strip("[]") not in {v.ip for v in VARIANTS}:
+        return "local_or_private_address"
+    for key in ("host", "sni"):
+        value = node.get(key)
+        if value and not (_HOST_OK.match(value) or _bad_address(value) is False and ":" in value):
+            return f"malformed_{key}"
+        if value and _bad_address(value):
+            return f"local_or_private_{key}"
+    if node.security in ("tls", "reality") and not (node.get("sni") or node.host or _HOST_OK.match(node.address.strip("[]"))):
+        return "missing_sni"
+    for key in node.params:
+        if key.lower() in INSECURE_KEYS and node.get(key).strip().lower() in ("1", "true", "yes"):
+            return "insecure_flag"
+    if len(node.tag) > MAX_NAME_LEN or len(node.get("path")) > MAX_PATH_LEN:
+        return "too_long"
+    texts = [node.tag, node.address, node.uid, *node.params.values()]
+    if any(not t.isprintable() for t in texts if isinstance(t, str)):
+        return "non_printable"
+    return None
+
+
+def clean_telegram_path(node: Node) -> None:   # kept for older callers
+    clean_ads(node)
 
 
 def rule_1_security_allowed(node: Node) -> bool:
@@ -1017,6 +1196,11 @@ def source_comment(node: Node) -> str:
     return head
 
 
+def node_label(node: Node) -> str:
+    """Short clean lane label for names: "CF" or "Direct"."""
+    return "CF" if node.behind_cf else "Direct"
+
+
 def make_tag(node: Node, variant: int = 0) -> str:
     """The name variant ``variant`` publishes ``node`` under: the variant's
     prefix_name, the source's own comment, then a short content hash.
@@ -1065,7 +1249,27 @@ def transform(nodes: list[Node], stats: dict | None = None) -> list[Node]:
         counts[key] = counts.get(key, 0) + amount
 
     kept: list[Node] = []
+    foreign: list[Node] = []
+    prefetch_cloudflare(nodes)
     for node in nodes:
+        if not clean_ads(node):
+            bump("dropped_ad_in_functional_field")
+            continue
+        problem = cleanliness_problem(node)
+        if problem:
+            bump(f"rejected_{problem}")
+            continue
+        if not is_cloudflare(node):
+            # Direct lane: kept exactly as given (any security, transport, port,
+            # protocol, with or without host); only insecure flags are stripped.
+            node.behind_cf = False
+            node.cf_unknown = has_unresolved_name(node)
+            if node.cf_unknown:
+                bump("cf_unknown_dns_failed")
+            foreign.append(node)
+            continue
+        node.behind_cf = True
+        node.cf_unknown = False
         if not INCLUDE_VMESS and node.scheme == "vmess":
             bump("dropped_vmess_cannot_carry_fm")
             continue
@@ -1107,9 +1311,13 @@ def transform(nodes: list[Node], stats: dict | None = None) -> list[Node]:
         normalise_sni(node)
         normalise_upgrade_alpn(node)
 
+    for node in foreign:
+        rule_11_strip_insecure(node)   # direct lane: nothing else is touched
+    bump("not_cloudflare_kept_as_is", len(foreign))
+
     deduped: list[Node] = []
     seen: set[tuple] = set()
-    for node in kept:
+    for node in kept + foreign:
         key = node.identity()
         if key in seen:
             bump("dropped_duplicate")
@@ -1121,6 +1329,11 @@ def transform(nodes: list[Node], stats: dict | None = None) -> list[Node]:
 
     bump("final_total", len(deduped))
     return deduped
+
+
+def published_owners(nodes: list[Node]) -> list[int]:
+    """Index of the tested node behind each config finalise() returns."""
+    return [i for i, n in enumerate(nodes) for _ in range(len(VARIANTS) if n.behind_cf else 1)]
 
 
 def finalise(nodes: list[Node], stats: dict | None = None) -> list[Node]:
@@ -1140,13 +1353,14 @@ def finalise(nodes: list[Node], stats: dict | None = None) -> list[Node]:
     counts: dict = stats if stats is not None else {}
     published: list[Node] = []
     for node in nodes:
-        for variant in range(len(VARIANTS)):
+        for variant in range(len(VARIANTS) if node.behind_cf else 1):
             copy = node.copy()
             copy.latency_ms = node.latency_ms   # Node.copy does not carry this
-            apply_deferred_params(copy, variant)
-            set_published_security(copy, variant)
-            drop_tut_without_tcp(copy)
-            rule_10_point_at_output(copy, variant)
+            if node.behind_cf:
+                apply_deferred_params(copy, variant)
+                set_published_security(copy, variant)
+                drop_tut_without_tcp(copy)
+                rule_10_point_at_output(copy, variant)
             if RENAME_NODES:
                 # Named from the node as tested, not from the copy: then no
                 # field of a variant -- its address, its security, anything it
@@ -1159,4 +1373,45 @@ def finalise(nodes: list[Node], stats: dict | None = None) -> list[Node]:
     counts["published_without_tls"] = sum(1 for node in published if node.security == "none")
     for key in VARIANT_KEYS:
         counts[f"published_with_{key}"] = sum(1 for node in published if node.has(key))
+    return published
+
+
+# --- the plain output --------------------------------------------------------
+
+
+def plain_nodes(nodes: list[Node], stats: dict | None = None) -> list[Node]:
+    """The plain output: every healthy node exactly as the health check tested it.
+
+    No fm, dialMode, ech, echOutbound, fp, cs, cp, esr or tut, TLS, and the
+    health-check endpoint -- so the link a user imports is the very
+    configuration that was proven to carry traffic, and works in any client
+    that reads a VLESS link, not only in PattN and PattNG.
+
+    Nothing is added here. Each node is copied and *checked*: one that carries
+    a deferred parameter, is not TLS, or does not point at the health-check
+    endpoint raises, because publishing it as "plain" would claim a test that
+    never happened. Returns new nodes; names are given by the caller.
+    """
+    counts: dict = stats if stats is not None else {}
+    published: list[Node] = []
+    for node in nodes:
+        if not node.behind_cf:
+            copy = node.copy()
+            copy.latency_ms = node.latency_ms
+            published.append(copy)
+            continue
+        special = [key for key in node.params if key.lower() in DEFERRED_KEYS]
+        if special:
+            raise AssertionError(f"plain output: node carries {', '.join(special)}")
+        if node.security != "tls":
+            raise AssertionError(f"plain output: node is security={node.security!r}, not tls")
+        if (node.address, str(node.port)) != (HEALTHCHECK_ADDRESS, HEALTHCHECK_PORT):
+            raise AssertionError(
+                f"plain output: node points at {node.address}:{node.port},"
+                f" not the tested {HEALTHCHECK_ADDRESS}:{HEALTHCHECK_PORT}"
+            )
+        copy = node.copy()
+        copy.latency_ms = node.latency_ms   # Node.copy does not carry this
+        published.append(copy)
+    counts["plain_published"] = len(published)
     return published

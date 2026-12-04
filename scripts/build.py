@@ -32,8 +32,10 @@ from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+import gates  # noqa: E402
 import geo  # noqa: E402
 import healthcheck  # noqa: E402
+import sampling  # noqa: E402
 import stability  # noqa: E402
 import transform  # noqa: E402
 from nodes import parse_line  # noqa: E402
@@ -49,6 +51,12 @@ DEFAULT_SOURCES = (
 OUTPUT_DIR = os.environ.get("OUTPUT_DIR", REPO_ROOT)
 OUTPUT_FILE = "configs.txt"
 OUTPUT_FILE_BASE64 = "configs_base64.txt"
+# The plain output: no fm, dialMode or other special setting, exactly what the
+# health check tested. Works in any client that reads a VLESS link.
+PLAIN_FILE = "configs_plain.txt"
+PLAIN_FILE_BASE64 = "configs_plain_base64.txt"
+# The label of every file that carries fm/dialMode (special settings).
+SPECIAL_LABEL = "PattNG / PattN"
 COUNTRIES_DIR = "countries"
 COUNTRIES_INDEX = "index.json"
 FAMILIES = ("IPv4", "IPv6")
@@ -160,7 +168,7 @@ def decode_if_base64(text: str) -> str:
     return candidate if "://" in candidate else text
 
 
-def fetch_all(urls: list[str]) -> tuple[list[str], list[str]]:
+def fetch_all(urls: list[str], report=None, by_source: dict | None = None) -> tuple[list[str], list[str]]:
     """Fetch every source and return (lines, failed_urls).
 
     A source that fails does not sink the build -- the others still publish --
@@ -174,11 +182,17 @@ def fetch_all(urls: list[str]) -> tuple[list[str], list[str]]:
         except SystemExit as error:
             print(f"  ! {url}: {error}")
             failed.append(url)
+            if report is not None:
+                report.source(url, 0, 0, failed=True)
             continue
         found = body.splitlines()
         usable = sum(1 for line in found if parse_line(line) is not None)
+        if report is not None:
+            report.source(url, len(found), usable)
         print(f"  {url}\n      {len(found)} lines, {usable} usable configs")
         lines.extend(found)
+        if by_source is not None:
+            by_source.setdefault(url, []).extend(found)   # TASK 2: remember the origin
     return lines, failed
 
 
@@ -209,16 +223,34 @@ def fetch(url: str) -> str:
     raise SystemExit(f"could not fetch {url}: {last_error}")
 
 
-def cap_nodes(nodes: list, limit: int) -> list:
-    """Trim the pool to ``limit`` nodes.
+def cap_nodes(nodes: list, limit: int, stats: dict | None = None) -> list:
+    """Trim the pool to ``limit`` nodes, balanced across their sources.
 
-    This used to interleave two port buckets and rank source nodes above the
-    twins rule 9 invented. Rule 9 converts rather than duplicates now, so every
-    node is an original on port 443 and there is nothing left to balance or
-    rank -- the first ``limit`` will do, and keeping input order makes the
-    choice deterministic.
+    This used to keep the first ``limit`` in input order, so one huge upstream
+    list could crowd every other source out of the run (TASK 2). The split now
+    comes from sampling.sample(): a minimum share per source plus a share
+    weighted by historical yield. Within one source the order is kept, so the
+    choice stays deterministic; a pool under the limit is returned as is.
     """
-    return nodes if len(nodes) <= limit else nodes[:limit]
+    return sampling.sample(nodes, limit, stats)[0]
+
+
+def record_sampling(sample_report: dict, final_nodes: list) -> None:
+    """Write this run's per-source (given, passed) into data/sources.json."""
+    path = os.path.join(OUTPUT_DIR, sampling.STATS_FILE)
+    passed: dict[str, int] = {}
+    for node in final_nodes:
+        passed[node.source_url] = passed.get(node.source_url, 0) + 1
+    stats = sampling.record_run(
+        sampling.load(path),
+        given={url: info["given"] for url, info in sample_report.items()},
+        passed=passed,
+        tiny={url for url, info in sample_report.items() if info["mode"] == "tiny"},
+    )
+    try:
+        sampling.save(path, stats)
+    except OSError as error:   # history is a nicety; never fail a good build over it
+        print(f"  ! could not write {sampling.STATS_FILE}: {error}")
 
 
 def locate_xray() -> str:
@@ -257,9 +289,10 @@ def _stamp() -> str:
 def render(links: list[str], counts: dict, sources: list[str]) -> str:
     """configs.txt: a short, readable header, then every config."""
     header = [
-        f"#profile-title: {PROFILE_TITLE}",
+        f"#profile-title: {PROFILE_TITLE} | {SPECIAL_LABEL}",
         f"#profile-update-interval: {UPDATE_INTERVAL_DAYS}",
         f"#profile-web-page-url: {PROFILE_PAGE}",
+        f"# special settings (fm / dialMode): for {SPECIAL_LABEL}. Plain list for every client: {PLAIN_FILE}",
         (
             f"# {len(links)} configs from {len(links) // counts['published_variants']} healthy nodes"
             f" x {counts['published_variants']} variants,"
@@ -302,7 +335,7 @@ def render(links: list[str], counts: dict, sources: list[str]) -> str:
 def render_country(code: str, links: list[str], variants: int) -> str:
     """countries/XX.txt: the same subscription format, one country only."""
     header = [
-        f"#profile-title: {geo.profile_title(code)}",
+        f"#profile-title: {geo.profile_title(code)} | {SPECIAL_LABEL}",
         f"#profile-update-interval: {UPDATE_INTERVAL_DAYS}",
         f"#profile-web-page-url: {PROFILE_PAGE}",
         (
@@ -316,6 +349,36 @@ def render_country(code: str, links: list[str], variants: int) -> str:
     return "\n".join(header) + "\n" + "\n\n".join(links) + "\n"
 
 
+def render_plain(links: list[str], counts: dict, sources: list[str]) -> str:
+    """configs_plain.txt: the same subscription format, plain configs only."""
+    header = [
+        f"#profile-title: {PROFILE_TITLE} | Plain",
+        f"#profile-update-interval: {UPDATE_INTERVAL_DAYS}",
+        f"#profile-web-page-url: {PROFILE_PAGE}",
+        f"# {len(links)} plain configs, from {counts.get('final_total', 0)} tested",
+        f"# generated {_stamp()} from {len(sources)} source(s), listed in sources.txt",
+        "# plain: no fm, dialMode, ech, fp, cs, cp, esr or tut -- exactly the form that was health-checked",
+        f"# special settings for {SPECIAL_LABEL}: {OUTPUT_FILE}",
+    ]
+    return "\n".join(header) + "\n" + "\n\n".join(links) + "\n"
+
+
+def write_plain(links: list[str], counts: dict, sources: list[str]) -> None:
+    """configs_plain.txt and configs_plain_base64.txt. Rewritten only when what
+    the configs are changed (see signature), so the timestamp alone never causes
+    a commit; rewritten when either file is missing."""
+    path = os.path.join(OUTPUT_DIR, PLAIN_FILE)
+    base64_path = os.path.join(OUTPUT_DIR, PLAIN_FILE_BASE64)
+    if (os.path.exists(path) and os.path.exists(base64_path)
+            and signature(links) == signature(existing_links(path))):
+        print(f"{PLAIN_FILE} already up to date ({len(links)} configs); not rewriting")
+        return
+    document = render_plain(links, counts, sources)
+    with open(path, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(document)
+    with open(base64_path, "w", encoding="ascii", newline="\n") as handle:
+        handle.write(base64.b64encode(document.encode("utf-8")).decode("ascii") + "\n")
+    print(f"Wrote {path} ({len(links)} plain configs) and {base64_path}")
 def signature(links: list[str]) -> set:
     """What a list *is*, ignoring how its configs are numbered.
 
@@ -337,10 +400,16 @@ def family(link: str) -> str:
     return "IPv6" if "@[" in link.split("?", 1)[0] else "IPv4"
 
 
-def country_entries(links: list[str], codes: list[str], variants: int) -> list[dict]:
+def country_entries(links: list[str], codes: list[str], variants: int,
+                    owners: list[int] | None = None) -> list[dict]:
     """One entry per country, in published order (biggest first)."""
+    owners = owners or [i // variants for i in range(len(links))]
+    tested = {}
+    for code, owner in zip(codes, owners):
+        tested.setdefault(code, set()).add(owner)
     return [
-        {"code": code, "nodes": len(group) // variants, "configs": len(group)}
+        {"code": code, "nodes": len(tested[code]), "configs": len(group),
+         "families": sorted({family(link) for link in group})}
         for code, group in geo.group_by_country(links, codes).items()
     ]
 
@@ -420,11 +489,32 @@ def update_readmes(entries: list[dict]) -> None:
 
 
 def main() -> int:
+    """Run the build; always leaves data/run_report.json and a short summary."""
+    report = gates.RunReport()
     counts: dict = {}
+    try:
+        code = _main(counts, report)
+    except SystemExit as error:
+        report.finish("error", [str(error)])
+        report.absorb_counts(counts)
+        report.write(OUTPUT_DIR)
+        raise
+    if report.data["status"] == "running":
+        report.finish("ok" if code == 0 else "failed")
+    report.absorb_counts(counts)
+    report.write(OUTPUT_DIR)
+    print(report.summary())
+    return code
 
+
+def _main(counts: dict, report: "gates.RunReport") -> int:
     sources = load_sources()
     print(f"Fetching {len(sources)} source(s)")
-    lines, failed = fetch_all(sources)
+    report.begin("fetch")
+    raw_by_source: dict[str, list[str]] = {}
+    lines, failed = fetch_all(sources, report, raw_by_source)
+    report.end("fetch")
+    report.stage("raw lines", len(lines))
     counts["sources"] = len(sources)
     counts["sources_failed"] = len(failed)
 
@@ -449,13 +539,17 @@ def main() -> int:
     seen: set = set()
     nodes = []
     duplicates = 0
-    for line in lines:
+    tagged = [(origin, line) for origin, found in raw_by_source.items() for line in found]
+    if not tagged:   # a fetch_all that did not report origins: keep the lines, origin unknown
+        tagged = [("", line) for line in lines]
+    for origin, line in tagged:
         stripped = line.strip()
         if not stripped:
             continue
         node = parse_line(stripped)
         if node is None:
             continue
+        node.source_url = origin   # not part of identity(): dedupe is unchanged
         key = node.identity()
         if key in seen:
             duplicates += 1
@@ -463,6 +557,7 @@ def main() -> int:
         seen.add(key)
         nodes.append(node)
     counts["parsed"] = len(nodes)
+    report.stage("parsed+deduped", len(nodes))
     counts["duplicates_dropped"] = duplicates
     print(
         f"  {len(nodes)} distinct configs parsed"
@@ -481,7 +576,10 @@ def main() -> int:
         return 1
 
     print("Applying rules 1-12 (pre-health-check)")
+    report.begin("transform")
     transformed = transform.transform(nodes, counts)
+    report.end("transform")
+    report.stage("transformed", len(transformed))
     for key in (
         "dropped_vmess_cannot_carry_fm",
         "dropped_rule_1_security",
@@ -498,15 +596,22 @@ def main() -> int:
             print(f"  {key}: {counts[key]}")
     print(f"  {counts['final_total']} nodes to test")
 
+    sampling_stats = sampling.load(os.path.join(OUTPUT_DIR, sampling.STATS_FILE))
     if len(transformed) > MAX_NODES_TO_TEST:
         dropped = len(transformed) - MAX_NODES_TO_TEST
-        transformed = cap_nodes(transformed, MAX_NODES_TO_TEST)
+        transformed, sample_report = sampling.sample(transformed, MAX_NODES_TO_TEST, sampling_stats)
         counts["dropped_over_cap"] = dropped
         counts["final_total"] = len(transformed)
+        report.stage("capped", len(transformed))
         print(f"  capped to {MAX_NODES_TO_TEST} nodes for the health check"
-              f" ({dropped} dropped)")
+              f" ({dropped} dropped), balanced across sources:")
+        for url, info in sample_report.items():
+            print(f"    {info['given']:>6} of {info['available']:<7} {info['mode']:<5} {url}")
+    else:
+        sample_report = sampling.sample(transformed, MAX_NODES_TO_TEST, sampling_stats)[1]
 
     xray = None
+    pool_tested = len(transformed)
     if os.environ.get("SKIP_HEALTHCHECK") == "1":
         print("Skipping rule 14 (SKIP_HEALTHCHECK=1)")
         healthy = transformed
@@ -526,10 +631,15 @@ def main() -> int:
                 file=sys.stderr,
             )
             return 1
+        report.begin("healthcheck")
         healthy = healthcheck.check(xray, transformed, counts, rounds=rounds)
+        report.end("healthcheck")
         print(f"  {len(healthy)} healthy")
+        report.stage("healthy", len(healthy))
 
+    pool_passed = len(healthy)
     if len(healthy) < MIN_HEALTHY_NODES:
+        report.finish("refused", [f"only {len(healthy)} healthy nodes"])
         print(
             f"ERROR: only {len(healthy)} healthy nodes"
             f" (minimum {MIN_HEALTHY_NODES}); leaving {OUTPUT_FILE} untouched",
@@ -562,13 +672,15 @@ def main() -> int:
             located = {new: located[old] for new, old in enumerate(fast) if old in located}
             healthy = [healthy[i] for i in fast]
             measured = [measured[i] for i in fast]
+            report.stage("fast enough", len(healthy))
     cities = {id(node): city for node, (city, _) in zip(healthy, measured)}
     speeds = [speed for _, speed in measured]
     history_path = os.path.join(OUTPUT_DIR, STABILITY_FILE)
     history = stability.load(history_path)
+    # Saved only after the publish gates pass: a broken Xray run must not write
+    # an all-failed record into the history.
     if xray is not None:
         history = stability.update(history, transformed, healthy)
-        stability.save(history_path, history)
     # Most reliable first; the sort is stable, so latency breaks ties.
     order = sorted(range(len(healthy)),
                    key=lambda i: (-stability.score(history, healthy[i]), -speeds[i]))
@@ -592,10 +704,16 @@ def main() -> int:
         + f", publishing on {', '.join(endpoints)}"
     )
 
+    owners = transform.published_owners(arranged.nodes)
     codes = geo.name_published(published, arranged, [v.prefix_name for v in transform.VARIANTS],
-                               [cities.get(id(node), "") for node in arranged.nodes])
+                               [cities.get(id(node), "") for node in arranged.nodes], owners)
     links = [node.to_link() for node in published]
-    entries = country_entries(links, codes, variants)
+    # The plain output: the healthy nodes exactly as tested, named like the rest.
+    plain_published = transform.plain_nodes(arranged.nodes, counts)
+    geo.name_published(plain_published, arranged, [""],
+                       [cities.get(id(node), "") for node in arranged.nodes])
+    plain_links = [node.to_link() for node in plain_published]
+    entries = country_entries(links, codes, variants, owners)
     counts["country_summary"] = " · ".join(
         f"{geo.flag(entry['code'])} {entry['code'] if entry['code'] != geo.UNKNOWN else geo.UNKNOWN_NAME}"
         f" {entry['nodes']}"
@@ -605,15 +723,42 @@ def main() -> int:
     output_path = os.path.join(OUTPUT_DIR, OUTPUT_FILE)
     base64_path = os.path.join(OUTPUT_DIR, OUTPUT_FILE_BASE64)
     main_links = [link for link in links if family(link) == "IPv4"]
+    report.stage("published", len(links))
+    report.set_countries(codes)
+
+    # Publish gates: nothing below this point may run if the list is worse than
+    # it should be. No output file has been written yet.
+    problems = gates.check_gates(
+        links=links + plain_links,
+        main_links=main_links,
+        codes=codes,
+        unknown_code=geo.UNKNOWN,
+        committed_count=len(existing_links(output_path)),
+        pool_size=None if xray is None else pool_tested,
+        pool_passed=pool_passed,
+        header_lines=render(main_links, {**counts, "published_variants": 1}, sources).splitlines()[:12],
+    )
+    if problems:
+        report.finish("refused", problems)
+        for problem in problems:
+            print(f"ERROR: publish gate: {problem}", file=sys.stderr)
+        print("ERROR: leaving the published files untouched", file=sys.stderr)
+        return 1
+    if xray is not None:
+        stability.save(history_path, history)
+        # Only a real run that passed every gate says anything about how good
+        # each source is, so only now is its yield written down (TASK 2).
+        record_sampling(sample_report, arranged.nodes)
     stable_links = [
         link for index, link in enumerate(links)
-        if stable[index // variants] and family(link) == "IPv4"
+        if stable[owners[index]] and family(link) == "IPv4"
     ]
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     write_text(
         os.path.join(OUTPUT_DIR, STABLE_FILE),
         "\n".join([f"#profile-title: {geo.GITHUB_ID} | Stable", "\n\n".join(stable_links)]) + "\n",
     )
+    write_plain(plain_links, counts, sources)
     countries_ready = os.path.exists(base64_path) and os.path.exists(
         os.path.join(OUTPUT_DIR, COUNTRIES_DIR, COUNTRIES_INDEX)
     ) and os.path.isdir(os.path.join(OUTPUT_DIR, COUNTRIES_DIR, "IPv4")

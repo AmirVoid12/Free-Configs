@@ -13,12 +13,14 @@ Canada-01 │Toronto 🇨🇦
 
 ## Subscriptions
 
-Add one link to a client such as [PattNG](https://github.com/patterniha/PattNG) / [PattN](https://github.com/patterniha/PattN).
+The lists below carry special settings (`fm`, `dialMode` and similar) and are labelled **PattNG / PattN**: add one link to [PattNG](https://github.com/patterniha/PattNG) / [PattN](https://github.com/patterniha/PattN). For any other client use the **plain** list, which has no `fm`, `dialMode` or other special setting and is exactly the form that was health-checked.
 
 | What you want | Link |
 | --- | --- |
 | Everything, country by country | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt` |
 | Everything, base64 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_base64.txt` |
+| Plain, no special settings (other clients) | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_plain.txt` |
+| Plain, base64 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_plain_base64.txt` |
 | One country only | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/US.txt` (replace `US` with any code below) |
 
 `countries/index.json` lists every country that currently has a node, with counts and links.
@@ -122,3 +124,5 @@ Nodes slower than 100 KB/s are left out. All tests run on GitHub servers, **not 
 ## Test from inside Iran (free)
 
 With the VPN off: `python3 scripts/iran_test.py --push`. It tests the published configs on your own connection and writes the best 20 to `iran/<ISP>.txt`. Needs `bin/xray` (patterniha/Xray-core).
+
+> Note: all quality tests (latency, download, upload) run on GitHub-hosted servers outside Iran, so a measured upload does not equal the upload you will get from an Iranian ISP.

@@ -12,6 +12,7 @@ import base64
 import contextlib
 import http.client
 import io
+import re
 import json
 import os
 import shutil
@@ -26,10 +27,20 @@ from urllib.parse import quote
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+# The publish gates (TASK 1) refuse small lists by design. The fixtures here are
+# tiny, so the default floors are lowered for the whole run; the gate tests
+# further down set the real thresholds explicitly.
+for _name, _value in (("MIN_PUBLISHED", "1"), ("MIN_COUNTRIES", "0"), ("MIN_PASS_RATE", "0")):
+    os.environ.setdefault(_name, _value)
+
 import build  # noqa: E402
 import geo  # noqa: E402
 import healthcheck  # noqa: E402
 import transform  # noqa: E402
+# The older rules tests use made-up hosts and assume Cloudflare-fronted nodes.
+_real_is_cf = transform.is_cloudflare
+transform.is_cloudflare = lambda node: True
+transform.prefetch_cloudflare = lambda nodes: None
 from nodes import Node, parse_line  # noqa: E402
 
 # What transform.py ships is configuration, and any legal list is a valid one:
@@ -1081,6 +1092,13 @@ finally:
     transform.VARIANTS, transform.VARIANTS_ENCODED = real_variants_mip, real_variants_encoded_mip
     transform.HEALTHCHECK_ADDRESS, transform.HEALTHCHECK_PORT = real_healthcheck_mip
 
+# TASK 4 stopped publishing the source comment (KEEP_SOURCE_COMMENT = False). The
+# sections from here to "parser edge cases" pin the naming machinery for the
+# case where comments ARE kept, so they run with the flag switched on; the
+# published default is tested in the advertising section.
+_real_keep_comment = transform.KEEP_SOURCE_COMMENT
+transform.KEEP_SOURCE_COMMENT = True
+
 # --- names are pinned across versions --------------------------------------
 # Every check above compares names computed by the same code, so a change to
 # how names are made -- what the hash covers, its format -- would pass them all
@@ -1342,6 +1360,8 @@ finally:
     transform.VARIANTS, transform.VARIANTS_ENCODED = real_variants_prefix, real_variants_encoded_prefix
 check(final_tag == baseline_name,
       "naming: five cycles of re-ingestion leave the name the first build gave it")
+
+transform.KEEP_SOURCE_COMMENT = _real_keep_comment
 
 # --- parser edge cases -----------------------------------------------------
 
@@ -1809,10 +1829,16 @@ try:
     # Built here rather than with survivors(): the health-check tests above
     # reuse that name for a list.
     two_nodes = [n for i in range(2) for n in one(**{**BASE, "host": f"s{i}.example"})]
-    shipped_names = [n.tag for n in transform.finalise(two_nodes, {})]
+    transform.KEEP_SOURCE_COMMENT = True   # this check pins prefix + comment naming
+    try:
+        shipped_names = [n.tag for n in transform.finalise(two_nodes, {})]
+    finally:
+        transform.KEEP_SOURCE_COMMENT = _real_keep_comment
     check(len(shipped_names) == 2 * len(SHIPPED_VARIANTS) == len(set(shipped_names)),
           "shipped: every shipped variant of every node gets a name of its own")
-    check(all(name.startswith(f"{variant.prefix_name} name | " if variant.prefix_name else "name | ")
+    # The head after the prefix is the host now: clean_ads (TASK 4) empties the
+    # "#name" comment before it can be used, so only the prefix is pinned here.
+    check(all(name.startswith(f"{variant.prefix_name} s" if variant.prefix_name else "s")
               for name, variant in zip(shipped_names, SHIPPED_VARIANTS * 2)),
           "shipped: each shipped variant's names start with its prefix_name")
 finally:
@@ -2296,7 +2322,7 @@ def run_build(source_urls: str, **extra_env) -> tuple[subprocess.CompletedProces
 
 
 GOOD_BODY = (
-    b"vless://22222222-2222-2222-2222-222222222222@9.9.9.9:2053"
+    b"vless://22222222-2222-2222-2222-222222222222@104.16.1.1:2053"
     b"?security=tls&type=ws&host=live.example&path=/#ok\n"
 )
 
@@ -2363,13 +2389,13 @@ check("Traceback" not in completed.stderr, "sources: a malformed URL reports, no
 # surviving copy still has to reach configs.txt.
 UID = "44444444-4444-4444-4444-444444444444"
 SAME = (
-    f"vless://{UID}@9.9.9.9:2053?security=tls&type=ws&host=live.example&path=/#FIRST NAME\n"
+    f"vless://{UID}@104.16.1.1:2053?security=tls&type=ws&host=live.example&path=/#FIRST NAME\n"
     # identical node, different display name
-    f"vless://{UID}@9.9.9.9:2053?security=tls&type=ws&host=live.example&path=/#second name\n"
+    f"vless://{UID}@104.16.1.1:2053?security=tls&type=ws&host=live.example&path=/#second name\n"
     # identical node, query parameters in a different order
-    f"vless://{UID}@9.9.9.9:2053?path=/&host=live.example&type=ws&security=tls#third name\n"
+    f"vless://{UID}@104.16.1.1:2053?path=/&host=live.example&type=ws&security=tls#third name\n"
     # identical node again, both differences at once
-    f"vless://{UID}@9.9.9.9:2053?type=ws&security=tls&path=/&host=live.example#fourth\n"
+    f"vless://{UID}@104.16.1.1:2053?type=ws&security=tls&path=/&host=live.example#fourth\n"
 ).encode()
 
 completed, _, produced = run_build(serve(SAME))
@@ -2397,7 +2423,7 @@ check(a.identity() != c.identity(),
 # The cap has to be wired into the build, not just implemented. Six distinct
 # nodes become twelve after rule 9; a cap of 4 must leave exactly 4.
 SIX = "".join(
-    f"vless://55555555-5555-5555-5555-55555555555{i}@9.9.9.9:2053"
+    f"vless://55555555-5555-5555-5555-55555555555{i}@104.16.1.1:2053"
     f"?security=tls&type=ws&host=c{i}.example&path=/#n{i}\n"
     for i in range(6)
 ).encode()
@@ -2669,7 +2695,7 @@ class _StandIn:
 
 
 FIVE_BODY = "".join(
-    f"vless://66666666-6666-6666-6666-66666666666{i}@9.9.9.9:2053"
+    f"vless://66666666-6666-6666-6666-66666666666{i}@104.16.1.1:2053"
     f"?security=tls&type=ws&host=n{i}.example&path=/#src{i}\n"
     for i in range(5)
 ).encode()
@@ -2911,6 +2937,443 @@ _wf = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".gith
 check("gh release create" in _wf and "steps.commit.outputs.committed == 'true'" in _wf
       and "--notes-file release-notes.md" in _wf, "workflow: publishes a release only after a real commit")
 check("countries/index.json" in _wf, "workflow: fails loudly when countries/ was not written")
+
+# --- the plain output (configs_plain.txt) ------------------------------------
+
+_special_source = {**BASE, "fm": "junk", "dialMode": "junk", "fp": "chrome", "cs": "TLS_AES_256_GCM_SHA384"}
+_tested = one(**_special_source)
+_plain = transform.plain_nodes(_tested, {})
+check(len(_plain) == len(_tested) == 1, "plain: one plain config per healthy node")
+check(_plain[0].to_link() == _tested[0].to_link(),
+      "plain: the published link is exactly the link that was health-checked")
+check(all(not _plain[0].has(key) for key in transform.VARIANT_KEYS),
+      "plain: no fm, dialMode, ech, echOutbound, fp, cs, cp, esr or tut")
+check((_plain[0].address, str(_plain[0].port), _plain[0].security)
+      == (transform.HEALTHCHECK_ADDRESS, transform.HEALTHCHECK_PORT, "tls"),
+      "plain: tls on the tested endpoint")
+check(_plain[0] is not _tested[0], "plain: input nodes are copied, not mutated")
+_refused = 0
+for _special in transform.finalise(_tested, {}):
+    try:
+        transform.plain_nodes([_special], {})
+    except AssertionError:
+        _refused += 1
+check(_refused == len(transform.VARIANTS) and _refused > 0,
+      "plain: a node published with special settings is refused, never passed off as plain")
+
+_root = tempfile.mkdtemp()
+_real_out = build.OUTPUT_DIR
+try:
+    build.OUTPUT_DIR = _root
+    _links = [node.to_link() for node in _plain]
+    build.write_plain(_links, {"final_total": 3}, ["s"])
+    _text = open(os.path.join(_root, build.PLAIN_FILE), encoding="utf-8").read()
+    _decoded = base64.b64decode(open(os.path.join(_root, build.PLAIN_FILE_BASE64), "rb").read()).decode("utf-8")
+    check(_decoded == _text, "plain: the base64 file decodes to the plain file")
+    _body = [line for line in _text.splitlines() if line and not line.startswith("#")]
+    check(_body == _links and not any(f"{key}=" in _text.split("\n\n", 1)[-1] for key in ("fm", "dialMode")),
+          "plain: the file holds exactly the plain links, none with fm or dialMode")
+    _stamp_before = os.stat(os.path.join(_root, build.PLAIN_FILE)).st_mtime_ns
+    build.write_plain(_links, {"final_total": 3}, ["s"])
+    check(os.stat(os.path.join(_root, build.PLAIN_FILE)).st_mtime_ns == _stamp_before,
+          "plain: unchanged configs are not rewritten")
+    os.remove(os.path.join(_root, build.PLAIN_FILE_BASE64))
+    build.write_plain(_links, {"final_total": 3}, ["s"])
+    check(os.path.exists(os.path.join(_root, build.PLAIN_FILE_BASE64)), "plain: a missing base64 file comes back")
+finally:
+    build.OUTPUT_DIR = _real_out
+    shutil.rmtree(_root, ignore_errors=True)
+check(build.SPECIAL_LABEL == "PattNG / PattN"
+      and build.SPECIAL_LABEL in build.render(["vless://x"], {"published_variants": 2}, ["s"]).splitlines()[0],
+      "label: the special-settings list is titled PattNG / PattN")
+check(build.SPECIAL_LABEL in build.render_country("US", ["vless://x"], 1).splitlines()[0],
+      "label: country lists with special settings carry PattNG / PattN")
+check(build.SPECIAL_LABEL not in build.render_plain(["vless://x"], {}, ["s"]).splitlines()[0],
+      "label: the plain list is not labelled PattNG / PattN")
+# --- lanes: Cloudflare and direct (TASK 3) -------------------------------------
+
+_saved_is_cf = transform.is_cloudflare
+transform.is_cloudflare = lambda node: node.address.startswith("104.16.")
+U = "11111111-1111-1111-1111-111111111111"
+direct_links = [
+    f"vless://{U}@9.9.9.9:8443?security=reality&type=tcp&sni=x.example&pbk=K&sid=1&fp=chrome&flow=xtls-rprx-vision#d1",
+    f"vless://{U}@9.9.9.9:12345?security=none&type=grpc&serviceName=svc#d2",
+    f"trojan://pw@9.9.9.8:2096?security=tls&type=ws&host=h.example&alpn=h2&allowInsecure=0#d3",
+]
+cf_link = f"vless://{U}@104.16.1.1:2053?security=tls&type=ws&host=cf.example&path=/#c1"
+mixed = [parse_line(x) for x in direct_links + [cf_link]]
+before = {(n.address, n.port): dict(n.params) for n in mixed[:2]}
+out = transform.transform(mixed, {})
+check(len(out) == 4, "lanes: reality/tcp/any-port/host-less direct nodes and the CF node all survive")
+direct_out = [n for n in out if not n.behind_cf]
+cf_out = [n for n in out if n.behind_cf]
+check(len(direct_out) == 3 and len(cf_out) == 1, "lanes: behind_cf splits the pool into 3 direct and 1 CF")
+check(all(before.get((n.address, n.port)) == dict(n.params) for n in direct_out if n.scheme == "vless"),
+      "lanes: direct nodes are unmodified (address, port, params)")
+check(not any(k.lower() == "allowinsecure" for n in direct_out for k in n.params),
+      "lanes: direct nodes still lose allowInsecure")
+check(cf_out[0].address == transform.HEALTHCHECK_ADDRESS and cf_out[0].security == "tls",
+      "lanes: the CF node is still rewritten to the health-check endpoint")
+fin = transform.finalise(out, {})
+check(sum(1 for n in fin if not n.behind_cf) == 3 and sum(1 for n in fin if n.behind_cf) == len(transform.VARIANTS),
+      "lanes: both kinds appear in the published list, variants only on CF")
+check({transform.node_label(n) for n in fin} == {"CF", "Direct"}, "lanes: labels are CF and Direct")
+# DNS failure: flagged, never raises, direct lane
+transform._cf_dns_failed.add("nodns.example")
+unk = parse_line(f"vless://{U}@nodns.example:443?security=tls&type=ws&host=nodns.example#u")
+res = transform.transform([unk], {})
+check(len(res) == 1 and res[0].cf_unknown and not res[0].behind_cf, "lanes: DNS failure -> direct lane with cf_unknown")
+transform.is_cloudflare = _saved_is_cf
+
+# --- advertising removal (TASK 4) ---------------------------------------------
+
+AD_PATHS = ["/?Telegram---CHANNEL", "/@ProxyKing", "/t.me/vpnfree", "/tg_vpn", "/tg-vpn?ed=2048",
+            "/join-@somechan", "/vip@freeconf", "/telegram", "/channel @abcd", "/https://t.me/x",
+            "/?telegram=1&ed=2048", "/www.spam.com/ws"]
+for ad_path in AD_PATHS:
+    n = parse_line(link(security="tls", type="ws", host="a.example", path=ad_path))
+    ok = transform.clean_ads(n)
+    cleaned = n.get("path")
+    check(ok and not transform._has_ad(cleaned), f"ads: path {ad_path!r} is cleaned")
+    if "ed=2048" in ad_path:
+        check(cleaned.endswith("ed=2048"), f"ads: ed=2048 survives in {ad_path!r}")
+for ad_svc in ["@vpnchan", "t.me/vpn", "telegram", "tg_free"]:
+    n = parse_line(link(security="tls", type="grpc", serviceName=ad_svc, host="a.example"))
+    check(not transform.clean_ads(n) or not transform._has_ad(n.get("serviceName")),
+          f"ads: serviceName {ad_svc!r} cleaned or node dropped")
+for field_ in ("host", "sni"):
+    n = parse_line(link(security="tls", type="ws", **{field_: "t.me"}))
+    check(not transform.clean_ads(n), f"ads: ad in functional {field_} drops the node")
+n = parse_line(link(security="tls", type="ws", host="a.example", remark="join @mychannel", path="/x"))
+check(transform.clean_ads(n) and not n.has("remark"), "ads: ad in editable query value is removed")
+n = parse_line(link(security="tls", type="ws", host="a.example", path="/x") .replace("#name", "#@adhandle vip"))
+check(transform.clean_ads(n) and n.tag == "", "ads: ad in the name is cleared")
+for good in ("/ws?ed=2048", "/api/v1", "/", "/download/file"):
+    n = parse_line(link(security="tls", type="ws", host="a.example", path=good))
+    transform.clean_ads(n)
+    check(n.get("path") == good, f"ads: legitimate path {good!r} untouched")
+check(transform.KEEP_SOURCE_COMMENT is False, "ads: source comments are not published")
+
+# --- source tracking and fair sampling (TASK 2) -----------------------------
+import sampling  # noqa: E402
+from datetime import datetime, timedelta, timezone  # noqa: E402
+
+NOW = datetime(2026, 12, 4, 12, 0, tzinfo=timezone.utc)
+
+
+def pool_of(url: str, size: int) -> list[Node]:
+    return [Node("vless", f"u{i}", f"{url[-1]}{i}.example", "443", {}, source_url=url) for i in range(size)]
+
+
+SRC_BIG, SRC_A, SRC_B = "https://x.example/big", "https://x.example/a", "https://x.example/b"
+mixed = pool_of(SRC_BIG, 100000) + pool_of(SRC_A, 500) + pool_of(SRC_B, 500)
+picked, rep = sampling.sample(mixed, 1000, None, NOW)
+seen_urls = {n.source_url for n in picked}
+check(len(picked) == 1000, "sampling: the cap of 1000 is met exactly")
+check(seen_urls == {SRC_BIG, SRC_A, SRC_B}, "sampling: 100000/500/500 with cap 1000 -> all three sources appear")
+check(all(info["given"] >= sampling.MIN_SHARE_ABSOLUTE for info in rep.values()),
+      "sampling: every source gets at least the minimum share")
+check(sum(info["given"] for info in rep.values()) == 1000, "sampling: report adds up to the cap")
+check(rep[SRC_A]["given"] > 100 and rep[SRC_B]["given"] > 100, "sampling: small sources are not starved")
+check(sampling.sample(mixed, 1000, None, NOW)[0] == picked, "sampling: the choice is deterministic")
+positions = {id(n): i for i, n in enumerate(mixed)}
+check([positions[id(n)] for n in picked] == sorted(positions[id(n)] for n in picked),
+      "sampling: the selection keeps input order")
+small = pool_of(SRC_A, 30)
+check(sampling.sample(small, 100, None, NOW)[0] is small, "sampling: a pool under the cap is returned untouched")
+check(sampling.sample([], 10, None, NOW)[0] == [], "sampling: an empty pool is handled")
+check(len(build.cap_nodes(mixed, 1000)) == 1000
+      and {n.source_url for n in build.cap_nodes(mixed, 1000)} == {SRC_BIG, SRC_A, SRC_B},
+      "sampling: build.cap_nodes is source balanced")
+tiny_cap = sampling.sample(mixed, 7, None, NOW)[0]
+check(len(tiny_cap) == 7, "sampling: a cap smaller than the number of sources still yields exactly the cap")
+
+# Historical yield steers the shared part of the budget.
+good_hist = {"version": 1, "sources": {
+    SRC_BIG: {"runs": [{"t": "2026-12-01T00:00:00Z", "given": 1000, "passed": 5}]},
+    SRC_A: {"runs": [{"t": "2026-12-01T00:00:00Z", "given": 400, "passed": 200}]},
+}}
+even = pool_of(SRC_BIG, 5000) + pool_of(SRC_A, 5000)
+_, rep2 = sampling.sample(even, 2000, good_hist, NOW)
+check(rep2[SRC_A]["given"] > rep2[SRC_BIG]["given"], "sampling: a high-yield source gets the bigger share")
+check(rep2[SRC_BIG]["given"] >= sampling.MIN_SHARE_ABSOLUTE, "sampling: a poor source keeps its minimum share")
+
+# Demotion after DEMOTE_AFTER_RUNS zero-yield runs, retry about weekly.
+dead = {"version": 1, "sources": {SRC_A: {
+    "runs": [{"t": "2026-11-20T00:00:00Z", "given": 300, "passed": 0}] * sampling.DEMOTE_AFTER_RUNS,
+    "last_full": (NOW - timedelta(days=2)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+}}}
+check(sampling.is_demoted(dead, SRC_A), "demotion: 10 zero-yield runs in a row demote a source")
+check(not sampling.is_demoted(dead, SRC_B), "demotion: a source with no history is not demoted")
+nine = {"version": 1, "sources": {SRC_A: {"runs": dead["sources"][SRC_A]["runs"][:9]}}}
+check(not sampling.is_demoted(nine, SRC_A), "demotion: 9 runs are not enough")
+broken = {"version": 1, "sources": {SRC_A: {"runs": dead["sources"][SRC_A]["runs"][:9]
+                                            + [{"t": "x", "given": 300, "passed": 12}]}}}
+check(not sampling.is_demoted(broken, SRC_A), "demotion: one productive run among the last ten prevents it")
+silent = {"version": 1, "sources": {SRC_A: {"runs": dead["sources"][SRC_A]["runs"] + [{"t": "x", "given": 0, "passed": 0}] * 5}}}
+check(sampling.is_demoted(silent, SRC_A), "demotion: runs that gave no nodes (fetch failed) are ignored")
+two = pool_of(SRC_A, 5000) + pool_of(SRC_B, 5000)
+_, rep3 = sampling.sample(two, 1000, dead, NOW)
+check(rep3[SRC_A]["mode"] == "tiny" and rep3[SRC_A]["given"] <= sampling.DEMOTED_SAMPLE,
+      "demotion: a demoted source is tested with a tiny sample only")
+check(rep3[SRC_B]["given"] >= 1000 - sampling.DEMOTED_SAMPLE - 1, "demotion: the budget it frees goes to the others")
+due = {"version": 1, "sources": {SRC_A: {**dead["sources"][SRC_A],
+       "last_full": (NOW - timedelta(days=8)).strftime("%Y-%m-%dT%H:%M:%SZ")}}}
+_, rep4 = sampling.sample(two, 1000, due, NOW)
+check(rep4[SRC_A]["mode"] == "full" and rep4[SRC_A]["given"] > 100, "demotion: after 7 days the source is retried in full")
+never = {"version": 1, "sources": {SRC_A: {"runs": dead["sources"][SRC_A]["runs"]}}}
+check(sampling.sample(two, 1000, never, NOW)[1][SRC_A]["mode"] == "full",
+      "demotion: a demoted source with no recorded full try is retried")
+
+# Recording: runs are trimmed, entries are never deleted, tiny runs do not refresh the retry clock.
+stats = {"version": 1, "sources": {}}
+for day in range(sampling.HISTORY_RUNS + 5):
+    sampling.record_run(stats, {SRC_A: 100, SRC_B: 0}, {SRC_A: 3}, set(), NOW + timedelta(days=day))
+check(len(stats["sources"][SRC_A]["runs"]) == sampling.HISTORY_RUNS, "record: only the last N runs are kept")
+check(SRC_B not in stats["sources"], "record: a source that gave nothing is not recorded")
+stamp_before = stats["sources"][SRC_A]["last_full"]
+sampling.record_run(stats, {SRC_A: 20}, {}, {SRC_A}, NOW + timedelta(days=99))
+check(stats["sources"][SRC_A]["last_full"] == stamp_before, "record: a tiny run does not count as a full try")
+check(stats["sources"][SRC_A]["runs"][-1] == {"t": "2027-03-13T12:00:00Z", "given": 20, "passed": 0},
+      "record: (given, passed) are stored per run")
+
+workdir = tempfile.mkdtemp(prefix="sampling-test-")
+try:
+    path = os.path.join(workdir, "data", "sources.json")
+    sampling.save(path, stats)
+    check(sampling.load(path) == stats, "persist: sources.json round-trips")
+    with open(path, "w", encoding="utf-8") as handle:
+        handle.write("{not json")
+    check(sampling.load(path) == {"version": 1, "sources": {}}, "persist: a corrupt history file means no history")
+    check(sampling.load(os.path.join(workdir, "missing.json")) == {"version": 1, "sources": {}},
+          "persist: a missing history file means no history")
+    listing = os.path.join(workdir, "sources.txt")
+    with open(listing, "w", encoding="utf-8") as handle:
+        handle.write(SRC_A + "\n")
+    sampling.save(path, sampling.record_run(sampling.load(path), {SRC_A: 5}, {}, set(), NOW))
+    with open(listing, encoding="utf-8") as handle:
+        check(handle.read() == SRC_A + "\n", "persist: sources.txt is never touched by the history")
+finally:
+    shutil.rmtree(workdir, ignore_errors=True)
+
+# source_url is metadata, not identity.
+twin_a = Node("vless", "u", "h.example", "443", {"type": "ws"}, source_url=SRC_A)
+twin_b = Node("vless", "u", "h.example", "443", {"type": "ws"}, source_url=SRC_B)
+check(twin_a.identity() == twin_b.identity(), "source: source_url is not part of Node.identity()")
+check(twin_a.copy().source_url == SRC_A, "source: Node.copy keeps source_url")
+check(Node("vless", "u", "h", "443").source_url == "", "source: source_url defaults to empty")
+
+# fetch_all remembers where each line came from, and dedupe still goes by identity.
+real_fetch = build.fetch
+bodies = {SRC_A: "vless://u@h.example:443?type=ws#one\n", SRC_B: "vless://u@h.example:443?type=ws#two\n"}
+build.fetch = lambda url: bodies[url]
+try:
+    origin_map: dict = {}
+    got_lines, got_failed = build.fetch_all([SRC_A, SRC_B], None, origin_map)
+finally:
+    build.fetch = real_fetch
+check(not got_failed and len(got_lines) == 2, "source: fetch_all still returns every line")
+check(list(origin_map) == [SRC_A, SRC_B] and all(len(v) == 1 for v in origin_map.values()),
+      "source: fetch_all reports the lines of each source separately")
+
+# --- publish gates and run report (TASK 1) ----------------------------------
+import gates  # noqa: E402
+
+
+def _snapshot(root: str) -> dict:
+    """Every file under root except data/ (the report is always written)."""
+    found = {}
+    for folder, _, names in os.walk(root):
+        if os.path.relpath(folder, root).split(os.sep)[0] == "data":
+            continue
+        for name in names:
+            path = os.path.join(folder, name)
+            with open(path, "rb") as handle:
+                found[os.path.relpath(path, root)] = handle.read()
+    return found
+
+
+def run_gate_case(env: dict, old_count: int = 3, passing: int = 5, poison: bool = False):
+    """One build over FIVE_BODY with fake Xray, on top of ``old_count`` published
+    configs. Returns (exit code, files before, files after, report dict, output)."""
+    staging = tempfile.mkdtemp(prefix="free-configs-gate-")
+    try:
+        with _StandIn():
+            old = "#old header\n" + "".join(
+                f"vless://00000000-0000-0000-0000-000000000000@old{i}.example:443"
+                f"?security=tls&type=ws&host=old{i}.example#old{i}\n" for i in range(old_count))
+            os.makedirs(os.path.join(staging, "countries", "IPv4"))
+            for name, text in (("configs.txt", old), ("configs_base64.txt", "b2xk\n"),
+                               (os.path.join("countries", "IPv4", "US.txt"), "old us\n")):
+                with open(os.path.join(staging, name), "w", encoding="utf-8", newline="\n") as handle:
+                    handle.write(text)
+
+            def fake_check(xray, nodes, stats=None, rounds=3):
+                ordered = sorted(nodes, key=lambda n: n.host)[:passing]
+                for latency, node in enumerate(ordered, start=10):
+                    node.latency_ms = latency
+                return ordered
+
+            healthcheck.check = fake_check
+            healthcheck.locate = lambda xray, nodes, stats=None: {
+                i: COUNTRY_OF_HOST[n.host.split(".")[0]] for i, n in enumerate(nodes)}
+            build.OUTPUT_DIR = staging
+            os.environ.pop("SKIP_HEALTHCHECK", None)
+            os.environ["SOURCE_URLS"] = serve(FIVE_BODY)
+            os.environ.update(env)
+            before = _snapshot(staging)
+            real_name = geo.name_published
+            if poison:
+                def poisoned(published, *args, **kw):
+                    result = real_name(published, *args, **kw)
+                    for node in published:
+                        node.tag += " t.me/somechannel"
+                    return result
+                geo.name_published = poisoned
+            out = io.StringIO()
+            err = io.StringIO()
+            try:
+                with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+                    code = build.main()
+            finally:
+                geo.name_published = real_name
+            after = _snapshot(staging)
+            report_path = os.path.join(staging, "data", "run_report.json")
+            report = {}
+            if os.path.exists(report_path):
+                with open(report_path, encoding="utf-8") as handle:
+                    report = json.load(handle)
+            return code, before, after, report, out.getvalue() + err.getvalue()
+    finally:
+        shutil.rmtree(staging, ignore_errors=True)
+
+
+GATE_CASES = [
+    ("MIN_PUBLISHED", {"MIN_PUBLISHED": "1000", "MIN_COUNTRIES": "0"}, {}, "MIN_PUBLISHED"),
+    ("MIN_COUNTRIES", {"MIN_PUBLISHED": "1", "MIN_COUNTRIES": "3"}, {}, "MIN_COUNTRIES"),
+    ("shrink below 50%", {"MIN_PUBLISHED": "1", "MIN_COUNTRIES": "0"}, {"old_count": 40}, "currently committed"),
+    ("advertising scan", {"MIN_PUBLISHED": "1", "MIN_COUNTRIES": "0"}, {"poison": True}, "advertising"),
+    ("pool pass rate", {"MIN_PUBLISHED": "1", "MIN_COUNTRIES": "0", "MIN_PASS_RATE": "0.9"},
+     {"passing": 2}, "pass rate"),
+]
+for label, env_, kwargs_, needle in GATE_CASES:
+    code, before, after, rep, text = run_gate_case(env_, **kwargs_)
+    check(code == 1, f"gate {label}: the run fails with exit 1")
+    check(after == before, f"gate {label}: every previously published file is untouched")
+    check(rep.get("status") == "refused" and any(needle in g for g in rep.get("gates", [])),
+          f"gate {label}: run_report.json records the refusal and its reason")
+    check("publish gate" in text and needle in text, f"gate {label}: the reason is printed")
+
+code, before, after, rep, text = run_gate_case(
+    {"MIN_PUBLISHED": "1", "MIN_COUNTRIES": "0", "FORCE_PUBLISH": "1"}, old_count=40)
+check(code == 0 and after != before, "gate shrink: FORCE_PUBLISH=1 lets a smaller list through")
+check(rep.get("status") == "ok" and rep.get("gates") == [], "gate shrink: the forced run reports ok")
+
+code, before, after, rep, text = run_gate_case({"MIN_PUBLISHED": "5", "MIN_COUNTRIES": "2"})
+check(code == 0 and after != before, "gates: a list that passes every gate is published")
+check({"sources", "funnel", "dropped", "countries", "timings_s", "status"} <= set(rep),
+      "report: run_report.json carries sources, funnel, drops, countries and timings")
+check(rep["countries"] == {"US": 3 * V_, "DE": 2 * V_} or sum(rep["countries"].values()) >= 5,
+      "report: per-country counts are present")
+check(any(step["stage"] == "published" for step in rep["funnel"]), "report: the funnel has a published stage")
+check("Run report:" in text, "report: a short human summary is printed")
+
+# check_gates itself.
+ok_args = dict(links=["vless://u@h:443#a"] * 50, main_links=["x"] * 50, codes=["US", "DE", "FR"] * 20,
+               unknown_code="??", committed_count=60, pool_size=1000, pool_passed=100)
+_saved_env = {k: os.environ.get(k) for k in ("MIN_PUBLISHED", "MIN_COUNTRIES", "MIN_PASS_RATE")}
+for _k in _saved_env:
+    os.environ.pop(_k, None)   # the real defaults, not the lowered ones the fixtures use
+check(gates.check_gates(**ok_args) == [], "check_gates: a healthy list has no problems")
+check(gates.check_gates(**{**ok_args, "pool_size": None, "pool_passed": None}) == [],
+      "check_gates: pool_size None turns the pass-rate gate off")
+check(any("MIN_PUBLISHED" in p for p in gates.check_gates(**{**ok_args, "links": ["x"] * 39})),
+      "check_gates: 39 configs is under the default minimum of 40")
+check(any("pass rate" in p for p in gates.check_gates(**{**ok_args, "pool_passed": 2})),
+      "check_gates: 2 of 1000 passing is refused as a broken check")
+check(not any("pass rate" in p for p in gates.check_gates(**{**ok_args, "pool_passed": 6})),
+      "check_gates: 0.6% passing clears the pass-rate gate")
+check(any("countries" in p for p in gates.check_gates(**{**ok_args, "codes": ["US", "US", "??"]})),
+      "check_gates: unknown does not count as a country")
+for _k, _v in _saved_env.items():
+    if _v is not None:
+        os.environ[_k] = _v
+check(not gates.ad_hits("vless://uuid@host.example:443?security=tls#USA-01 | NYC"),
+      "ads scan: the userinfo '@' of a link is not a handle")
+check(gates.ad_hits("vless://u@h:443#join @mychan") and gates.ad_hits("#profile-title: t.me/x"),
+      "ads scan: handles and t.me in names and headers are caught")
+
+# --- cleanliness gate (TASK 8) -------------------------------------------------
+
+_U8 = "11111111-1111-1111-1111-111111111111"
+_BAD8 = {
+    "invalid_uuid": f"vless://zzz@1.2.3.4:443?security=tls&type=ws&host=a.example#x",
+    "empty_password": "trojan://@1.2.3.4:443?security=tls#x",
+    "bad_port": f"vless://{_U8}@1.2.3.4:0?security=tls&host=a.example#x",
+    "local_or_private_address": f"vless://{_U8}@10.0.0.5:443?security=tls&host=a.example#x",
+    "insecure_flag": f"vless://{_U8}@1.2.3.4:443?security=tls&host=a.example&allowInsecure=1#x",
+    "malformed_host": f"vless://{_U8}@1.2.3.4:443?security=tls&host=a%20b_c!#x",
+    "too_long": f"vless://{_U8}@1.2.3.4:443?security=tls&host=a.example&path=/{'a' * 600}#x",
+}
+for _reason, _line in _BAD8.items():
+    _n = parse_line(_line)
+    check(_n is not None and transform.cleanliness_problem(_n) == _reason, f"clean gate: {_reason}")
+_st8: dict = {}
+transform.transform([parse_line(l) for l in _BAD8.values()], _st8)
+check(all(f"rejected_{r}" in _st8 for r in _BAD8), "clean gate: every rejection reason is counted")
+
+# --- country grouping, per-server cap, README links (TASK 7) -----------------
+def _srv(host, addr="104.16.1.1", cf=True):
+    n = Node("vless", "u", addr, "443", {"host": host, "type": "ws", "security": "tls"})
+    n.behind_cf = cf
+    return n
+
+
+same_host = [_srv("one.example") for _ in range(6)] + [_srv(f"o{i}.example") for i in range(4)]
+arr = geo.arrange(same_host, {i: "US" for i in range(10)})
+check(len(arr.nodes) == 3 + 4, "per-server cap: six nodes on one host leave three, the other hosts stay")
+check(sum(1 for n in arr.nodes if n.get("host") == "one.example") == geo.MAX_PER_SERVER,
+      "per-server cap: at most MAX_PER_SERVER nodes share one host")
+check(arr.ranks == list(range(1, 8)), "per-server cap: ranks stay contiguous after the cap")
+check(arr.nodes[0] is same_host[0], "per-server cap: the best (first) nodes of a host are the ones kept")
+direct = [_srv(f"d{i}.example", addr="9.9.9.9", cf=False) for i in range(5)]
+check(len(geo.arrange(direct, {i: "DE" for i in range(5)}).nodes) == 3,
+      "per-server cap: direct nodes sharing one address are capped too")
+two_countries = [_srv("one.example") for _ in range(4)]
+check(len(geo.arrange(two_countries, {0: "US", 1: "US", 2: "DE", 3: "DE"}).nodes) == 4,
+      "per-server cap: the cap is counted inside each country")
+check(len(geo.arrange(same_host, {i: "US" for i in range(10)}, max_per_server=0).nodes) == 10,
+      "per-server cap: 0 switches it off")
+
+table = geo.readme_table([{"code": "US", "nodes": 2, "configs": 4, "families": ["IPv4", "IPv6"]},
+                          {"code": "DE", "nodes": 1, "configs": 2, "families": ["IPv4"]}], "en")
+check(geo.country_url("US") in table and geo.country_url("US", "IPv6") in table,
+      "readme: a country with IPv6 configs lists its IPv6 file")
+check(geo.country_url("DE", "IPv6") not in table, "readme: no IPv6 link where there is no IPv6 file")
+check("/countries/IPv4/US.txt" in geo.country_url("US"), "readme: country_url points into countries/IPv4/")
+
+readme_dir = tempfile.mkdtemp(prefix="free-configs-readme-")
+try:
+    with _StandIn():
+        for name_ in ("README.md", "README.fa.md"):
+            with open(os.path.join(readme_dir, name_), "w", encoding="utf-8", newline="\n") as fh:
+                fh.write("# t\n" + geo.README_MARKER_START + "\nx\n" + geo.README_MARKER_END + "\n")
+        os.environ.update({"MIN_PUBLISHED": "1", "MIN_COUNTRIES": "0"})
+        code_, _ = run_main(readme_dir, serve(FIVE_BODY), fastest_first=True)
+        check(code_ == 0, "readme links: the build succeeds")
+        for name_ in ("README.md", "README.fa.md"):
+            with open(os.path.join(readme_dir, name_), encoding="utf-8") as fh:
+                text_ = fh.read()
+            urls_ = re.findall(re.escape(geo.RAW_BASE) + r"/(countries/[^`\s<]+)", text_)
+            check(len(urls_) >= 2, f"readme links: {name_} lists the country files")
+            check(all(os.path.exists(os.path.join(readme_dir, *u.split("/"))) for u in urls_),
+                  f"readme links: every URL in the {name_} table points to a file that exists")
+        with open(os.path.join(readme_dir, "countries", "index.json"), encoding="utf-8") as fh:
+            index_urls = [c["url"] for c in json.load(fh)["countries"] if c["url"]]
+        check(all(os.path.exists(os.path.join(readme_dir, *u[len(geo.RAW_BASE) + 1:].split("/")))
+                  for u in index_urls), "readme links: every url in index.json points to an existing file")
+finally:
+    shutil.rmtree(readme_dir, ignore_errors=True)
 
 # --- report ----------------------------------------------------------------
 

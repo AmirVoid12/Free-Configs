@@ -1,0 +1,34 @@
+name: CI
+
+# Runs the offline checks on every push and pull request. The scheduled build
+# (build.yml) is the CD side: it rebuilds and publishes the lists every 3 hours.
+# Nothing here touches the network or needs Xray.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compile every script
+        run: python -m compileall -q scripts
+
+      - name: Test the transform rules and the plain output
+        run: python scripts/test_rules.py

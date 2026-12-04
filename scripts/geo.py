@@ -131,7 +131,27 @@ class Arranged(NamedTuple):
     ranks: list[int]     # ranks[i]: 1-based place of nodes[i] inside its country
 
 
-def arrange(healthy: list, located: dict[int, str]) -> Arranged:
+MAX_PER_SERVER = 3   # nodes of one country that may share one host / address
+
+
+def _server_keys(node) -> list[tuple[str, str]]:
+    """What makes two nodes 'the same server' for the per-country cap: their
+    host (a Cloudflare node's address is the shared test endpoint, so only the
+    host tells them apart) and, for a node published as-is, its own address."""
+    if not hasattr(node, "get"):
+        return []   # not a Node (tests arrange plain labels): nothing to compare
+    keys = []
+    host = (node.get("host") or "").lower()
+    if host:
+        keys.append(("host", host))
+    if not getattr(node, "behind_cf", True) and node.address:
+        keys.append(("addr", node.address.lower()))
+    if not keys:
+        keys.append(("addr", (node.address or "").lower()))
+    return keys
+
+
+def arrange(healthy: list, located: dict[int, str], max_per_server: int = MAX_PER_SERVER) -> Arranged:
     """Order ``healthy`` country by country.
 
     ``located`` maps an index into ``healthy`` to a country code; a missing
@@ -147,6 +167,19 @@ def arrange(healthy: list, located: dict[int, str]) -> Arranged:
     country_order = sorted(sizes, key=lambda c: (c == UNKNOWN, -sizes[c], c))
     place = {code: position for position, code in enumerate(country_order)}
     order = sorted(range(len(healthy)), key=lambda i: (place[codes[i]], i))
+    # A country must not be twenty copies of one server: keep the best
+    # ``max_per_server`` nodes per host/address, drop the rest.
+    if max_per_server > 0:
+        used: dict[tuple[str, tuple[str, str]], int] = {}
+        kept = []
+        for i in order:
+            keys = [(codes[i], key) for key in _server_keys(healthy[i])]
+            if any(used.get(key, 0) >= max_per_server for key in keys):
+                continue
+            for key in keys:
+                used[key] = used.get(key, 0) + 1
+            kept.append(i)
+        order = kept
 
     nodes = [healthy[i] for i in order]
     ordered_codes = [codes[i] for i in order]
@@ -188,7 +221,7 @@ def clean_name(code: str, rank: int, width: int, label: str, city: str = "") -> 
 
 
 def name_published(published: list, arranged: Arranged, prefixes: list[str],
-                   cities: list[str] | None = None) -> list[str]:
+                   cities: list[str] | None = None, owners: list[int] | None = None) -> list[str]:
     """Give every published config its clean name; returns the codes used.
 
     ``published`` is what transform.finalise made from ``arranged.nodes``: each
@@ -196,11 +229,15 @@ def name_published(published: list, arranged: Arranged, prefixes: list[str],
     ``i // variants`` and is variant ``i % variants``.
     """
     variants = len(prefixes)
-    if len(published) != len(arranged.nodes) * variants:
-        raise ValueError(
-            f"{len(published)} published configs do not match"
-            f" {len(arranged.nodes)} nodes x {variants} variants"
-        )
+    if owners is None:
+        if len(published) != len(arranged.nodes) * variants:
+            raise ValueError(
+                f"{len(published)} published configs do not match"
+                f" {len(arranged.nodes)} nodes x {variants} variants"
+            )
+        owners = [i // variants for i in range(len(published))]
+    elif len(owners) != len(published):
+        raise ValueError("owners do not match published")
     labels = variant_labels(prefixes)
     per_country: dict[str, int] = {}
     for code in arranged.codes:
@@ -209,7 +246,8 @@ def name_published(published: list, arranged: Arranged, prefixes: list[str],
 
     codes: list[str] = []
     for index, config in enumerate(published):
-        node_index, variant = divmod(index, variants)
+        node_index = owners[index]
+        variant = index - owners.index(node_index)
         code = arranged.codes[node_index]
         # The first variant carries no label; the others need one to differ.
         label = "" if variant == 0 else labels[variant].split()[0]
@@ -254,8 +292,8 @@ def profile_title(code: str | None = None) -> str:
     return f"{flag(code)} {GITHUB_ID} | {country_name(code)}"
 
 
-def country_url(code: str) -> str:
-    return f"{RAW_BASE}/countries/IPv4/{code}.txt"
+def country_url(code: str, family: str = "IPv4") -> str:
+    return f"{RAW_BASE}/countries/{family}/{code}.txt"
 
 
 README_MARKER_START = "<!-- COUNTRIES:START -->"
@@ -265,6 +303,15 @@ _TABLE_HEADERS = {
     "en": ("Country", "Nodes", "Configs", "Subscription link"),
     "fa": ("کشور", "نود", "کانفیگ", "لینک اشتراک"),
 }
+
+
+def _links_cell(entry: dict) -> str:
+    """The IPv4 file, plus the IPv6 file when this country has one."""
+    code = entry["code"]
+    cell = f"`{country_url(code)}`"
+    if "IPv6" in entry.get("families", ()):
+        cell += f"<br>IPv6: `{country_url(code, 'IPv6')}`"
+    return cell
 
 
 def readme_table(entries: list[dict], lang: str) -> str:
@@ -282,7 +329,7 @@ def readme_table(entries: list[dict], lang: str) -> str:
             continue
         lines.append(
             f"| {flag(code)} {country_name(code, lang)} (`{code}`)"
-            f" | {entry['nodes']} | {entry['configs']} | `{country_url(code)}` |"
+            f" | {entry['nodes']} | {entry['configs']} | {_links_cell(entry)} |"
         )
     if len(lines) == 2:
         lines.append("| - | - | - | - |")

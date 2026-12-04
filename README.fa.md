@@ -13,12 +13,14 @@ Canada-01 │Toronto 🇨🇦
 
 ## لینک‌های اشتراک
 
-یکی از لینک‌ها رو توی کلاینتی مثل [PattNG](https://github.com/patterniha/PattNG) / [PattN](https://github.com/patterniha/PattN) اضافه کن.
+لیست‌های پایین تنظیمات خاص (`fm`، `dialMode` و مشابه) دارن و برچسب **PattNG / PattN** خوردن: یکی از لینک‌ها رو توی [PattNG](https://github.com/patterniha/PattNG) / [PattN](https://github.com/patterniha/PattN) اضافه کن. برای هر کلاینت دیگه از لیست **ساده (plain)** استفاده کن؛ اون `fm`، `dialMode` و هیچ تنظیم خاص دیگه‌ای نداره و دقیقاً همون شکلیه که تست سلامت شده.
 
 | چی می‌خوای | لینک |
 | --- | --- |
 | همه‌چیز، کشور به کشور | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt` |
 | همه‌چیز، به‌صورت base64 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_base64.txt` |
+| ساده، بدون تنظیم خاص (کلاینت‌های دیگه) | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_plain.txt` |
+| ساده، base64 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_plain_base64.txt` |
 | فقط یک کشور | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/US.txt` (به‌جای `US` هر کد جدول پایین رو بذار) |
 
 فایل `countries/index.json` فهرست همه‌ی کشورهایی که الان نود دارن رو با تعداد و لینک نشون می‌ده.

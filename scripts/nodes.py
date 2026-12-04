@@ -102,6 +102,12 @@ class Node:
     extra: dict = field(default_factory=dict)     # vmess-only fields to round-trip
     source: str = ""                              # original line, for diagnostics
     latency_ms: int | None = None                 # filled in by the health check
+    behind_cf: bool = True                        # False: published as-is, not moved onto Cloudflare
+    # URL of the upstream list this node came from (TASK 2). Deliberately NOT
+    # part of identity(): the same node from two sources is still one node.
+    # (`source` above is the original share-link line, a different thing.)
+    source_url: str = ""
+    cf_unknown: bool = False                      # a name failed DNS: treated as non-CF (direct lane)
 
     # -- parameter access -------------------------------------------------
     # Share links are inconsistent about case ("allowInsecure" vs
@@ -153,6 +159,9 @@ class Node:
             tag=self.tag,
             extra=dict(self.extra),
             source=self.source,
+            source_url=self.source_url,
+            behind_cf=self.behind_cf,
+            cf_unknown=self.cf_unknown,
         )
 
     def identity(self) -> tuple:
