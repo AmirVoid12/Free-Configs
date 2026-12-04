@@ -2,12 +2,11 @@
 
 [English](README.md) · [فارسی](README.fa.md)
 
-Free, health-checked proxy subscriptions, rebuilt every day, **grouped by the country each node really exits from** and named cleanly:
+Free, health-checked proxy subscriptions, rebuilt every 3 hours, **grouped by the country each node really exits from** and named cleanly:
 
 ```
-🇺🇸 US-01 | F&F | AmirVoid12
-🇩🇪 DE-03 | ECH | AmirVoid12
- ^flag  ^country-rank  ^variant  ^GitHub ID
+USA-01 │Kansas 🇺🇸
+Canada-01 │Toronto 🇨🇦
 ```
 
 `US-01` is the fastest node in the United States. The same node keeps the same rank across its variants.
@@ -49,7 +48,7 @@ The table is rewritten by every build. Nodes whose country could not be determin
 5. **Arrange and name**: biggest country first, fastest node first inside a country, one clean name per config (`scripts/geo.py`).
 6. **Publish** `configs.txt`, `configs_base64.txt`, `countries/IPv4|IPv6/XX.txt` and the tables above, and commit them.
 
-A GitHub Action runs this daily at 10:00 UTC (`.github/workflows/build.yml`) and can be started by hand from the Actions tab.
+A GitHub Action runs this every 3 hours (`.github/workflows/build.yml`) and can be started by hand from the Actions tab.
 
 ### GEO scanners: how the country is found
 
@@ -121,3 +120,5 @@ MIT, see [LICENSE](LICENSE). Use responsibly and within the law where you live.
 ## IPv4, IPv6 and stability
 
 `countries/IPv4/XX.txt` and `countries/IPv6/XX.txt` hold at most 20 best nodes per country. `configs.txt` is IPv4 only. `stable.txt` lists nodes that passed at least 80% of the last builds (needs 3 builds of history). A node whose country cannot be confirmed is published as Unknown.
+
+Nodes slower than 100 KB/s are left out. All tests run on GitHub servers, **not inside Iran**, so speed on Iranian ISPs can differ.

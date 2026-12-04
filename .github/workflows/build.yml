@@ -2,10 +2,8 @@ name: Build subscription
 
 on:
   schedule:
-    # 10:00 UTC daily. GitHub queues scheduled runs and can delay or skip them
-    # under load, and the top of the hour is its busiest slot, so in practice
-    # this fires at or shortly after 10:00 rather than exactly on it.
-    - cron: "0 10 * * *"
+    # Every 3 hours. GitHub may delay scheduled runs under load.
+    - cron: "0 */3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -173,7 +171,7 @@ jobs:
         run: |
           set -euo pipefail
           gh release list --repo "$GITHUB_REPOSITORY" --limit 200 --json tagName,createdAt \
-            --jq 'sort_by(.createdAt) | reverse | .[14:] | .[].tagName' |
+            --jq 'sort_by(.createdAt) | reverse | .[56:] | .[].tagName' |
           while read -r tag; do
             [ -n "$tag" ] && gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag
           done || true

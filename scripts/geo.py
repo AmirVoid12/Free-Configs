@@ -176,17 +176,19 @@ def variant_labels(prefixes: list[str]) -> list[str]:
     return labels
 
 
-def clean_name(code: str, rank: int, width: int, label: str) -> str:
-    """``🇺🇸 US-01 | F&F | AmirVoid12`` -- flag, code-rank, variant, GitHub ID."""
-    where = UNKNOWN_NAME if code == UNKNOWN else code
-    parts = [f"{flag(code)} {where}-{rank:0{width}d}"]
-    if label:
-        parts.append(label)
-    parts.append(GITHUB_ID)
-    return " | ".join(parts)
+SHORT_NAMES = {"US": "USA", "GB": "UK", "AE": "UAE"}
 
 
-def name_published(published: list, arranged: Arranged, prefixes: list[str]) -> list[str]:
+def clean_name(code: str, rank: int, width: int, label: str, city: str = "") -> str:
+    """``USA-01 │Kansas 🇺🇸``: country, rank, city, flag. ``label`` tells
+    variants apart and is only shown for the IPv6 one (or a later one)."""
+    where = UNKNOWN_NAME if code == UNKNOWN else SHORT_NAMES.get(code, country_name(code))
+    name = f"{where}-{rank:0{width}d} │{city or where} {flag(code)}"
+    return f"{name} {label}" if label else name
+
+
+def name_published(published: list, arranged: Arranged, prefixes: list[str],
+                   cities: list[str] | None = None) -> list[str]:
     """Give every published config its clean name; returns the codes used.
 
     ``published`` is what transform.finalise made from ``arranged.nodes``: each
@@ -209,7 +211,10 @@ def name_published(published: list, arranged: Arranged, prefixes: list[str]) -> 
     for index, config in enumerate(published):
         node_index, variant = divmod(index, variants)
         code = arranged.codes[node_index]
-        config.tag = clean_name(code, arranged.ranks[node_index], width, labels[variant])
+        # The first variant carries no label; the others need one to differ.
+        label = "" if variant == 0 else labels[variant].split()[0]
+        city = cities[node_index] if cities else ""
+        config.tag = clean_name(code, arranged.ranks[node_index], width, label, city)
         codes.append(code)
     return codes
 
@@ -217,13 +222,16 @@ def name_published(published: list, arranged: Arranged, prefixes: list[str]) -> 
 def country_of_tag(tag: str) -> str:
     """The country code a name made by :func:`clean_name` carries, or ""
     for a name that was not."""
-    words = tag.split(" ", 2)
-    if len(words) < 2 or "-" not in words[1]:
+    head, sep, _ = tag.partition(" │")
+    where, dash, rank = head.rpartition("-")
+    if not (sep and dash and rank.isdigit()):
         return ""
-    head = words[1].rsplit("-", 1)[0]
-    if head == UNKNOWN_NAME:
+    if where == UNKNOWN_NAME:
         return UNKNOWN
-    return head if is_country_code(head) else ""
+    for code in {**COUNTRY_NAMES, **SHORT_NAMES}:
+        if where in (SHORT_NAMES.get(code), COUNTRY_NAMES.get(code)):
+            return code
+    return where if is_country_code(where) else ""
 
 
 def link_without_name(link: str) -> str:

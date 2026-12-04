@@ -10,7 +10,7 @@ import hashlib
 import json
 import os
 
-WINDOW = 14          # builds remembered per node
+WINDOW = 24          # builds remembered per node
 STABLE_RUNS = 3      # builds needed before a node can be called stable
 STABLE_RATIO = 0.8
 

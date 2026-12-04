@@ -296,7 +296,7 @@ def render(links: list[str], counts: dict, sources: list[str]) -> str:
             f"# {counts['flaky_percent']}% of nodes that worked at least once"
             " failed at least one run"
         )
-    return "\n".join(header + links) + "\n"
+    return "\n".join(header) + "\n" + "\n\n".join(links) + "\n"
 
 
 def render_country(code: str, links: list[str], variants: int) -> str:
@@ -313,7 +313,7 @@ def render_country(code: str, links: list[str], variants: int) -> str:
         + f" exiting from {geo.country_name(code)}",
         f"# generated {_stamp()} -- every country: {geo.RAW_BASE}/{OUTPUT_FILE}",
     ]
-    return "\n".join(header + links) + "\n"
+    return "\n".join(header) + "\n" + "\n\n".join(links) + "\n"
 
 
 def signature(links: list[str]) -> set:
@@ -551,13 +551,27 @@ def main() -> int:
         print("Detecting the exit country of every healthy node")
         located = healthcheck.locate(xray, healthy, counts)
         print(f"  {len(located)}/{len(healthy)} located")
+    measured: list[tuple[str, int]] = [("", 0)] * len(healthy)
+    if xray is not None and os.environ.get("SKIP_SPEED") != "1":
+        print("Measuring speed and city of every healthy node")
+        measured = healthcheck.measure(xray, healthy)
+        fast = [i for i, (_, speed) in enumerate(measured) if speed >= healthcheck.MIN_SPEED_KBPS]
+        # If nothing measures as fast, the speed target is the likelier fault.
+        if fast:
+            print(f"  {len(fast)}/{len(healthy)} fast enough")
+            located = {new: located[old] for new, old in enumerate(fast) if old in located}
+            healthy = [healthy[i] for i in fast]
+            measured = [measured[i] for i in fast]
+    cities = {id(node): city for node, (city, _) in zip(healthy, measured)}
+    speeds = [speed for _, speed in measured]
     history_path = os.path.join(OUTPUT_DIR, STABILITY_FILE)
     history = stability.load(history_path)
     if xray is not None:
         history = stability.update(history, transformed, healthy)
         stability.save(history_path, history)
     # Most reliable first; the sort is stable, so latency breaks ties.
-    order = sorted(range(len(healthy)), key=lambda i: -stability.score(history, healthy[i]))
+    order = sorted(range(len(healthy)),
+                   key=lambda i: (-stability.score(history, healthy[i]), -speeds[i]))
     located = {new: located[old] for new, old in enumerate(order) if old in located}
     healthy = [healthy[i] for i in order]
     arranged = geo.arrange(healthy, located)
@@ -578,7 +592,8 @@ def main() -> int:
         + f", publishing on {', '.join(endpoints)}"
     )
 
-    codes = geo.name_published(published, arranged, [v.prefix_name for v in transform.VARIANTS])
+    codes = geo.name_published(published, arranged, [v.prefix_name for v in transform.VARIANTS],
+                               [cities.get(id(node), "") for node in arranged.nodes])
     links = [node.to_link() for node in published]
     entries = country_entries(links, codes, variants)
     counts["country_summary"] = " · ".join(
@@ -597,7 +612,7 @@ def main() -> int:
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     write_text(
         os.path.join(OUTPUT_DIR, STABLE_FILE),
-        "\n".join([f"#profile-title: {geo.GITHUB_ID} | Stable", *stable_links]) + "\n",
+        "\n".join([f"#profile-title: {geo.GITHUB_ID} | Stable", "\n\n".join(stable_links)]) + "\n",
     )
     countries_ready = os.path.exists(base64_path) and os.path.exists(
         os.path.join(OUTPUT_DIR, COUNTRIES_DIR, COUNTRIES_INDEX)

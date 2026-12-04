@@ -681,6 +681,66 @@ def _locate_batch(xray: str, batch: list[Node], directory: str, label: str) -> l
                 process.wait()
 
 
+# -- city and speed ---------------------------------------------------------
+
+SPEED_HOST = "speed.cloudflare.com"
+SPEED_BYTES = 1_000_000
+SPEED_TIMEOUT = 8.0
+SPEED_WORKERS = 4          # few at once, so they do not starve each other
+MIN_SPEED_KBPS = 100       # slower nodes are replaced by faster ones
+
+
+def _fetch(port: int, host: str, path: str, limit: int, timeout: float) -> bytes:
+    connection = http.client.HTTPSConnection("127.0.0.1", port, timeout=timeout)
+    try:
+        connection.set_tunnel(host, 443)
+        connection.request("GET", path, headers={"User-Agent": USER_AGENT, "Connection": "close"})
+        response = connection.getresponse()
+        return response.read(limit) if response.status == 200 else b""
+    except Exception:
+        return b""
+    finally:
+        connection.close()
+
+
+def _measure(port: int) -> tuple[str, int]:
+    """``(city, KB/s)`` through the node on ``port``; 0 means it failed."""
+    city = geoscan.parse_city(
+        _fetch(port, "ipinfo.io", "/json", 16384, GEO_TIMEOUT).decode("utf-8", "replace"))
+    started = time.monotonic()
+    body = _fetch(port, SPEED_HOST, f"/__down?bytes={SPEED_BYTES}", SPEED_BYTES, SPEED_TIMEOUT)
+    seconds = max(time.monotonic() - started, 0.001)
+    return city, int(len(body) / 1000 / seconds)
+
+
+def measure(xray: str, nodes: list[Node]) -> list[tuple[str, int]]:
+    """``(city, KB/s)`` per node, in order."""
+    results: list[tuple[str, int]] = []
+    with tempfile.TemporaryDirectory(prefix="xray-speed-") as directory:
+        for start in range(0, len(nodes), BATCH_SIZE):
+            batch = nodes[start : start + BATCH_SIZE]
+            ports = reserve_ports(len(batch))
+            path = _write_config(_build_config(batch, ports), directory, "speed.json")
+            process = subprocess.Popen(
+                [xray, "run", "-c", path], stdin=subprocess.DEVNULL,
+                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            try:
+                if _wait_until_listening(
+                        [ports[0], ports[-1]], time.monotonic() + STARTUP_TIMEOUT, process):
+                    with ThreadPoolExecutor(max_workers=SPEED_WORKERS) as pool:
+                        results.extend(pool.map(_measure, ports))
+                else:
+                    results.extend([("", 0)] * len(batch))
+            finally:
+                process.terminate()
+                try:
+                    process.wait(timeout=SHUTDOWN_TIMEOUT)
+                except subprocess.TimeoutExpired:
+                    process.kill()
+                    process.wait()
+    return results
+
+
 def locate(xray: str, nodes: list[Node], stats: dict | None = None) -> dict[int, str]:
     """Exit country code per node: ``{index into nodes: "US"}``.
 

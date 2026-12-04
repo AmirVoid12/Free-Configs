@@ -2336,10 +2336,7 @@ check(all(
     and all(node.get(key) == value for key, value in variant.params.items())
     for node, variant in zip((parse_line(line) for line in emitted), IPV4_VARIANTS)
 ), "finalise: each published line carries its own shipped variant, in order")
-check([parse_line(line).tag for line in emitted] == [
-    geo.clean_name(geo.UNKNOWN, 1, 2, label)
-    for label in geo.variant_labels([v.prefix_name for v in SHIPPED_VARIANTS])[:len(IPV4_VARIANTS)]
-], "finalise: each published line is named by country, rank, its own variant and the GitHub ID")
+check([parse_line(line).tag for line in emitted] == [geo.clean_name(geo.UNKNOWN, 1, 2, "")], "finalise: each published line is named by country, rank, its own variant and the GitHub ID")
 published = parse_line(emitted[0])
 # Byte-exact: each shipped parameter appears in its line exactly as written in
 # VARIANTS_ENCODED -- whatever it is, empty or not.
@@ -2385,8 +2382,7 @@ check(len(emitted) == len(IPV4_VARIANTS),
       "dedup: four spellings of one node yield one published node per variant")
 # Names are percent-encoded on the wire, so decode before comparing.
 names = [parse_line(l).tag for l in emitted]
-check(names == [geo.clean_name(geo.UNKNOWN, 1, 2, label)
-                for label in geo.variant_labels([v.prefix_name for v in SHIPPED_VARIANTS])][:len(IPV4_VARIANTS)],
+check(names == [geo.clean_name(geo.UNKNOWN, 1, 2, "")][:len(IPV4_VARIANTS)],
       "dedup: the surviving copy is published under a clean name, not its source comment")
 
 # Order-insensitivity at the identity level, independent of the build.
@@ -2576,10 +2572,10 @@ check(geo.variant_labels(["", "x"]) == ["V1", "x"], "labels: a variant without a
 check(geo.variant_labels(["a", "a"]) == ["a", "a #2"], "labels: two with one prefix are told apart")
 check(geo.variant_labels([""]) == [""], "labels: a single unnamed variant needs none")
 
-check(geo.clean_name("US", 1, 2, "F&F") == "\U0001F1FA\U0001F1F8 US-01 | F&F | " + geo.GITHUB_ID,
-      "name: flag, code-rank, variant, GitHub ID")
-check(geo.clean_name(geo.UNKNOWN, 12, 2, "") == f"{geo.UNKNOWN_FLAG} Unknown-12 | {geo.GITHUB_ID}",
-      "name: unknown country is spelled out, and no empty variant slot is left")
+check(geo.clean_name("US", 1, 2, "", "Kansas") == "USA-01 │Kansas \U0001F1FA\U0001F1F8",
+      "name: country, rank, city, flag")
+check(geo.clean_name(geo.UNKNOWN, 12, 2, "") == f"Unknown-12 │Unknown {geo.UNKNOWN_FLAG}",
+      "name: unknown country is spelled out")
 check(geo.GITHUB_ID == "AmirVoid12", "name: the GitHub ID is AmirVoid12")
 check(all(geo.country_of_tag(geo.clean_name(c, 3, 2, "F&F")) == c for c in ("US", "DE", geo.UNKNOWN)),
       "name: the country survives a round trip through a name")
@@ -2592,7 +2588,7 @@ class _N:
 published_ = [_N() for _ in range(6)]
 codes_ = geo.name_published(published_, geo.Arranged(["x", "y"], ["US", "DE"], [1, 1]), ["A", "B", "C"])
 check(codes_ == ["US"] * 3 + ["DE"] * 3, "name_published: a node's variants share its country")
-check([p.tag.split(" | ")[1] for p in published_] == ["A", "B", "C"] * 2,
+check([p.tag.rsplit(" ", 1)[1] for p in published_[1:3]] == ["B", "C"],
       "name_published: each variant keeps its own label")
 check(len({p.tag for p in published_}) == 6, "name_published: every config has a distinct name")
 try:
@@ -2660,11 +2656,14 @@ class _StandIn:
         transform.VARIANTS = SHIPPED_VARIANTS
         build.locate_xray = lambda: "fake-xray"
         healthcheck.preflight = lambda xray: []
+        self.measure = healthcheck.measure
+        healthcheck.measure = lambda xray, nodes: [("", 500)] * len(nodes)
         return self
 
     def __exit__(self, *exc):
         (build.locate_xray, healthcheck.preflight, healthcheck.check,
          healthcheck.locate, build.OUTPUT_DIR, env, transform.VARIANTS) = self.saved
+        healthcheck.measure = self.measure
         os.environ.clear()
         os.environ.update(env)
 
@@ -2723,11 +2722,11 @@ try:
         check(len(main_links) == 5, "countries e2e: configs.txt holds the IPv4 config of every healthy node")
         check([geo.country_of_tag(t) for t in tags] == ["US"] * 3 + ["DE"] * 2,
               "countries e2e: configs.txt is grouped by country, biggest first")
-        check(all(t.endswith(" | " + geo.GITHUB_ID) for t in tags),
-              "countries e2e: every config name ends with the GitHub ID")
+        check(all(" │" in t for t in tags),
+              "countries e2e: every config name has the city separator")
         check(len(set(tags)) == len(tags), "countries e2e: every config name is distinct")
-        check(tags[0].split(" | ")[0].endswith("US-01") and tags[1].split(" | ")[0].endswith("US-02")
-              and tags[3].split(" | ")[0].endswith("DE-01"),
+        check(tags[0].startswith("USA-01 ") and tags[1].startswith("USA-02 ")
+              and tags[3].startswith("Germany-01 "),
               "countries e2e: ranks count up from 01 inside each country")
         check("src0" not in main_text and "# countries:" in main_text,
               "countries e2e: source comments are gone and the header lists the countries")

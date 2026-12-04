@@ -121,3 +121,13 @@ def decide(answers: dict[str, str], quorum: int = QUORUM) -> str:
     if answers.get("ipinfo") not in (None, "", country):
         return ""
     return country
+
+
+def parse_city(text: str) -> str:
+    """The city in a provider's JSON reply, or ""."""
+    try:
+        data = json.loads(text)
+    except ValueError:
+        return ""
+    city = data.get("city") if isinstance(data, dict) else None
+    return " ".join(city.split())[:30] if isinstance(city, str) else ""
