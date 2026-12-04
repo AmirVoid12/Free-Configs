@@ -3375,6 +3375,19 @@ try:
 finally:
     shutil.rmtree(readme_dir, ignore_errors=True)
 
+# --- watchdog (TASK 9) ---------------------------------------------------------
+
+import watchdog  # noqa: E402
+
+_wl = [f"vless://u{i}@h:443#n{i}" for i in range(20)]
+_txt = "#header\n" + "\n".join(_wl) + "\n"
+_dead = watchdog.decide(_wl, set(_wl[:15]))
+check(_dead == set(_wl[15:]), "watchdog: dead links are identified")
+_pruned = watchdog.prune_text(_txt, _dead)
+check(_pruned.startswith("#header\n") and len(watchdog.links_in(_pruned)) == 15, "watchdog: prune keeps header and live links")
+check(watchdog.decide(_wl, set(_wl[:5])) is None, "watchdog: refuses to wipe the list when too few survive")
+check(watchdog.decide(_wl, set(_wl)) == set(), "watchdog: nothing dead means nothing removed")
+
 # --- report ----------------------------------------------------------------
 
 print(f"{PASSED} checks passed, {len(FAILURES)} failed")

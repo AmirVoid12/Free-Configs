@@ -1,0 +1,96 @@
+name: watchdog
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: build-subscription
+  cancel-in-progress: false
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install newest Xray-core
+        env:
+          # patterniha/Xray-core, not XTLS/Xray-core, and for two reasons.
+          # dialMode (streamSettings.sockopt.dialMode) exists only in the fork.
+          # And upstream's validateOutboundTransportSecurity rejects a VLESS or
+          # Trojan outbound without transport security to a public address --
+          # exactly what a security=none variant publishes, so upstream would
+          # fail the preflight on it. The fork drops that check. Every node is
+          # still tested over TLS, so the check itself would pass upstream;
+          # fm (finalmask), cs (cipherSuites) and fp=unsafe are upstream
+          # features too.
+          #
+          # The newest release is resolved at run time, so publishing a release
+          # in the fork is all it takes for the next build to pick it up. The
+          # archive is checked against the SHA2-256 the release publishes
+          # alongside it: that catches a truncated or corrupted download, but
+          # since both files come from the same release it is not a defence
+          # against the release itself being replaced. scripts/build.py then
+          # preflights the core and fails if it does not support fm/cs/fp.
+          XRAY_REPO: patterniha/Xray-core
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          api="https://api.github.com/repos/${XRAY_REPO}"
+          auth=(-H "Authorization: Bearer ${GH_TOKEN}" -H "X-GitHub-Api-Version: 2022-11-28")
+
+          # /releases/latest ignores pre-releases; fall back to the most recent
+          # release of any kind so a pre-release-only fork still resolves.
+          tag="$(curl -fsSL --retry 3 --retry-delay 5 "${auth[@]}" "${api}/releases/latest" \
+                 | jq -r '.tag_name // empty' || true)"
+          if [ -z "$tag" ]; then
+            tag="$(curl -fsSL --retry 3 --retry-delay 5 "${auth[@]}" "${api}/releases?per_page=1" \
+                   | jq -r '.[0].tag_name // empty')"
+          fi
+          if [ -z "$tag" ]; then
+            echo "could not resolve a release tag from ${XRAY_REPO}" >&2
+            exit 1
+          fi
+          echo "Newest ${XRAY_REPO} release: ${tag}"
+
+          base="https://github.com/${XRAY_REPO}/releases/download/${tag}"
+          zip="$RUNNER_TEMP/xray.zip"
+          curl -fsSL --retry 3 --retry-delay 5 -o "$zip" "${base}/Xray-linux-64.zip"
+          curl -fsSL --retry 3 --retry-delay 5 -o "$zip.dgst" "${base}/Xray-linux-64.zip.dgst"
+
+          expected="$(awk '/^SHA2-256=/ {print $2}' "$zip.dgst")"
+          if [ -z "$expected" ]; then
+            echo "no SHA2-256 line in Xray-linux-64.zip.dgst for ${tag}" >&2
+            exit 1
+          fi
+          echo "${expected}  ${zip}" | sha256sum -c -
+
+          unzip -q "$zip" -d "$RUNNER_TEMP/xray"
+          chmod +x "$RUNNER_TEMP/xray/xray"
+          "$RUNNER_TEMP/xray/xray" version | head -n 1
+          echo "XRAY_BIN=$RUNNER_TEMP/xray/xray" >> "$GITHUB_ENV"
+
+      - name: Drop dead configs
+        run: python scripts/watchdog.py
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain -- configs.txt configs_base64.txt configs_plain.txt configs_plain_base64.txt countries)" ]; then
+            echo "nothing to commit"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- configs.txt configs_base64.txt configs_plain.txt configs_plain_base64.txt countries
+          git commit -m "Watchdog: drop dead configs"
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
+            git fetch origin "${GITHUB_REF_NAME}"
+            git rebase "origin/${GITHUB_REF_NAME}"
+          done
+          exit 1
