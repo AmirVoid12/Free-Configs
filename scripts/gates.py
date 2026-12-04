@@ -13,7 +13,7 @@ Gates (every threshold is overridable from the environment):
     ad scan         any published line still matching AD_REGEX -> refuse
     MIN_PASS_RATE   health-check pass rate of the whole pool below
                     this -> refuse: Xray or the network is broken,
-                    not the pool                                  (default 0.005)
+                    not the pool                                  (default 0.001)
 
 ``RunReport`` collects the numbers written to data/run_report.json on every
 run, including runs that a gate stops.
@@ -32,7 +32,7 @@ from datetime import datetime, timezone
 DEFAULT_MIN_PUBLISHED = 40
 DEFAULT_MIN_COUNTRIES = 3
 DEFAULT_SHRINK_RATIO = 0.5
-DEFAULT_MIN_PASS_RATE = 0.005  # 0.5 %
+DEFAULT_MIN_PASS_RATE = 0.001  # 0.1 %: the real pool passes about 0.3 %, a broken Xray passes about 0
 
 # Advertising: telegram, t.me, tg://, @handle (3+ chars), tg_/tg-/tg prefix
 # tokens. TASK 4 widens the cleaning; this is the final safety net the build
