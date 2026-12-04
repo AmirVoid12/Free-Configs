@@ -16,7 +16,7 @@ it" through the node itself. This module turns that into what gets published:
 * one subscription file per country, and a table of them for the README.
 
 Everything here is pure data and string handling -- no network, no Xray -- so it
-is fully covered by scripts/test_rules.py.
+needs no network.
 
 Change the GitHub ID shown in every config name in one place: GITHUB_ID.
 """

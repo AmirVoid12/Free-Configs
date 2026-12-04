@@ -3,3 +3,4 @@ __pycache__/
 bin/
 release/
 release-notes.md
+work/

@@ -36,7 +36,7 @@ def decide(checked: list[str], alive: set[str]) -> set[str] | None:
     survivors = len(checked) - len(dead)
     if not dead:
         return set()
-    if survivors < MIN_KEEP or survivors / max(len(checked), 1) < MIN_SURVIVE_RATIO:
+    if survivors < min(MIN_KEEP, max(len(checked) // 2, 1)) or survivors / max(len(checked), 1) < MIN_SURVIVE_RATIO:
         return None
     return dead
 
@@ -47,15 +47,29 @@ def main() -> int:
     from nodes import parse_line
 
     xray = build.locate_xray()
-    with open("configs.txt", encoding="utf-8") as fh:
-        checked = links_in(fh.read())
-    pairs = [(parse_line(l), l) for l in checked]
-    pairs = [(n, l) for n, l in pairs if n]
-    nodes = [n for n, _ in pairs]
-    healthy = healthcheck.check(xray, nodes, {}, rounds=1)
-    alive = {n.to_link() for n in healthy}
-    by_link = {n.to_link(): l for n, l in pairs}
-    alive = {by_link.get(a, a) for a in alive}
+    # The special and the plain list hold different lines for the same servers,
+    # and a line is only removed when that exact line was found dead.
+    checked: list[str] = []
+    for path in ("configs.txt", "configs_plain.txt"):
+        if os.path.isfile(path):
+            with open(path, encoding="utf-8") as fh:
+                checked.extend(links_in(fh.read()))
+    # A line we cannot parse cannot be tested, so it is never called dead.
+    pairs = [(n, l) for n, l in ((parse_line(l), l) for l in dict.fromkeys(checked)) if n]
+    checked = [l for _, l in pairs]
+    if not checked:
+        print("watchdog: nothing to check")
+        return 0
+
+    def passing(group):
+        healthy = {id(n) for n in healthcheck.check(xray, [n for n, _ in group], {}, rounds=1)}
+        return {l for n, l in group if id(n) in healthy}
+
+    alive = passing(pairs)
+    # One miss is often just flakiness: only a second miss removes a config.
+    suspects = [(n, l) for n, l in pairs if l not in alive]
+    if suspects and alive:
+        alive |= passing(suspects)
     dead = decide(checked, alive)
     if dead is None:
         print("watchdog: too few survivors, leaving files untouched")

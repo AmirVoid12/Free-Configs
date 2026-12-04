@@ -35,6 +35,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gates  # noqa: E402
 import geo  # noqa: E402
 import healthcheck  # noqa: E402
+import pipeline_io  # noqa: E402
+import ranking  # noqa: E402
 import sampling  # noqa: E402
 import stability  # noqa: E402
 import transform  # noqa: E402
@@ -492,8 +494,11 @@ def main() -> int:
     """Run the build; always leaves data/run_report.json and a short summary."""
     report = gates.RunReport()
     counts: dict = {}
+    mode = sys.argv[1] if len(sys.argv) > 1 else "all"
+    if mode in ("prepare", "scan"):
+        return {"prepare": _mode_prepare, "scan": _mode_scan}[mode](counts, report)
     try:
-        code = _main(counts, report)
+        code = _mode_publish(counts, report) if mode == "publish" else _mode_all(counts, report)
     except SystemExit as error:
         report.finish("error", [str(error)])
         report.absorb_counts(counts)
@@ -507,7 +512,10 @@ def main() -> int:
     return code
 
 
-def _main(counts: dict, report: "gates.RunReport") -> int:
+def _prepare(counts: dict, report: "gates.RunReport"):
+    """S0: fetch, parse, dedupe, transform (DNS only) and sample.
+
+    Returns ``(nodes, sample_report, sources)`` or an int exit code."""
     sources = load_sources()
     print(f"Fetching {len(sources)} source(s)")
     report.begin("fetch")
@@ -610,81 +618,119 @@ def _main(counts: dict, report: "gates.RunReport") -> int:
     else:
         sample_report = sampling.sample(transformed, MAX_NODES_TO_TEST, sampling_stats)[1]
 
-    xray = None
-    pool_tested = len(transformed)
-    if os.environ.get("SKIP_HEALTHCHECK") == "1":
-        print("Skipping rule 14 (SKIP_HEALTHCHECK=1)")
-        healthy = transformed
-    else:
-        rounds = int(os.environ.get("HEALTHCHECK_ROUNDS", healthcheck.ROUNDS))
-        counts["rounds"] = rounds
-        xray = locate_xray()
-        print(f"Health check via {xray} ({rounds} rounds)")
-        unsupported = healthcheck.preflight(xray)
-        if unsupported:
-            print("ERROR: this Xray-core build does not support:", file=sys.stderr)
-            for item in unsupported:
-                print(f"  - {item}", file=sys.stderr)
-            print(
-                "Use a build of https://github.com/patterniha/Xray-core based on"
-                f" {MIN_XRAY_VERSION} or newer.",
-                file=sys.stderr,
-            )
-            return 1
-        report.begin("healthcheck")
-        healthy = healthcheck.check(xray, transformed, counts, rounds=rounds)
-        report.end("healthcheck")
-        print(f"  {len(healthy)} healthy")
-        report.stage("healthy", len(healthy))
+    return transformed, sample_report, sources
 
+
+# -- staged pipeline ------------------------------------------------------------
+#
+#   S0 prepare  fetch, parse, dedupe, transform, sample      (DNS only)
+#   S1 scan     xray `run -test` validation (with bisect)
+#   S2 scan     ONE quick probe on one endpoint: kills the dead majority
+#   S3 scan     rounds 2..N, survivors only
+#   S4 scan     one Xray pass per batch: geo + city + latency + download + upload
+#   publish     merge shards, rank (TASK 5), gates (TASK 1), write files
+#
+# `python scripts/build.py` runs all of it in one process (SHARDS=1 by default;
+# SHARDS=4 gives the same ranked output, which is how the sharded path is
+# checked locally). The workflow runs `prepare`, one `scan` per shard, `publish`.
+
+WORK_DIR = os.environ.get("WORK_DIR", "work")
+SHARD_TARGET = 2500          # nodes per shard when the count is not forced
+MAX_SHARDS = 20
+MIN_SHARDS_OK_RATIO = 0.5
+
+
+def shard_count(total: int) -> int:
+    forced = os.environ.get("SHARDS")
+    if forced and forced.isdigit() and int(forced) > 0:
+        return int(forced)
+    return max(1, min(MAX_SHARDS, -(-total // SHARD_TARGET)))
+
+
+def _scan(records: list[dict], shard: int, counts: dict, xray: str | None) -> dict:
+    """S1-S4 for the nodes of one shard; returns a shard-result document."""
+    nodes = [n for n in (pipeline_io.node_from_record(r) for r in records) if n is not None]
+    tested_links = [n.to_link() for n in nodes]
+    if xray is None:   # SKIP_HEALTHCHECK=1: every node counts as healthy, nothing is measured
+        rows = [dict(pipeline_io.node_record(n)) for n in nodes]
+        return pipeline_io.make_result(shard, rows, True, tested_links, measured=False)
+    rounds = int(os.environ.get("HEALTHCHECK_ROUNDS", healthcheck.ROUNDS))
+    counts["rounds"] = rounds
+    healthy = healthcheck.check(xray, nodes, counts, rounds=rounds)
+    print(f"  shard {shard}: {len(healthy)}/{len(nodes)} healthy")
+    quality = None
+    if os.environ.get("SKIP_SPEED") != "1" and os.environ.get("SKIP_GEO") != "1":
+        quality = healthcheck.measure_quality(xray, healthy, counts)
+    rows = []
+    for index, node in enumerate(healthy):
+        row = dict(pipeline_io.node_record(node))
+        row["latency_ms"] = node.latency_ms
+        if quality is not None:
+            row.update(quality[index])
+        rows.append(row)
+    return pipeline_io.make_result(shard, rows, True, tested_links, measured=quality is not None)
+
+
+def _quality_row(row: dict) -> dict:
+    return {key: row.get(key) for key in pipeline_io.QUALITY_KEYS}
+
+
+def _publish(rows: list[dict], info: dict, sample_report: dict, sources: list[str],
+             counts: dict, report: "gates.RunReport") -> int:
+    """Rank the merged measurements, apply the gates and write the files."""
+    real_run = bool(info.get("real_run", True))
+    measured = bool(info.get("measured", False))
+    tested = [n for n in (pipeline_io.node_from_record({"link": l}) for l in info.get("tested_links", []))
+              if n is not None]
+    pool_tested = info.get("tested", len(tested))
+    healthy: list = []
+    quality: list[dict] = []
+    for row in rows:
+        node = pipeline_io.node_from_record(row)
+        if node is not None:
+            healthy.append(node)
+            quality.append(_quality_row(row))
     pool_passed = len(healthy)
-    if len(healthy) < MIN_HEALTHY_NODES:
-        report.finish("refused", [f"only {len(healthy)} healthy nodes"])
+    report.stage("healthy", pool_passed)
+    if pool_passed < MIN_HEALTHY_NODES:
+        report.finish("refused", [f"only {pool_passed} healthy nodes"])
         print(
-            f"ERROR: only {len(healthy)} healthy nodes"
+            f"ERROR: only {pool_passed} healthy nodes"
             f" (minimum {MIN_HEALTHY_NODES}); leaving {OUTPUT_FILE} untouched",
             file=sys.stderr,
         )
         return 1
 
-    # Only now do the survivors become publishable links: fm and dialMode were
-    # withheld so the health check measured the nodes rather than the masking,
-    # and the output endpoint is a separate setting from the tested one. One
-    # survivor becomes one config per FM/DIAL_MODE pair, so this is also where
-    # the published list can grow past the number of nodes tested.
-    located: dict[int, str] = {}
-    if xray is None:
-        print("Skipping country detection (it needs the health check's Xray)")
-    elif os.environ.get("SKIP_GEO") == "1":
-        print("Skipping country detection (SKIP_GEO=1)")
-    else:
-        print("Detecting the exit country of every healthy node")
-        located = healthcheck.locate(xray, healthy, counts)
-        print(f"  {len(located)}/{len(healthy)} located")
-    measured: list[tuple[str, int]] = [("", 0)] * len(healthy)
-    if xray is not None and os.environ.get("SKIP_SPEED") != "1":
-        print("Measuring speed and city of every healthy node")
-        measured = healthcheck.measure(xray, healthy)
-        fast = [i for i, (_, speed) in enumerate(measured) if speed >= healthcheck.MIN_SPEED_KBPS]
-        # If nothing measures as fast, the speed target is the likelier fault.
-        if fast:
-            print(f"  {len(fast)}/{len(healthy)} fast enough")
-            located = {new: located[old] for new, old in enumerate(fast) if old in located}
-            healthy = [healthy[i] for i in fast]
-            measured = [measured[i] for i in fast]
-            report.stage("fast enough", len(healthy))
-    cities = {id(node): city for node, (city, _) in zip(healthy, measured)}
-    speeds = [speed for _, speed in measured]
     history_path = os.path.join(OUTPUT_DIR, STABILITY_FILE)
     history = stability.load(history_path)
     # Saved only after the publish gates pass: a broken Xray run must not write
     # an all-failed record into the history.
-    if xray is not None:
-        history = stability.update(history, transformed, healthy)
-    # Most reliable first; the sort is stable, so latency breaks ties.
-    order = sorted(range(len(healthy)),
-                   key=lambda i: (-stability.score(history, healthy[i]), -speeds[i]))
-    located = {new: located[old] for new, old in enumerate(order) if old in located}
+    if real_run:
+        history = stability.update(history, tested, healthy)
+
+    if measured:
+        # TASK 5: hard floors, then the composite score inside the run.
+        floors: dict = {}
+        # Optional (off unless IRAN_BONUS_WEIGHT > 0): reward nodes that also
+        # worked from inside Iran according to iran/<ISP>.txt.
+        iran_keys = ranking.load_iran_keys(os.path.join(REPO_ROOT, "iran")) if ranking.IRAN_BONUS else set()
+        ranked = ranking.rank(
+            [{**quality[i], "stability": stability.score(history, healthy[i]), "i": i,
+              "iran_ok": ranking.iran_key(healthy[i]) in iran_keys}
+             for i in range(len(healthy))], floors)
+        for reason, number in floors.items():
+            if reason != "ranked":
+                counts[f"dropped_{reason}"] = number
+        order = [m["i"] for m in ranked]
+        report.stage("above quality floors", len(order))
+        print(f"  {len(order)}/{len(healthy)} above the quality floors")
+    else:
+        # Nothing was measured (a dry run): most reliable first, then the
+        # health check's latency.
+        order = sorted(range(len(healthy)),
+                       key=lambda i: (-stability.score(history, healthy[i]), healthy[i].latency_ms or 0))
+    located = {new: quality[old]["country"] for new, old in enumerate(order) if quality[old].get("country")}
+    cities = {id(healthy[old]): quality[old].get("city") or "" for old in order}
     healthy = [healthy[i] for i in order]
     arranged = geo.arrange(healthy, located)
     keep = [i for i, rank in enumerate(arranged.ranks) if rank <= MAX_PER_COUNTRY]
@@ -734,7 +780,7 @@ def _main(counts: dict, report: "gates.RunReport") -> int:
         codes=codes,
         unknown_code=geo.UNKNOWN,
         committed_count=len(existing_links(output_path)),
-        pool_size=None if xray is None else pool_tested,
+        pool_size=pool_tested if real_run else None,
         pool_passed=pool_passed,
         header_lines=render(main_links, {**counts, "published_variants": 1}, sources).splitlines()[:12],
     )
@@ -744,7 +790,7 @@ def _main(counts: dict, report: "gates.RunReport") -> int:
             print(f"ERROR: publish gate: {problem}", file=sys.stderr)
         print("ERROR: leaving the published files untouched", file=sys.stderr)
         return 1
-    if xray is not None:
+    if real_run:
         stability.save(history_path, history)
         # Only a real run that passed every gate says anything about how good
         # each source is, so only now is its yield written down (TASK 2).
@@ -786,6 +832,119 @@ def _main(counts: dict, report: "gates.RunReport") -> int:
 
     print(f"Wrote {output_path} ({len(links)} nodes) and {base64_path}")
     return 0
+
+
+def _preflight(xray: str) -> bool:
+    unsupported = healthcheck.preflight(xray)
+    if unsupported:
+        print("ERROR: this Xray-core build does not support:", file=sys.stderr)
+        for item in unsupported:
+            print(f"  - {item}", file=sys.stderr)
+        print(
+            "Use a build of https://github.com/patterniha/Xray-core based on"
+            f" {MIN_XRAY_VERSION} or newer.",
+            file=sys.stderr,
+        )
+        return False
+    return True
+
+
+def _xray_or_none() -> str | None:
+    if os.environ.get("SKIP_HEALTHCHECK") == "1":
+        print("Skipping rule 14 (SKIP_HEALTHCHECK=1)")
+        return None
+    xray = locate_xray()
+    print(f"Health check via {xray}")
+    return xray
+
+
+def _mode_all(counts: dict, report: "gates.RunReport") -> int:
+    """The whole pipeline in one process, through the same shard schema."""
+    prepared = _prepare(counts, report)
+    if isinstance(prepared, int):
+        return prepared
+    nodes, sample_report, sources = prepared
+    xray = _xray_or_none()
+    if xray is not None and not _preflight(xray):
+        return 1
+    records = [pipeline_io.node_record(n) for n in nodes]
+    shards = pipeline_io.split_shards(records, shard_count(len(records)) if os.environ.get("SHARDS") else 1)
+    report.begin("scan")
+    docs = [_scan(shard["nodes"], shard["shard"], counts, xray) for shard in shards]
+    report.end("scan")
+    rows, info = pipeline_io.merge_results(docs, MIN_SHARDS_OK_RATIO, total=len(shards))
+    info["real_run"] = xray is not None
+    report.data["shards"] = {"total": len(shards), "ok": info["shards_ok"], "failed": info["shards_failed"]}
+    return _publish(rows, info, sample_report, sources, counts, report)
+
+
+def _mode_prepare(counts: dict, report: "gates.RunReport") -> int:
+    """Job `prepare`: write the shards and what `publish` needs to know."""
+    prepared = _prepare(counts, report)
+    if isinstance(prepared, int):
+        return prepared
+    nodes, sample_report, sources = prepared
+    records = [pipeline_io.node_record(n) for n in nodes]
+    shards = pipeline_io.split_shards(records, shard_count(len(records)))
+    folder = os.path.join(WORK_DIR, "shards")
+    os.makedirs(folder, exist_ok=True)
+    for shard in shards:
+        pipeline_io.dump(shard, os.path.join(folder, f"shard-{shard['shard']}.json"))
+    numeric = {k: v for k, v in counts.items() if isinstance(v, (int, float, str, list))}
+    pipeline_io.dump(
+        {"schema": pipeline_io.SCHEMA, "shards": len(shards), "sources": sources,
+         "sample_report": sample_report, "counts": numeric,
+         "report": {k: report.data[k] for k in ("sources", "funnel", "timings_s")}},
+        os.path.join(WORK_DIR, "prepare.json"))
+    print(f"Prepared {len(records)} nodes in {len(shards)} shard(s) under {WORK_DIR}/shards")
+    return 0
+
+
+def _mode_scan(counts: dict, report: "gates.RunReport") -> int:
+    """Job `scan`: one shard. A failure is written down, never raised, so the
+    other shards (and the build) carry on."""
+    shard_file = os.environ.get("SHARD_FILE", os.path.join(WORK_DIR, "shards", "shard-0.json"))
+    out_file = os.environ.get("RESULT_FILE", os.path.join(WORK_DIR, "shard-result.json"))
+    shard = pipeline_io.load(shard_file)
+    os.makedirs(os.path.dirname(out_file) or ".", exist_ok=True)
+    try:
+        xray = _xray_or_none()
+        if xray is not None and not _preflight(xray):
+            raise RuntimeError("Xray-core preflight failed")
+        doc = _scan(shard["nodes"], shard["shard"], counts, xray)
+    except Exception as error:   # noqa: BLE001 -- a shard must not kill the build
+        print(f"  ! shard {shard.get('shard')} failed: {error}", file=sys.stderr)
+        doc = pipeline_io.make_result(shard["shard"], [], ok=False)
+    pipeline_io.dump(doc, out_file)
+    print(f"Wrote {out_file} ({len(doc['results'])} healthy, ok={doc['ok']})")
+    return 0
+
+
+def _mode_publish(counts: dict, report: "gates.RunReport") -> int:
+    """Job `publish`: merge every shard result that arrived."""
+    import glob
+
+    meta = pipeline_io.load(os.path.join(WORK_DIR, "prepare.json"))
+    counts.update(meta.get("counts", {}))
+    for key in ("sources", "funnel", "timings_s"):
+        report.data[key] = meta["report"].get(key, report.data[key])
+    total = int(meta["shards"])
+    docs = [pipeline_io.load(p) for p in sorted(
+        glob.glob(os.path.join(WORK_DIR, "results", "**", "shard-result*.json"), recursive=True))]
+    seen = {d.get("shard") for d in docs}
+    missing = [i for i in range(total) if i not in seen]
+    try:
+        rows, info = pipeline_io.merge_results(docs, MIN_SHARDS_OK_RATIO, total=total)
+    except RuntimeError as error:
+        report.finish("refused", [str(error)])
+        print(f"ERROR: {error}; leaving the published files untouched", file=sys.stderr)
+        return 1
+    failed = sorted(set(info["shards_failed"]) | set(missing))
+    report.data["shards"] = {"total": total, "ok": info["shards_ok"], "failed": failed}
+    if failed:
+        print(f"  ! publishing without shard(s) {failed}")
+    info["real_run"] = os.environ.get("SKIP_HEALTHCHECK") != "1"
+    return _publish(rows, info, meta["sample_report"], meta["sources"], counts, report)
 
 
 if __name__ == "__main__":

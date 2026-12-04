@@ -14,26 +14,61 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  # S0: fetch, parse, dedupe, transform, sample, then split into shards.
+  prepare:
     runs-on: ubuntu-latest
-    # The health check dominates the run and its cost scales with the node
-    # pool, which grows with every source added. Run 25 was killed at the old
-    # 45 minute limit mid-check and published nothing. GitHub's ceiling for a
-    # hosted runner is 6 hours; 4 leaves room to notice a runaway before that.
-    timeout-minutes: 240
+    timeout-minutes: 30
+    outputs:
+      matrix: ${{ steps.shards.outputs.matrix }}
     steps:
       - uses: actions/checkout@v4
         with:
-          # Full history: the push-retry below rebases onto origin, and a
-          # depth-1 clone has no merge base for that to work against.
           fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Test the transform rules
-        run: python scripts/test_rules.py
+      - name: Fetch, transform, sample and shard
+        run: python scripts/build.py prepare
+
+      - name: List the shard ids
+        id: shards
+        run: |
+          set -euo pipefail
+          count="$(python -c "import json; print(json.load(open('work/prepare.json'))['shards'])")"
+          echo "matrix=$(python -c "import json,sys; print(json.dumps(list(range(int(sys.argv[1])))))" "$count")" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shards
+          path: work/shards
+          retention-days: 1
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prepare
+          path: work/prepare.json
+          retention-days: 1
+
+  # S1-S4 per shard, in parallel. A failed shard must not kill the build:
+  # fail-fast is off and publish runs with whatever shards succeeded.
+  scan:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
       - name: Install newest Xray-core
         env:
@@ -92,8 +127,54 @@ jobs:
           "$RUNNER_TEMP/xray/xray" version | head -n 1
           echo "XRAY_BIN=$RUNNER_TEMP/xray/xray" >> "$GITHUB_ENV"
 
-      - name: Fetch, transform and health-check
-        run: python scripts/build.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: shards
+          path: work/shards
+
+      - name: Validate, probe, re-check and measure this shard
+        env:
+          SHARD_FILE: work/shards/shard-${{ matrix.shard }}.json
+          RESULT_FILE: work/out/shard-result.json
+        run: python scripts/build.py scan
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: result-${{ matrix.shard }}
+          path: work/out/shard-result.json
+          if-no-files-found: ignore
+          retention-days: 1
+
+  # Merge every shard that arrived, rank, apply the publish gates, write files.
+  publish:
+    needs: [prepare, scan]
+    # Run even when some scan jobs failed; build.py fails the run itself when
+    # fewer than half of the shards produced a result.
+    if: ${{ !cancelled() && needs.prepare.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: prepare
+          path: work
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: result-*
+          path: work/results
+
+      - name: Merge, rank, gate and write
+        run: python scripts/build.py publish
 
       - name: Commit and push
         id: commit

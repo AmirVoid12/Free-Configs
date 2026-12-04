@@ -101,9 +101,15 @@ PROBE_WORKERS = 32         # concurrent probes within a batch
 # 4n0nymou3/multi-proxy-config-fetcher, which allocates per config; this
 # reserves the whole batch at once so no two inbounds can collide.
 PORT_RESERVE_ATTEMPTS = 3
+_RECENT_PORTS: dict[int, float] = {}   # port -> when this process last picked it
+_RECENT_LOCK = threading.Lock()
+RECENT_PORT_TTL = 30.0                 # longer than STARTUP_TIMEOUT: Xray has bound it by then
+QUICK_TIMEOUT = 3.0                    # S2: the first, cheap probe that kills the dead majority
 STARTUP_TIMEOUT = 15.0     # seconds to wait for Xray to bind its inbounds
 SHUTDOWN_TIMEOUT = 5.0
 PAUSE_BETWEEN_ROUNDS = 3.0
+# Xray batches run side by side inside one runner, bounded by the CPU count.
+BATCH_WORKERS = max(1, min(os.cpu_count() or 2, 4))
 
 
 class HealthCheckError(RuntimeError):
@@ -164,8 +170,16 @@ def reserve_ports(count: int) -> list[int]:
                 holder.bind(("127.0.0.1", 0))
                 holders.append(holder)
             ports = [h.getsockname()[1] for h in holders]
-            if len(set(ports)) == count:
-                return ports
+            # Batches now run concurrently: a port another thread chose a
+            # moment ago may not be bound by its Xray yet, so the OS could
+            # hand it out again. Remember recent picks and refuse repeats.
+            with _RECENT_LOCK:
+                now = time.monotonic()
+                for stale in [p for p, t in _RECENT_PORTS.items() if now - t > RECENT_PORT_TTL]:
+                    del _RECENT_PORTS[stale]
+                if len(set(ports)) == count and not any(p in _RECENT_PORTS for p in ports):
+                    _RECENT_PORTS.update({p: now for p in ports})
+                    return ports
         except OSError:
             if attempt == PORT_RESERVE_ATTEMPTS - 1:
                 raise
@@ -447,7 +461,7 @@ def usable_endpoints() -> list[TestEndpoint]:
     return usable
 
 
-def _probe(port: int, endpoint: TestEndpoint) -> tuple[bool, float]:
+def _probe(port: int, endpoint: TestEndpoint, timeout: float = REQUEST_TIMEOUT) -> tuple[bool, float]:
     """Fetch the endpoint through the loopback proxy on ``port``.
 
     ``HTTPSConnection`` + ``set_tunnel`` issues a CONNECT to Xray's HTTP inbound
@@ -455,7 +469,7 @@ def _probe(port: int, endpoint: TestEndpoint) -> tuple[bool, float]:
     carry a real TLS session cannot pass.
     """
     started = time.monotonic()
-    connection = http.client.HTTPSConnection("127.0.0.1", port, timeout=REQUEST_TIMEOUT)
+    connection = http.client.HTTPSConnection("127.0.0.1", port, timeout=timeout)
     try:
         connection.set_tunnel(endpoint.host, 443)
         connection.request(
@@ -475,7 +489,8 @@ def _probe(port: int, endpoint: TestEndpoint) -> tuple[bool, float]:
 
 
 def _run_batch(
-    xray: str, batch: list[Node], directory: str, label: str, endpoint: TestEndpoint
+    xray: str, batch: list[Node], directory: str, label: str, endpoint: TestEndpoint,
+    timeout: float = REQUEST_TIMEOUT,
 ) -> dict[int, float]:
     """Return ``{index within batch: latency ms}`` for the nodes that passed."""
     if not batch:
@@ -513,7 +528,7 @@ def _run_batch(
                 return {}
             with ThreadPoolExecutor(max_workers=PROBE_WORKERS) as pool:
                 results = list(
-                    pool.map(lambda i: _probe(ports[i], endpoint), range(len(batch)))
+                    pool.map(lambda i: _probe(ports[i], endpoint, timeout), range(len(batch)))
                 )
         finally:
             process.terminate()
@@ -561,20 +576,30 @@ def check(
             # Rotate: three rounds against three operators is a stronger claim
             # than three rounds against one, at identical cost.
             endpoint = endpoints[(round_number - 1) % len(endpoints)]
+            # Staged funnel: round 1 is the quick probe over every node and
+            # kills the dead majority; later rounds only see its survivors.
+            pending = sorted(survivors)
             passed: set[int] = set()
-            for start in range(0, len(accepted), BATCH_SIZE):
-                batch = accepted[start : start + BATCH_SIZE]
-                label = f"r{round_number}-b{start // BATCH_SIZE}"
-                batch_result = _run_batch(xray, batch, directory, label, endpoint)
-                for offset, latency in batch_result.items():
-                    index = start + offset
-                    passed.add(index)
-                    latencies[index].append(latency)
+            tasks = [
+                (pending[start : start + BATCH_SIZE], f"r{round_number}-b{start // BATCH_SIZE}")
+                for start in range(0, len(pending), BATCH_SIZE)
+            ]
+
+            def run_task(task, endpoint=endpoint, timeout=QUICK_TIMEOUT if round_number == 1 else REQUEST_TIMEOUT):
+                indexes, label = task
+                return indexes, _run_batch(xray, [accepted[i] for i in indexes], directory, label, endpoint, timeout)
+
+            with ThreadPoolExecutor(max_workers=BATCH_WORKERS) as pool:
+                for indexes, batch_result in pool.map(run_task, tasks):
+                    for offset, latency in batch_result.items():
+                        index = indexes[offset]
+                        passed.add(index)
+                        latencies[index].append(latency)
             counts[f"round_{round_number}_passed"] = len(passed)
             survivors &= passed
             print(
                 f"  round {round_number}/{rounds} via {endpoint.host}: "
-                f"{len(passed)}/{len(accepted)} passed, {len(survivors)} still perfect"
+                f"{len(passed)}/{len(pending)} passed, {len(survivors)} still perfect"
             )
             if round_number < rounds:
                 time.sleep(PAUSE_BETWEEN_ROUNDS)
@@ -739,6 +764,121 @@ def measure(xray: str, nodes: list[Node]) -> list[tuple[str, int]]:
                     process.kill()
                     process.wait()
     return results
+
+
+# -- quality: one Xray pass per batch for country, city, latency, speed ----
+#
+# Tests run on GitHub servers outside Iran, so measured upload is the upload
+# to Cloudflare from there, not what an Iranian ISP would get.
+
+PING_SAMPLES = 5
+DOWN_SAMPLES = 2           # about 1 MB each
+UP_SAMPLES = 2             # about 1 MB each
+UP_BYTES = 1_000_000
+UP_PATH = "/__up"
+
+
+def _timed_get(port: int, host: str, path: str, limit: int, timeout: float) -> tuple[int, float]:
+    """``(bytes received, seconds)``; 0 bytes means failure."""
+    started = time.monotonic()
+    body = _fetch(port, host, path, limit, timeout)
+    return len(body), max(time.monotonic() - started, 0.001)
+
+
+def _post_bytes(port: int, host: str, path: str, size: int, timeout: float) -> tuple[bool, float]:
+    started = time.monotonic()
+    connection = http.client.HTTPSConnection("127.0.0.1", port, timeout=timeout)
+    try:
+        connection.set_tunnel(host, 443)
+        connection.request(
+            "POST", path, body=b"\0" * size,
+            headers={"User-Agent": USER_AGENT, "Content-Type": "application/octet-stream",
+                     "Connection": "close"})
+        response = connection.getresponse()
+        response.read(1024)
+        ok = response.status == 200
+    except Exception:
+        ok = False
+    finally:
+        connection.close()
+    return ok, max(time.monotonic() - started, 0.001)
+
+
+def _quality(port: int) -> dict:
+    """Everything measured through the node on ``port`` in one go."""
+    _ip, country = _probe_country(port)
+    city = geoscan.parse_city(
+        _fetch(port, "ipinfo.io", "/json", 16384, GEO_TIMEOUT).decode("utf-8", "replace"))
+    pings = []
+    for _ in range(PING_SAMPLES):
+        size, seconds = _timed_get(port, SPEED_HOST, "/__down?bytes=1", 1024, REQUEST_TIMEOUT)
+        if size:
+            pings.append(seconds * 1000.0)
+    downs = []
+    for _ in range(DOWN_SAMPLES):
+        size, seconds = _timed_get(port, SPEED_HOST, f"/__down?bytes={SPEED_BYTES}", SPEED_BYTES,
+                                   SPEED_TIMEOUT)
+        if size:
+            downs.append(size / 1000 / seconds)
+    ups = []
+    for _ in range(UP_SAMPLES):
+        ok, seconds = _post_bytes(port, SPEED_HOST, UP_PATH, UP_BYTES, SPEED_TIMEOUT)
+        if ok:
+            ups.append(UP_BYTES / 1000 / seconds)
+    return {
+        "country": country,
+        "city": city,
+        "latency_ms": round(statistics.median(pings)) if pings else None,
+        "jitter_ms": round(statistics.pstdev(pings), 1) if len(pings) > 1 else 0.0,
+        "down_kbps": round(statistics.median(downs)) if downs else 0,
+        "up_kbps": round(statistics.median(ups)) if ups else 0,
+    }
+
+
+_EMPTY_QUALITY = {"country": "", "city": "", "latency_ms": None, "jitter_ms": 0.0,
+                  "down_kbps": 0, "up_kbps": 0}
+
+
+def _quality_batch(xray: str, batch: list[Node], directory: str, label: str) -> list[dict]:
+    try:
+        ports = reserve_ports(len(batch))
+    except (OSError, HealthCheckError) as error:
+        print(f"  ! {label}: could not reserve {len(batch)} ports ({error})")
+        return [dict(_EMPTY_QUALITY) for _ in batch]
+    path = _write_config(_build_config(batch, ports), directory, f"{label}.json")
+    process = subprocess.Popen(
+        [xray, "run", "-c", path], stdin=subprocess.DEVNULL,
+        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        if _wait_until_listening([ports[0], ports[-1]], time.monotonic() + STARTUP_TIMEOUT, process):
+            with ThreadPoolExecutor(max_workers=SPEED_WORKERS) as pool:
+                return list(pool.map(_quality, ports))
+        print(f"  ! {label}: Xray did not start (exit={process.poll()})")
+        return [dict(_EMPTY_QUALITY) for _ in batch]
+    finally:
+        process.terminate()
+        try:
+            process.wait(timeout=SHUTDOWN_TIMEOUT)
+        except subprocess.TimeoutExpired:
+            process.kill()
+            process.wait()
+
+
+def measure_quality(xray: str, nodes: list[Node], stats: dict | None = None) -> list[dict]:
+    """Country, city, median latency, jitter, download and upload per node, in
+    order. Geo and speed share ONE Xray process per batch; batches run
+    concurrently, bounded by the CPU count."""
+    counts: dict = stats if stats is not None else {}
+    batches = [(start, nodes[start : start + BATCH_SIZE]) for start in range(0, len(nodes), BATCH_SIZE)]
+    results: list[list[dict]] = []
+    with tempfile.TemporaryDirectory(prefix="xray-quality-") as directory:
+        with ThreadPoolExecutor(max_workers=BATCH_WORKERS) as pool:
+            results = list(pool.map(
+                lambda item: _quality_batch(xray, item[1], directory, f"q-b{item[0] // BATCH_SIZE}"),
+                batches))
+    rows = [row for chunk in results for row in chunk]
+    counts["located"] = sum(1 for row in rows if row["country"])
+    return rows
 
 
 def locate(xray: str, nodes: list[Node], stats: dict | None = None) -> dict[int, str]:

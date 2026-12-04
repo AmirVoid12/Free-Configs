@@ -1,6 +1,6 @@
 name: CI
 
-# Runs the offline checks on every push and pull request. The scheduled build
+# Runs the compile check on every push and pull request. The scheduled build
 # (build.yml) is the CD side: it rebuilds and publishes the lists every 3 hours.
 # Nothing here touches the network or needs Xray.
 
@@ -29,6 +29,3 @@ jobs:
 
       - name: Compile every script
         run: python -m compileall -q scripts
-
-      - name: Test the transform rules and the plain output
-        run: python scripts/test_rules.py

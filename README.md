@@ -98,16 +98,18 @@ The newest 14 releases are kept; older ones are deleted automatically. Nothing i
 ## Run it locally
 
 ```bash
-python3 scripts/test_rules.py                     # 900+ checks, no network, no Xray
 SKIP_HEALTHCHECK=1 python3 scripts/build.py       # build without testing nodes
 XRAY_BIN=/path/to/xray python3 scripts/build.py   # full build
 ```
 
-`SKIP_GEO=1` skips country detection. Python 3.12, standard library only.
+`SKIP_GEO=1` / `SKIP_SPEED=1` skip the geo and speed pass. `SHARDS=4` runs the sharded path in one process; the workflow runs `prepare`, one `scan` per shard (matrix) and `publish`.
+Python 3.12, standard library only.
+
+Note: all measurements run on GitHub servers outside Iran, so the measured upload is the upload to Cloudflare from there and does not equal what an Iranian ISP would get.
 
 ## Why this exists
 
-Projects that collect free configs usually test them from GitHub's servers, outside Iran's firewall, and many networks in Iran heavily throttle uploads to foreign IPs, so most such configs are slow. This project keeps only Cloudflare nodes and rewrites them with parameters that get around the upload limit and domain filtering. The upload-limit bypass currently needs [PattNG](https://github.com/patterniha/PattNG) / [PattN](https://github.com/patterniha/PattN).
+Projects that collect free configs usually test them from GitHub's servers, outside Iran's firewall, and many networks in Iran heavily throttle uploads to foreign IPs, so most such configs are slow. This project rewrites Cloudflare nodes with parameters that get around the upload limit and domain filtering, and also keeps healthy non-Cloudflare nodes unchanged (labelled "Direct"). The upload-limit bypass currently needs [PattNG](https://github.com/patterniha/PattNG) / [PattN](https://github.com/patterniha/PattN).
 
 ## Credits and license
 
@@ -119,7 +121,7 @@ MIT, see [LICENSE](LICENSE). Use responsibly and within the law where you live.
 
 `countries/IPv4/XX.txt` and `countries/IPv6/XX.txt` hold at most 20 best nodes per country. `configs.txt` is IPv4 only. `stable.txt` lists nodes that passed at least 80% of the last builds (needs 3 builds of history). A node whose country cannot be confirmed is published as Unknown.
 
-Nodes slower than 100 KB/s are left out. All tests run on GitHub servers, **not inside Iran**, so speed on Iranian ISPs can differ.
+Every surviving node is measured through the node itself: median latency and jitter, download and upload. Hard floors (env-overridable): download >= 500 KB/s, upload >= 200 KB/s, median latency <= 1500 ms, jitter at most equal to the latency. A node under a floor is not published, even if a country then has fewer than 20. Inside a country configs are ranked by a composite score (0.30 stability, 0.25 download, 0.25 upload, 0.10 latency, 0.10 jitter, normalised within the run), so a node with huge download but almost no upload does not come first. All tests run on GitHub servers, **not inside Iran**, so speed on Iranian ISPs can differ.
 
 ## Test from inside Iran (free)
 

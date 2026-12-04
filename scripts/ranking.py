@@ -74,3 +74,30 @@ def rank(measurements: list[dict], stats: dict | None = None) -> list[dict]:
     kept.sort(key=lambda m: (-m["score"], -(m.get("stability") or 0), m["latency_ms"]))
     counts["ranked"] = len(kept)
     return kept
+
+
+# -- helpers that connect the ranking to the pipeline ----------------------
+
+def iran_key(node) -> tuple:
+    """Best-effort identity that survives finalise(): the address and port are
+    rewritten there, the credentials, host and path are not."""
+    params = {k.lower(): v for k, v in node.params.items()}
+    return (node.scheme, node.uid, params.get("host", "").lower(), params.get("path", ""))
+
+
+def load_iran_keys(directory: str) -> set:
+    """Keys of every config listed in iran/<ISP>.txt (written by scripts/iran_test.py)."""
+    from glob import glob
+    from nodes import parse_line
+
+    keys = set()
+    for path in sorted(glob(os.path.join(directory, "*.txt"))):
+        try:
+            with open(path, encoding="utf-8") as handle:
+                for line in handle:
+                    node = parse_line(line.strip()) if line.strip() and not line.startswith("#") else None
+                    if node is not None:
+                        keys.add(iran_key(node))
+        except OSError:
+            continue
+    return keys

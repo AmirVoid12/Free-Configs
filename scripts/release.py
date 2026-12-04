@@ -16,7 +16,7 @@
 
 This script only prepares things (version, staged files, notes) and prints
 them for the workflow to hand to ``gh release create``; it never talks to
-GitHub itself, so scripts/test_rules.py covers all of it without a network.
+GitHub itself, so none of it needs a network.
 """
 
 from __future__ import annotations

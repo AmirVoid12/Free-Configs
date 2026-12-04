@@ -20,7 +20,7 @@ and limited to 45 requests a minute, which cannot serve a few hundred nodes.
 
 This module is pure parsing and voting: no sockets, no Xray. The network side
 (tunnelling a request through a node) lives in healthcheck.py, so everything
-here is covered by scripts/test_rules.py without a network.
+here needs no network.
 
 Add a provider: append a Provider to PROVIDERS with a parser for its reply.
 """
