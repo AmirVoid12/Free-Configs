@@ -79,8 +79,12 @@ def _json_parser(country_key: str, ip_key: str = "ip", must_be: tuple[str, objec
 
 
 PROVIDERS: tuple[Provider, ...] = (
-    Provider("cloudflare", "www.cloudflare.com", "/cdn-cgi/trace", parse_trace),
+    # The first two are not behind Cloudflare, so they see the exit that
+    # ordinary websites see. Cloudflare Workers nodes can leave from a
+    # different address towards Cloudflare-hosted services.
     Provider("ipinfo", "ipinfo.io", "/json", _json_parser("country")),
+    Provider("seeip", "api.seeip.org", "/geoip", _json_parser("country_code")),
+    Provider("cloudflare", "www.cloudflare.com", "/cdn-cgi/trace", parse_trace),
     Provider("ipwho", "ipwho.is", "/", _json_parser("country_code", must_be=("success", True))),
     Provider("country.is", "api.country.is", "/", _json_parser("country")),
     Provider("geojs", "get.geojs.io", "/v1/ip/country.json", _json_parser("country")),
@@ -89,14 +93,6 @@ PROVIDERS: tuple[Provider, ...] = (
     # name is blocked or slow, not a second vote (votes are counted by name).
     Provider("cloudflare", "one.one.one.one", "/cdn-cgi/trace", parse_trace),
 )
-
-
-def rotated(offset: int) -> list[Provider]:
-    """The providers in a different starting order per node, so that a few
-    hundred nodes spread their questions over all providers instead of each
-    one hammering the first."""
-    count = len(PROVIDERS)
-    return [PROVIDERS[(offset + i) % count] for i in range(count)]
 
 
 def tally(answers: dict[str, str]) -> tuple[str, int]:
@@ -116,14 +112,12 @@ def tally(answers: dict[str, str]) -> tuple[str, int]:
 
 
 def decide(answers: dict[str, str], quorum: int = QUORUM) -> str:
-    """The agreed country, or "" while the providers have not yet agreed."""
+    """The agreed country, or "" when it cannot be trusted: fewer than
+    ``quorum`` votes, no strict majority, or ipinfo (what ordinary websites
+    see) saying something else. Unknown is better than a wrong country."""
     country, votes = tally(answers)
-    return country if votes >= quorum else ""
-
-
-def best_effort(answers: dict[str, str]) -> str:
-    """The country to use once no more providers can be asked: the quorum if
-    there is one, else the plurality. A single answer beats "Unknown" -- the
-    node already passed its health check, and a lone answer from a decent
-    database is more useful than none."""
-    return tally(answers)[0]
+    if votes < quorum or votes * 2 <= sum(1 for value in answers.values() if value):
+        return ""
+    if answers.get("ipinfo") not in (None, "", country):
+        return ""
+    return country

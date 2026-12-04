@@ -602,16 +602,9 @@ def check(
 #
 # No single database is right about every IP, so several independent services
 # are asked and must agree (see geoscan.py for the providers and the vote).
-# Nodes that share an exit IP share the answer, which also keeps the load on
-# the free APIs low.
 
 GEO_TIMEOUT = 8.0          # seconds per request
-GEO_MAX_ASKS = len({p.name for p in geoscan.PROVIDERS})   # every provider once, at most
 parse_trace = geoscan.parse_trace
-
-_ip_countries: dict[str, str] = {}
-_ip_lock = threading.Lock()
-
 
 def _ask(port: int, provider: geoscan.Provider) -> tuple[str, str]:
     """One provider's ``(ip, country)`` as seen through the node on ``port``."""
@@ -634,36 +627,19 @@ def _ask(port: int, provider: geoscan.Provider) -> tuple[str, str]:
             pass
 
 
-def _probe_country(job: tuple[int, int]) -> tuple[str, str]:
-    """``(ip, country)`` for the node on a port: ask providers, in an order
-    that differs per node, until two agree or GEO_MAX_ASKS are used up."""
-    port, offset = job
+def _probe_country(port: int) -> tuple[str, str]:
+    """``(ip, country)`` for the node on a port. Every provider is asked and
+    the answers are judged together by geoscan.decide."""
     answers: dict[str, str] = {}
     exit_ip = ""
-    asked = 0
-    for provider in geoscan.rotated(offset):
-        if asked >= GEO_MAX_ASKS:
-            break
+    for provider in geoscan.PROVIDERS:
         if provider.name in answers:
             continue          # a fallback hostname for a provider already heard
-        asked += 1
         ip, country = _ask(port, provider)
-        if not country:
-            # A failed provider may still have a fallback hostname later in the
-            # list; do not count the miss against the budget twice.
-            continue
-        answers[provider.name] = country
-        exit_ip = exit_ip or ip
-        with _ip_lock:
-            known = _ip_countries.get(ip)
-        if known and ip:
-            return ip, known
-        if geoscan.decide(answers):
-            break
-    country = geoscan.best_effort(answers)
-    if country and exit_ip and geoscan.decide(answers):
-        with _ip_lock:
-            _ip_countries[exit_ip] = country
+        if country:
+            answers[provider.name] = country
+            exit_ip = exit_ip or ip
+    country = geoscan.decide(answers)
     return (exit_ip, country) if country else ("", "")
 
 
@@ -695,7 +671,7 @@ def _locate_batch(xray: str, batch: list[Node], directory: str, label: str) -> l
                 print(_log_tail(log_path))
                 return unknown
             with ThreadPoolExecutor(max_workers=PROBE_WORKERS) as pool:
-                return list(pool.map(_probe_country, [(p, i) for i, p in enumerate(ports)]))
+                return list(pool.map(_probe_country, ports))
         finally:
             process.terminate()
             try:

@@ -105,7 +105,7 @@ jobs:
           # Only paths that exist: "git add" on a missing path is fatal, and a
           # build that wrote no countries/ must fail loudly below, not here.
           outputs=()
-          for path in configs.txt configs_base64.txt countries README.md README.fa.md; do
+          for path in configs.txt configs_base64.txt countries stable.txt data README.md README.fa.md; do
             if [ -e "$path" ]; then outputs+=("$path"); fi
           done
           if [ ! -f countries/index.json ]; then
@@ -124,7 +124,7 @@ jobs:
           # grep -c exits 1 on a zero count, which set -e would turn into a
           # failed step; build.py already refuses to publish an empty list.
           nodes="$(grep -cv '^#' configs.txt || true)"
-          countries="$(find countries -name '[A-Z][A-Z].txt' 2>/dev/null | wc -l)"
+          countries="$(find countries/IPv4 -name '[A-Z][A-Z].txt' 2>/dev/null | wc -l)"
           git commit -m "Update configs (${nodes:-0} configs, ${countries} countries)"
           for attempt in 1 2 3; do
             # Explicit refspec: does not rely on the checkout having configured

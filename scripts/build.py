@@ -34,6 +34,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import geo  # noqa: E402
 import healthcheck  # noqa: E402
+import stability  # noqa: E402
 import transform  # noqa: E402
 from nodes import parse_line  # noqa: E402
 
@@ -50,6 +51,11 @@ OUTPUT_FILE = "configs.txt"
 OUTPUT_FILE_BASE64 = "configs_base64.txt"
 COUNTRIES_DIR = "countries"
 COUNTRIES_INDEX = "index.json"
+FAMILIES = ("IPv4", "IPv6")
+STABLE_FILE = "stable.txt"
+STABILITY_FILE = os.path.join("data", "stability.json")
+# Most nodes published per country (and for the unknown group).
+MAX_PER_COUNTRY = 20
 README_FILES = (("README.md", "en"), ("README.fa.md", "fa"))
 
 # Branding lives in scripts/geo.py (GITHUB_ID, REPO) so there is one place to
@@ -326,6 +332,11 @@ def signature(links: list[str]) -> set:
     return result
 
 
+def family(link: str) -> str:
+    """IPv6 links carry their address in brackets."""
+    return "IPv6" if "@[" in link.split("?", 1)[0] else "IPv4"
+
+
 def country_entries(links: list[str], codes: list[str], variants: int) -> list[dict]:
     """One entry per country, in published order (biggest first)."""
     return [
@@ -349,14 +360,22 @@ def write_countries(links: list[str], codes: list[str], variants: int, entries: 
     directory = os.path.join(OUTPUT_DIR, COUNTRIES_DIR)
     os.makedirs(directory, exist_ok=True)
     groups = geo.group_by_country(links, codes)
-    written = set()
-    for code, group in groups.items():
-        if code == geo.UNKNOWN:
-            continue
-        write_text(os.path.join(directory, f"{code}.txt"), render_country(code, group, variants))
-        written.add(f"{code}.txt")
+    for kind in FAMILIES:
+        folder = os.path.join(directory, kind)
+        os.makedirs(folder, exist_ok=True)
+        written = set()
+        for code, group in groups.items():
+            chosen = [link for link in group if family(link) == kind]
+            if code == geo.UNKNOWN or not chosen:
+                continue
+            write_text(os.path.join(folder, f"{code}.txt"), render_country(code, chosen, 1))
+            written.add(f"{code}.txt")
+        for name in os.listdir(folder):
+            if re.fullmatch(r"[A-Z]{2}\.txt", name) and name not in written:
+                os.remove(os.path.join(folder, name))
+    # The old flat layout.
     for name in os.listdir(directory):
-        if re.fullmatch(r"[A-Z]{2}\.txt", name) and name not in written:
+        if re.fullmatch(r"[A-Z]{2}\.txt", name):
             os.remove(os.path.join(directory, name))
 
     index = {
@@ -532,7 +551,20 @@ def main() -> int:
         print("Detecting the exit country of every healthy node")
         located = healthcheck.locate(xray, healthy, counts)
         print(f"  {len(located)}/{len(healthy)} located")
+    history_path = os.path.join(OUTPUT_DIR, STABILITY_FILE)
+    history = stability.load(history_path)
+    if xray is not None:
+        history = stability.update(history, transformed, healthy)
+        stability.save(history_path, history)
+    # Most reliable first; the sort is stable, so latency breaks ties.
+    order = sorted(range(len(healthy)), key=lambda i: -stability.score(history, healthy[i]))
+    located = {new: located[old] for new, old in enumerate(order) if old in located}
+    healthy = [healthy[i] for i in order]
     arranged = geo.arrange(healthy, located)
+    keep = [i for i, rank in enumerate(arranged.ranks) if rank <= MAX_PER_COUNTRY]
+    arranged = geo.Arranged(*([column[i] for i in keep] for column in arranged))
+    healthy = arranged.nodes
+    stable = [stability.is_stable(history, node) for node in arranged.nodes]
 
     published = transform.finalise(arranged.nodes, counts)
     variants = counts.get("published_variants", 1)
@@ -557,8 +589,19 @@ def main() -> int:
     print(f"  countries: {counts['country_summary']}")
     output_path = os.path.join(OUTPUT_DIR, OUTPUT_FILE)
     base64_path = os.path.join(OUTPUT_DIR, OUTPUT_FILE_BASE64)
+    main_links = [link for link in links if family(link) == "IPv4"]
+    stable_links = [
+        link for index, link in enumerate(links)
+        if stable[index // variants] and family(link) == "IPv4"
+    ]
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
+    write_text(
+        os.path.join(OUTPUT_DIR, STABLE_FILE),
+        "\n".join([f"#profile-title: {geo.GITHUB_ID} | Stable", *stable_links]) + "\n",
+    )
     countries_ready = os.path.exists(base64_path) and os.path.exists(
         os.path.join(OUTPUT_DIR, COUNTRIES_DIR, COUNTRIES_INDEX)
+    ) and os.path.isdir(os.path.join(OUTPUT_DIR, COUNTRIES_DIR, "IPv4")
     )
 
     # Compared by what the configs are, not by what they are called: the health
@@ -567,13 +610,13 @@ def main() -> int:
     # rewrite the files and commit every day even when nothing actually
     # changed. The base64 file and the country files must exist too, or a
     # deleted one would never come back.
-    if countries_ready and signature(links) == signature(existing_links(output_path)):
+    if countries_ready and signature(main_links) == signature(existing_links(output_path)):
         print(f"{OUTPUT_FILE} already up to date ({len(links)} configs); not rewriting")
         update_readmes(entries)
         return 0
 
     os.makedirs(OUTPUT_DIR, exist_ok=True)
-    document = render(links, counts, sources)
+    document = render(main_links, {**counts, "published_variants": 1}, sources)
     with open(output_path, "w", encoding="utf-8", newline="\n") as handle:
         handle.write(document)
     with open(base64_path, "w", encoding="ascii", newline="\n") as handle:

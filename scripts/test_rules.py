@@ -2313,6 +2313,9 @@ check(
     "build: an unusable source is diagnosed as a source problem",
 )
 
+# configs.txt carries the IPv4 variants only.
+IPV4_VARIANTS = [v for v in SHIPPED_VARIANTS if ":" not in v.ip]
+
 # One dead source must not sink the others.
 completed, _, produced = run_build(
     serve(GOOD_BODY) + "," + serve(b"gone", status="404 Not Found")
@@ -2326,16 +2329,16 @@ check("unreachable source" in completed.stdout, "sources: the dead source is rep
 # it after the health check.
 completed, _, produced = run_build(serve(GOOD_BODY))
 emitted = [l for l in produced.splitlines() if l and not l.startswith("#")]
-check(completed.returncode == 0 and len(emitted) == len(SHIPPED_VARIANTS),
+check(completed.returncode == 0 and len(emitted) == len(IPV4_VARIANTS),
       "finalise: the build publishes the one node it was given, once per shipped variant")
 check(all(
     (node.address, node.port, node.security) == (variant.ip, variant.port, variant.security)
     and all(node.get(key) == value for key, value in variant.params.items())
-    for node, variant in zip((parse_line(line) for line in emitted), SHIPPED_VARIANTS)
+    for node, variant in zip((parse_line(line) for line in emitted), IPV4_VARIANTS)
 ), "finalise: each published line carries its own shipped variant, in order")
 check([parse_line(line).tag for line in emitted] == [
     geo.clean_name(geo.UNKNOWN, 1, 2, label)
-    for label in geo.variant_labels([v.prefix_name for v in SHIPPED_VARIANTS])
+    for label in geo.variant_labels([v.prefix_name for v in SHIPPED_VARIANTS])[:len(IPV4_VARIANTS)]
 ], "finalise: each published line is named by country, rank, its own variant and the GitHub ID")
 published = parse_line(emitted[0])
 # Byte-exact: each shipped parameter appears in its line exactly as written in
@@ -2378,12 +2381,12 @@ check(completed.returncode == 0, "dedup: the four-copy list builds")
 check("1 distinct configs parsed" in completed.stdout,
       "dedup: four spellings of one node collapse to one")
 check("3 duplicates dropped" in completed.stdout, "dedup: the other three are counted as repeats")
-check(len(emitted) == len(SHIPPED_VARIANTS),
+check(len(emitted) == len(IPV4_VARIANTS),
       "dedup: four spellings of one node yield one published node per variant")
 # Names are percent-encoded on the wire, so decode before comparing.
 names = [parse_line(l).tag for l in emitted]
 check(names == [geo.clean_name(geo.UNKNOWN, 1, 2, label)
-                for label in geo.variant_labels([v.prefix_name for v in SHIPPED_VARIANTS])],
+                for label in geo.variant_labels([v.prefix_name for v in SHIPPED_VARIANTS])][:len(IPV4_VARIANTS)],
       "dedup: the surviving copy is published under a clean name, not its source comment")
 
 # Order-insensitivity at the identity level, independent of the build.
@@ -2406,17 +2409,17 @@ SIX = "".join(
 completed, _, produced = run_build(serve(SIX), MAX_NODES_TO_TEST="4")
 capped = [l for l in produced.splitlines() if l and not l.startswith("#")]
 check(completed.returncode == 0, "cap: a capped build succeeds")
-check(len(capped) == 4 * len(SHIPPED_VARIANTS),
+check(len(capped) == 4 * len(IPV4_VARIANTS),
       "cap: the build tests only the capped number of nodes")
 check("capped to 4 nodes" in completed.stdout, "cap: the build reports that it capped")
 check("2 dropped" in completed.stdout, "cap: the build reports how many it dropped")
-check([parse_line(l).port for l in capped] == [v.port for v in SHIPPED_VARIANTS] * 4,
+check([parse_line(l).port for l in capped] == [v.port for v in IPV4_VARIANTS] * 4,
       "cap: everything published is on its variant's port")
 
 # Under the cap, nothing is dropped and nothing is reported.
 completed, _, produced = run_build(serve(SIX), MAX_NODES_TO_TEST="500")
 check(len([l for l in produced.splitlines() if l and not l.startswith("#")])
-      == 6 * len(SHIPPED_VARIANTS),
+      == 6 * len(IPV4_VARIANTS),
       "cap: a pool under the limit is published whole")
 check("capped to" not in completed.stdout, "cap: no cap message when the limit is not reached")
 
@@ -2435,7 +2438,7 @@ check(completed.returncode == 0, "sources: a base64 source is accepted")
 # One input node listed by both sources is one node, published once per
 # shipped variant -- not twice per variant.
 emitted = [l for l in produced.splitlines() if l and not l.startswith("#")]
-check(len(emitted) == len(SHIPPED_VARIANTS), "sources: the same node from two sources is deduped")
+check(len(emitted) == len(IPV4_VARIANTS), "sources: the same node from two sources is deduped")
 # Node-level dedup would collapse these anyway, so assert the line-level pass
 # actually ran -- it is what keeps a large overlapping source from being
 # parsed twice.
@@ -2717,27 +2720,27 @@ try:
             main_text = fh.read()
         main_links = [l for l in main_text.splitlines() if l and not l.startswith("#")]
         tags = [parse_line(l).tag for l in main_links]
-        check(len(main_links) == 5 * V_, "countries e2e: every healthy node is published once per variant")
-        check([geo.country_of_tag(t) for t in tags] == ["US"] * 3 * V_ + ["DE"] * 2 * V_,
+        check(len(main_links) == 5, "countries e2e: configs.txt holds the IPv4 config of every healthy node")
+        check([geo.country_of_tag(t) for t in tags] == ["US"] * 3 + ["DE"] * 2,
               "countries e2e: configs.txt is grouped by country, biggest first")
         check(all(t.endswith(" | " + geo.GITHUB_ID) for t in tags),
               "countries e2e: every config name ends with the GitHub ID")
         check(len(set(tags)) == len(tags), "countries e2e: every config name is distinct")
-        check(tags[0].split(" | ")[0].endswith("US-01") and tags[V_].split(" | ")[0].endswith("US-02")
-              and tags[3 * V_].split(" | ")[0].endswith("DE-01"),
+        check(tags[0].split(" | ")[0].endswith("US-01") and tags[1].split(" | ")[0].endswith("US-02")
+              and tags[3].split(" | ")[0].endswith("DE-01"),
               "countries e2e: ranks count up from 01 inside each country")
         check("src0" not in main_text and "# countries:" in main_text,
               "countries e2e: source comments are gone and the header lists the countries")
         check(main_text.count("\n#") < 12 and "raw.githubusercontent.com/0xRadikal" not in main_text,
               "countries e2e: the header is short and does not list every source URL")
 
-        us_path = os.path.join(staging_, "countries", "US.txt")
-        de_path = os.path.join(staging_, "countries", "DE.txt")
+        us_path = os.path.join(staging_, "countries", "IPv4", "US.txt")
+        de_path = os.path.join(staging_, "countries", "IPv4", "DE.txt")
         check(os.path.exists(us_path) and os.path.exists(de_path), "countries e2e: one file per country")
         with open(us_path, encoding="utf-8") as fh:
             us_text = fh.read()
         us_links = [l for l in us_text.splitlines() if l and not l.startswith("#")]
-        check(len(us_links) == 3 * V_ and all(geo.country_of_tag(parse_line(l).tag) == "US" for l in us_links),
+        check(len(us_links) == 3 and all(geo.country_of_tag(parse_line(l).tag) == "US" for l in us_links),
               "countries e2e: the US file holds exactly the US configs")
         check("#profile-title: " + geo.profile_title("US") in us_text
               and geo.GITHUB_ID in us_text.splitlines()[0],
@@ -2771,14 +2774,14 @@ try:
         COUNTRY_OF_HOST["n0"] = "FR"
         code, out = run_main(staging_, url_, fastest_first=True)
         check(code == 0 and "already up to date" not in out
-              and os.path.exists(os.path.join(staging_, "countries", "FR.txt")),
+              and os.path.exists(os.path.join(staging_, "countries", "IPv4", "FR.txt")),
               "countries e2e: a node that changes country is rewritten into the right file")
         COUNTRY_OF_HOST["n0"] = "US"
 
         # Missing country files must come back even when the list is unchanged.
         shutil.rmtree(os.path.join(staging_, "countries"))
         code, out = run_main(staging_, url_, fastest_first=True)
-        check(code == 0 and os.path.exists(os.path.join(staging_, "countries", "US.txt")),
+        check(code == 0 and os.path.exists(os.path.join(staging_, "countries", "IPv4", "US.txt")),
               "countries e2e: deleted country files are regenerated")
 
         # A README without markers must never fail the build.
@@ -2803,10 +2806,10 @@ try:
             code = build.main()
         with open(os.path.join(staging_, "configs.txt"), encoding="utf-8") as fh:
             unknown_links = [l for l in fh.read().splitlines() if l and not l.startswith("#")]
-        check(code == 0 and len(unknown_links) == 5 * V_
+        check(code == 0 and len(unknown_links) == 5
               and all(geo.country_of_tag(parse_line(l).tag) == geo.UNKNOWN for l in unknown_links),
               "countries e2e: nodes with no country are published as Unknown, not lost")
-        check(not [f for f in os.listdir(os.path.join(staging_, "countries")) if f.endswith(".txt")],
+        check(not [f for f in os.listdir(os.path.join(staging_, "countries", "IPv4")) if f.endswith(".txt")],
               "countries e2e: Unknown gets no country file of its own")
 finally:
     shutil.rmtree(staging_, ignore_errors=True)
@@ -2825,12 +2828,10 @@ check(_by_name["geojs"].parse("not json") == ("", "") and _by_name["geojs"].pars
       "geoscan: non-object replies are ignored")
 check(len({p.name for p in geoscan.PROVIDERS}) >= 5, "geoscan: at least five independent providers")
 check(all(p.host and p.path.startswith("/") for p in geoscan.PROVIDERS), "geoscan: providers are well formed")
-check(sorted(p.name for p in geoscan.rotated(3)) == sorted(p.name for p in geoscan.PROVIDERS)
-      and geoscan.rotated(0)[0] != geoscan.rotated(1)[0], "geoscan: rotation keeps all providers, changes the start")
 check(geoscan.decide({"a": "DE", "b": "AE"}) == "" and geoscan.decide({"a": "DE", "b": "DE", "c": "AE"}) == "DE",
       "geoscan: a country needs two agreeing providers")
-check(geoscan.best_effort({"a": "DE"}) == "DE" and geoscan.best_effort({}) == "",
-      "geoscan: a lone answer is used rather than Unknown")
+check(geoscan.decide({"a": "DE"}) == "" and geoscan.decide({"ipinfo": "US", "a": "DE", "b": "DE"}) == "",
+      "geoscan: a lone answer, or ipinfo disagreeing, stays Unknown")
 check(geoscan.tally({"a": "DE", "cloudflare": "AE"})[0] == "AE", "geoscan: a tie goes to Cloudflare")
 check(geoscan.tally({"a": "DE", "b": "AE"}) == geoscan.tally({"b": "AE", "a": "DE"}),
       "geoscan: the vote does not depend on dict order")
@@ -2843,27 +2844,13 @@ try:
             return reply if reply else ("", "")
         return ask
 
-    healthcheck._ip_countries.clear()
     healthcheck._ask = _fake({"cloudflare": ("9.9.9.9", "DE"), "ipinfo": ("9.9.9.9", "DE"),
                               "ipwho": ("9.9.9.9", "AE")})
-    check(healthcheck._probe_country((1, 0)) == ("9.9.9.9", "DE"), "probe: two of three agree, outlier outvoted")
-    healthcheck._ip_countries.clear()
+    check(healthcheck._probe_country(1) == ("9.9.9.9", "DE"), "probe: two of three agree, outlier outvoted")
     healthcheck._ask = _fake({"ip.sb": ("8.8.8.8", "US")})
-    check(healthcheck._probe_country((1, 0)) == ("8.8.8.8", "US"), "probe: one working provider is enough")
-    check("8.8.8.8" not in healthcheck._ip_countries, "probe: an unconfirmed answer is not cached")
-    healthcheck._ask = _fake({})
-    check(healthcheck._probe_country((1, 0)) == ("", ""), "probe: no provider answering means unknown")
-    healthcheck._ip_countries.clear()
-    healthcheck._ask = _fake({"cloudflare": ("7.7.7.7", "FR"), "geojs": ("7.7.7.7", "FR")})
-    healthcheck._probe_country((1, 0))
-    check(healthcheck._ip_countries.get("7.7.7.7") == "FR", "probe: an agreed exit IP is remembered")
-    calls = []
-    healthcheck._ask = lambda port, provider: (calls.append(provider.name) or ("7.7.7.7", "XX"))[1:] and ("", "")
-    healthcheck._probe_country((1, 0))
-    check(len(calls) <= healthcheck.GEO_MAX_ASKS + 1, "probe: the number of requests per node is capped")
+    check(healthcheck._probe_country(1) == ("", ""), "probe: one provider is not enough")
 finally:
     healthcheck._ask = _real_ask
-    healthcheck._ip_countries.clear()
 
 # --- releases ------------------------------------------------------------------
 import datetime  # noqa: E402
@@ -2900,17 +2887,17 @@ try:
     except FileNotFoundError:
         check_raised = True
     check(check_raised, "release: no countries/ means no release")
-    os.makedirs(os.path.join(_root, "countries"))
+    os.makedirs(os.path.join(_root, "countries", "IPv4"))
     for _name in ("US.txt", "DE.txt", "notes.txt", "us.txt"):
-        open(os.path.join(_root, "countries", _name), "w").write("x")
+        open(os.path.join(_root, "countries", "IPv4", _name), "w").write("x")
     open(os.path.join(_root, "countries", "index.json"), "w").write("{}")
     open(os.path.join(_root, "configs.txt"), "w").write("x")
     _names = release.stage(_root, os.path.join(_root, "release"))
     check(_names == ["DE.txt", "US.txt", "configs.txt", "index.json"]
           and sorted(os.listdir(os.path.join(_root, "release"))) == sorted(_names),
           "release: stages country files, configs and the index, nothing else")
-    os.remove(os.path.join(_root, "countries", "US.txt"))
-    os.remove(os.path.join(_root, "countries", "DE.txt"))
+    os.remove(os.path.join(_root, "countries", "IPv4", "US.txt"))
+    os.remove(os.path.join(_root, "countries", "IPv4", "DE.txt"))
     _raised = False
     try:
         release.stage(_root, os.path.join(_root, "release"))

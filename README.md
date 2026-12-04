@@ -20,7 +20,7 @@ Add one link to a client such as [PattNG](https://github.com/patterniha/PattNG) 
 | --- | --- |
 | Everything, country by country | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt` |
 | Everything, base64 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_base64.txt` |
-| One country only | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/US.txt` (replace `US` with any code below) |
+| One country only | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/US.txt` (replace `US` with any code below) |
 
 `countries/index.json` lists every country that currently has a node, with counts and links.
 
@@ -29,7 +29,7 @@ Add one link to a client such as [PattNG](https://github.com/patterniha/PattNG) 
 <!-- COUNTRIES:START -->
 | Country | Nodes | Configs | Subscription link |
 | --- | ---: | ---: | --- |
-| 🇺🇸 United States (`US`) | 26 | 78 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/US.txt` |
+| 🇺🇸 United States (`US`) | 26 | 78 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/US.txt` |
 | 🇬🇧 United Kingdom (`GB`) | 9 | 27 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/GB.txt` |
 | 🇯🇵 Japan (`JP`) | 5 | 15 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/JP.txt` |
 | 🇨🇦 Canada (`CA`) | 1 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/CA.txt` |
@@ -47,24 +47,25 @@ The table is rewritten by every build. Nodes whose country could not be determin
 3. **Health check** each node through a real Xray-core, several rounds, from the build machine (`scripts/healthcheck.py`).
 4. **Locate** every healthy node by its real exit IP (see below).
 5. **Arrange and name**: biggest country first, fastest node first inside a country, one clean name per config (`scripts/geo.py`).
-6. **Publish** `configs.txt`, `configs_base64.txt`, `countries/XX.txt` and the tables above, and commit them.
+6. **Publish** `configs.txt`, `configs_base64.txt`, `countries/IPv4|IPv6/XX.txt` and the tables above, and commit them.
 
 A GitHub Action runs this daily at 10:00 UTC (`.github/workflows/build.yml`) and can be started by hand from the Actions tab.
 
 ### GEO scanners: how the country is found
 
-A node's address says nothing about where it exits (all of them point at Cloudflare), so each node is asked **through itself**: "what is my IP and where is it?". No single IP database is always right. In a side-by-side test six services answered `DE` for one IP and one answered `AE`. So several independent services are asked, and a country is accepted only when **two agree**:
+A node's address says nothing about where it exits (all of them point at Cloudflare), so each node is asked **through itself**: "what is my IP and where is it?". No single IP database is always right. In a side-by-side test six services answered `DE` for one IP and one answered `AE`. So several independent services are asked, and a country is accepted only when at least **two agree**, they are a strict majority, and ipinfo (if it answered) does not say otherwise:
 
 | Provider | Endpoint |
 | --- | --- |
 | Cloudflare | `www.cloudflare.com/cdn-cgi/trace` (fallback `one.one.one.one`) |
 | ipinfo | `ipinfo.io/json` |
+| SeeIP | `api.seeip.org/geoip` |
 | ipwho.is | `ipwho.is` |
 | country.is | `api.country.is` |
 | GeoJS | `get.geojs.io/v1/ip/country.json` |
 | ip.sb | `api.ip.sb/geoip` |
 
-All are HTTPS and need no API key. The starting provider rotates per node so the load is spread, nodes sharing an exit IP share one answer, and a lone answer is still used if the others are unreachable. `ip-api.com` (used by the Scanner project) is left out: its free tier is HTTP-only and capped at 45 requests/minute.
+All are HTTPS and need no API key. A node whose country is not confirmed is published as Unknown. `ip-api.com` (used by the Scanner project) is left out: its free tier is HTTP-only and capped at 45 requests/minute.
 
 To add a provider, append one `Provider(...)` line to `PROVIDERS` in `scripts/geoscan.py`.
 
@@ -116,3 +117,7 @@ Projects that collect free configs usually test them from GitHub's servers, outs
 Based on [patterniha/Free-Configs](https://github.com/patterniha/Free-Configs); all of the transform and health-check design is his work. Country grouping, naming and the GEO scanners were added here. Node lists come from the repositories listed in `sources.txt`.
 
 MIT, see [LICENSE](LICENSE). Use responsibly and within the law where you live.
+
+## IPv4, IPv6 and stability
+
+`countries/IPv4/XX.txt` and `countries/IPv6/XX.txt` hold at most 20 best nodes per country. `configs.txt` is IPv4 only. `stable.txt` lists nodes that passed at least 80% of the last builds (needs 3 builds of history). A node whose country cannot be confirmed is published as Unknown.

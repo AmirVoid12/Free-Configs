@@ -247,7 +247,7 @@ def profile_title(code: str | None = None) -> str:
 
 
 def country_url(code: str) -> str:
-    return f"{RAW_BASE}/countries/{code}.txt"
+    return f"{RAW_BASE}/countries/IPv4/{code}.txt"
 
 
 README_MARKER_START = "<!-- COUNTRIES:START -->"

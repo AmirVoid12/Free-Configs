@@ -239,37 +239,6 @@ VARIANTS_ENCODED = [
         # tut
         "",
     ),
-    # Through an SNI-spoofing relay on the user's own device, listening on
-    # 127.0.0.1:40443, without a fragment or a cipher list, imitating
-    # Chrome's ClientHello.
-    (
-        # prefix_name
-        "Sni-Spoofing",
-        # ip
-        "127.0.0.1",
-        # port
-        "40443",
-        # fm
-        "",
-        # dialMode
-        "",
-        # security
-        "tls",
-        # ech
-        "",
-        # echOutbound
-        "",
-        # fp
-        "chrome",
-        # cs
-        "",
-        # cp
-        "",
-        # esr
-        "",
-        # tut
-        "",
-    ),
     # On a Cloudflare IPv6 address, imitating Chrome 120's ClientHello,
     # without a cipher list. dialMode oob.0 sends the first write with a 0x00
     # byte appended, as TCP urgent (out-of-band) data, and the merge mask holds

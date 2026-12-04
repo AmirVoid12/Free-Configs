@@ -20,7 +20,7 @@
 | --- | --- |
 | همه‌چیز، کشور به کشور | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt` |
 | همه‌چیز، به‌صورت base64 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_base64.txt` |
-| فقط یک کشور | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/US.txt` (به‌جای `US` هر کد جدول پایین رو بذار) |
+| فقط یک کشور | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/US.txt` (به‌جای `US` هر کد جدول پایین رو بذار) |
 
 فایل `countries/index.json` فهرست همه‌ی کشورهایی که الان نود دارن رو با تعداد و لینک نشون می‌ده.
 
@@ -29,7 +29,7 @@
 <!-- COUNTRIES:START -->
 | کشور | نود | کانفیگ | لینک اشتراک |
 | --- | ---: | ---: | --- |
-| 🇺🇸 ایالات متحده (`US`) | 26 | 78 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/US.txt` |
+| 🇺🇸 ایالات متحده (`US`) | 26 | 78 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/US.txt` |
 | 🇬🇧 بریتانیا (`GB`) | 9 | 27 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/GB.txt` |
 | 🇯🇵 ژاپن (`JP`) | 5 | 15 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/JP.txt` |
 | 🇨🇦 کانادا (`CA`) | 1 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/CA.txt` |
@@ -116,3 +116,7 @@ XRAY_BIN=/path/to/xray python3 scripts/build.py   # ساخت کامل
 بر پایه‌ی [patterniha/Free-Configs](https://github.com/patterniha/Free-Configs)؛ طراحی کل بخش transform و تست سلامت کار اونه. دسته‌بندی کشوری، نام‌گذاری و اسکنرهای GEO توی این نسخه اضافه شدن. لیست نودها از مخزن‌های داخل `sources.txt` میاد.
 
 مجوز MIT، فایل [LICENSE](LICENSE) رو ببین. مسئولانه و مطابق قوانین محل زندگیت استفاده کن.
+
+## IPv4، IPv6 و پایداری
+
+در `countries/IPv4/XX.txt` و `countries/IPv6/XX.txt` برای هر کشور حداکثر ۲۰ نود برتر هست. فایل `configs.txt` فقط IPv4 است. در `stable.txt` نودهایی هستند که در حداقل ۸۰٪ بیلدهای اخیر سالم بوده‌اند (به سابقه‌ی ۳ بیلد نیاز دارد). نودی که کشورش تأیید نشود Unknown می‌ماند.

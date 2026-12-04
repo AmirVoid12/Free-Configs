@@ -37,7 +37,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STAGING = "release"
 NOTES_FILE = "release-notes.md"   # beside the staging dir, so it is not an asset
 KEEP = 14                      # releases kept; the workflow deletes older ones
-EXTRA_ASSETS = ("configs.txt", "configs_base64.txt")
+EXTRA_ASSETS = ("configs.txt", "configs_base64.txt", "stable.txt")
 _TAG = re.compile(r"v\d{4}\.\d{2}\.\d{2}(?:\.\d+)?")
 
 
@@ -128,10 +128,18 @@ def stage(root: str, staging: str) -> list[str]:
     os.makedirs(staging)
 
     names: list[str] = []
-    for name in sorted(os.listdir(countries_dir)):
+    ipv4_dir = os.path.join(countries_dir, "IPv4")
+    for name in sorted(os.listdir(ipv4_dir) if os.path.isdir(ipv4_dir) else []):
         if re.fullmatch(r"[A-Z]{2}\.txt", name):
-            shutil.copy2(os.path.join(countries_dir, name), os.path.join(staging, name))
+            shutil.copy2(os.path.join(ipv4_dir, name), os.path.join(staging, name))
             names.append(name)
+    ipv6_dir = os.path.join(countries_dir, "IPv6")
+    if os.path.isdir(ipv6_dir):
+        for name in sorted(os.listdir(ipv6_dir)):
+            if re.fullmatch(r"[A-Z]{2}\.txt", name):
+                asset = name.replace(".txt", "-IPv6.txt")
+                shutil.copy2(os.path.join(ipv6_dir, name), os.path.join(staging, asset))
+                names.append(asset)
     for name in EXTRA_ASSETS:
         source = os.path.join(root, name)
         if os.path.isfile(source):
