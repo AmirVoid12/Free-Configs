@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-04 00:13 UTC",
+  "total_configs": 132,
+  "countries": [
+    {
+      "code": "US",
+      "name": "United States",
+      "flag": "🇺🇸",
+      "nodes": 26,
+      "configs": 78,
+      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/US.txt"
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "flag": "🇬🇧",
+      "nodes": 9,
+      "configs": 27,
+      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/GB.txt"
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "flag": "🇯🇵",
+      "nodes": 5,
+      "configs": 15,
+      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/JP.txt"
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "nodes": 1,
+      "configs": 3,
+      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/CA.txt"
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "flag": "🇪🇸",
+      "nodes": 1,
+      "configs": 3,
+      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/ES.txt"
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "flag": "🇰🇷",
+      "nodes": 1,
+      "configs": 3,
+      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/KR.txt"
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "flag": "🇸🇬",
+      "nodes": 1,
+      "configs": 3,
+      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/SG.txt"
+    }
+  ]
+}

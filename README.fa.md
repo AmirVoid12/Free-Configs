@@ -29,7 +29,13 @@
 <!-- COUNTRIES:START -->
 | کشور | نود | کانفیگ | لینک اشتراک |
 | --- | ---: | ---: | --- |
-| - | - | - | - |
+| 🇺🇸 ایالات متحده (`US`) | 26 | 78 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/US.txt` |
+| 🇬🇧 بریتانیا (`GB`) | 9 | 27 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/GB.txt` |
+| 🇯🇵 ژاپن (`JP`) | 5 | 15 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/JP.txt` |
+| 🇨🇦 کانادا (`CA`) | 1 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/CA.txt` |
+| 🇪🇸 اسپانیا (`ES`) | 1 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/ES.txt` |
+| 🇰🇷 کره جنوبی (`KR`) | 1 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/KR.txt` |
+| 🇸🇬 سنگاپور (`SG`) | 1 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/SG.txt` |
 <!-- COUNTRIES:END -->
 
 این جدول در هر build خودکار بازنویسی می‌شه. نودهایی که کشورشون مشخص نشد هم توی `configs.txt` با اسم `🌐 Unknown-NN` منتشر می‌شن، ولی فایل کشور جدا ندارن.

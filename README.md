@@ -29,7 +29,13 @@ Add one link to a client such as [PattNG](https://github.com/patterniha/PattNG) 
 <!-- COUNTRIES:START -->
 | Country | Nodes | Configs | Subscription link |
 | --- | ---: | ---: | --- |
-| - | - | - | - |
+| 🇺🇸 United States (`US`) | 26 | 78 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/US.txt` |
+| 🇬🇧 United Kingdom (`GB`) | 9 | 27 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/GB.txt` |
+| 🇯🇵 Japan (`JP`) | 5 | 15 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/JP.txt` |
+| 🇨🇦 Canada (`CA`) | 1 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/CA.txt` |
+| 🇪🇸 Spain (`ES`) | 1 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/ES.txt` |
+| 🇰🇷 South Korea (`KR`) | 1 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/KR.txt` |
+| 🇸🇬 Singapore (`SG`) | 1 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/SG.txt` |
 <!-- COUNTRIES:END -->
 
 The table is rewritten by every build. Nodes whose country could not be determined are still published in `configs.txt`, named `🌐 Unknown-NN`, but get no country file.
