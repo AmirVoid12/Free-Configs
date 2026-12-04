@@ -122,3 +122,7 @@ MIT, see [LICENSE](LICENSE). Use responsibly and within the law where you live.
 `countries/IPv4/XX.txt` and `countries/IPv6/XX.txt` hold at most 20 best nodes per country. `configs.txt` is IPv4 only. `stable.txt` lists nodes that passed at least 80% of the last builds (needs 3 builds of history). A node whose country cannot be confirmed is published as Unknown.
 
 Nodes slower than 100 KB/s are left out. All tests run on GitHub servers, **not inside Iran**, so speed on Iranian ISPs can differ.
+
+## Test from inside Iran (free)
+
+With the VPN off: `python3 scripts/iran_test.py --push`. It tests the published configs on your own connection and writes the best 20 to `iran/<ISP>.txt`. Needs `bin/xray` (patterniha/Xray-core).
