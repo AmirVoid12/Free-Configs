@@ -30,9 +30,9 @@ Canada-01 │Toronto 🇨🇦
 <!-- COUNTRIES:START -->
 | کشور | نود | کانفیگ | لینک اشتراک |
 | --- | ---: | ---: | --- |
-| 🇬🇧 بریتانیا (`GB`) | 6 | 12 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/GB.txt` |
-| 🇸🇬 سنگاپور (`SG`) | 2 | 4 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/SG.txt` |
-| 🇨🇦 کانادا (`CA`) | 1 | 2 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/CA.txt` |
+| 🇬🇧 بریتانیا (`GB`) | 5 | 10 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/GB.txt` |
+| 🇸🇬 سنگاپور (`SG`) | 4 | 8 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/SG.txt` |
+| 🇯🇵 ژاپن (`JP`) | 1 | 2 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/JP.txt` |
 <!-- COUNTRIES:END -->
 
 این جدول در هر build خودکار بازنویسی می‌شه. نودهایی که کشورشون مشخص نشد هم توی `configs.txt` با اسم `🌐 Unknown-NN` منتشر می‌شن، ولی فایل کشور جدا ندارن.
