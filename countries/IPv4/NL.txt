@@ -31,7 +31,6 @@ vless://d6eb8a46-e6a4-4891-b22e-dfaa609c6afd@153.76.190.31:2083?encryption=none&
 
 vless://d6eb8a46-e6a4-4891-b22e-dfaa609c6afd@153.76.190.31:2083?encryption=none&security=tls&type=ws&host=speedtestmark.com&path=%2Fvless-ws&sni=speedtestmark.com&fp=ios#Netherlands-14%20%E2%94%82Oude%20Meer%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://c800361a-87da-4247-9f08-4cd3b518f9b5@srv1.upinet.ir:443?type=raw#Netherlands-15%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.18:8443?security=tls&type=tcp&path=%2F&sni=api-v1-6b0eb825.vmagnum.win&fp=safari&flow=xtls-rprx-vision&headerType=none#Netherlands-16%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 

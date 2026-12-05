@@ -24,16 +24,11 @@ vless://e58384f2-76ba-400b-ae0a-8271b4c9c310@188.114.98.0:443?encryption=none&se
 
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?encryption=none&security=none&type=tcp#UK-11%20%E2%94%82Barking%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://d800b4d6-c1e8-f37b-80c1-49cbf4b0d630@xray-2-co69ox68-rapid-falcon-8.cloady.io:443?encryption=none&security=tls&type=ws&host=xray-2-co69ox68-rapid-falcon-8.cloady.io&path=%2F1a69c7c81fac97d8&sni=xray-2-co69ox68-rapid-falcon-8.cloady.io&fp=chrome#UK-12%20%E2%94%82Portsmouth%20%F0%9F%87%AC%F0%9F%87%A7
 
 
 
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@87.117.205.16:443?encryption=none&security=tls&type=ws&host=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws&sni=uk1.connectsuite.org&fp=chrome#UK-15%20%E2%94%82Barking%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://d800b4d6-c1e8-f37b-80c1-49cbf4b0d630@xray-2-co69ox68-rapid-falcon-8.cloady.io:443?encryption=none&security=tls&type=ws&host=xray-2-co69ox68-rapid-falcon-8.cloady.io&path=%2F1a69c7c81fac97d8&sni=xray-2-co69ox68-rapid-falcon-8.cloady.io#UK-16%20%E2%94%82UK%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.38.71.147:443?encryption=none&security=tls&type=ws&host=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws&sni=uk1.connectsuite.org&fp=chrome#UK-17%20%E2%94%82Barking%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://55b3fd10-3658-40a2-8951-ec90932d1d30@188.114.98.0:443?encryption=none&security=tls&type=ws&host=sinavm2.soft10.ir&path=%2FSiNAVM-SiNAVM-SiNAVM-SiNAVM&sni=sinavm2.soft10.ir&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D&packetEncoding=xudp#UK-18%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
 vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.38.71.147:443?security=tls&type=ws&path=%2Fcdn-cgi%2Fws&sni=uk1.connectsuite.org#UK-19%20%E2%94%82Barking%20%F0%9F%87%AC%F0%9F%87%A7

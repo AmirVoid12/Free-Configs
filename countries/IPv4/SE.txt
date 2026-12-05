@@ -27,5 +27,4 @@ vless://80de563a-cac8-40ea-8cb0-4cb082dd92f9@5.178.109.174:14430?type=ws&host=5.
 
 vless://80de563a-cac8-40ea-8cb0-4cb082dd92f9@5.178.109.174:14430?type=ws&host=5.178.109.174&path=%2Fvless#Sweden-12%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
 
-vless://efda5555-4c2c-563e-956d-1478ca33eb77@8.6.112.0:2087?security=tls&type=ws&host=se1.vlnet.site&path=%2Fvless&sni=se1.vlnet.site#Sweden-13%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
 
