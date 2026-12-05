@@ -21,7 +21,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dlZGVuLTA4IOKUglN0b2NraG9sbSDwn4e48J+HqiIsICJh
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dlZGVuLTA5IOKUglN0b2NraG9sbSDwn4e48J+HqiIsICJhZGQiOiAiMTM4LjE5OS41NS4yMzAiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vless://80de563a-cac8-40ea-8cb0-4cb082dd92f9@5.178.109.174:14430?security=false&type=ws&path=%2Fvless&fp=chrome#Sweden-10%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
 
 vless://80de563a-cac8-40ea-8cb0-4cb082dd92f9@5.178.109.174:14430?type=ws&host=5.178.109.174&path=%2Fvless&sni=5.178.109.174&headerType=none#Sweden-11%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
 
