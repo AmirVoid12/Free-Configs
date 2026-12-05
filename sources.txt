@@ -52,3 +52,9 @@ https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/refs/heads/ma
 https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/refs/heads/main/servers/trojan_servers.txt
 https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/refs/heads/main/servers/vmess_servers.txt
 https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/refs/heads/main/servers/ss_servers.txt
+https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt
+https://raw.githubusercontent.com/mheidari98/.proxy/main/vless
+https://raw.githubusercontent.com/mheidari98/.proxy/main/trojan
+https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/data/githubmirror/clean/vless.txt
+https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/data/githubmirror/clean/trojan.txt
+https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/all_valid_proxies.txt

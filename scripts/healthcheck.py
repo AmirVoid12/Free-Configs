@@ -104,7 +104,7 @@ PORT_RESERVE_ATTEMPTS = 3
 _RECENT_PORTS: dict[int, float] = {}   # port -> when this process last picked it
 _RECENT_LOCK = threading.Lock()
 RECENT_PORT_TTL = 30.0                 # longer than STARTUP_TIMEOUT: Xray has bound it by then
-QUICK_TIMEOUT = 3.0                    # S2: the first, cheap probe that kills the dead majority
+QUICK_TIMEOUT = 5.0                    # S2: the first, cheap probe that kills the dead majority
 STARTUP_TIMEOUT = 15.0     # seconds to wait for Xray to bind its inbounds
 SHUTDOWN_TIMEOUT = 5.0
 PAUSE_BETWEEN_ROUNDS = 3.0
@@ -164,20 +164,23 @@ def reserve_ports(count: int) -> list[int]:
     """
     for attempt in range(PORT_RESERVE_ATTEMPTS):
         holders: list[socket.socket] = []
+        ports: list[int] = []
         try:
-            for _ in range(count):
-                holder = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-                holder.bind(("127.0.0.1", 0))
-                holders.append(holder)
-            ports = [h.getsockname()[1] for h in holders]
-            # Batches now run concurrently: a port another thread chose a
-            # moment ago may not be bound by its Xray yet, so the OS could
-            # hand it out again. Remember recent picks and refuse repeats.
+            # Batches run concurrently, so a port picked a moment ago may not
+            # be bound by its Xray yet. Skip just that port and ask for another
+            # (its socket stays open, so the OS cannot offer it again).
             with _RECENT_LOCK:
                 now = time.monotonic()
                 for stale in [p for p, t in _RECENT_PORTS.items() if now - t > RECENT_PORT_TTL]:
                     del _RECENT_PORTS[stale]
-                if len(set(ports)) == count and not any(p in _RECENT_PORTS for p in ports):
+                while len(ports) < count and len(holders) < count * 20:
+                    holder = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+                    holders.append(holder)
+                    holder.bind(("127.0.0.1", 0))
+                    port = holder.getsockname()[1]
+                    if port not in _RECENT_PORTS:
+                        ports.append(port)
+                if len(ports) == count:
                     _RECENT_PORTS.update({p: now for p in ports})
                     return ports
         except OSError:
