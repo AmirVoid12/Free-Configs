@@ -1,23 +1,18 @@
 #profile-title: 🇫🇮 AmirVoid12 | Finland | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 10 nodes exiting from Finland
-# generated 2026-12-05 00:43 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?encryption=none&security=none&type=ws&path=%2Fvless#Finland-01%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+# 7 nodes exiting from Finland
+# generated 2026-12-05 20:07 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?type=ws&host=45.144.234.157&path=%2Fvless#Finland-01%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?security=false&type=ws&host=45.144.234.157&path=%2Fvless&fp=chrome&headerType=none#Finland-02%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?security=none&type=ws&path=%2Fvless&sni=45.144.234.157#Finland-02%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?type=ws&host=45.144.234.157&path=%2Fvless&sni=45.144.234.157&headerType=none#Finland-03%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?encryption=none&type=ws&path=%2Fvless#Finland-03%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@89.167.2.185:993?security=tls&type=ws&host=ifi1.modemjibi.com&sni=ifi1.modemjibi.com&fp=firefox#Finland-04%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+vless://659f36a2-101f-41d7-a191-22e908f55199@static.91.250.109.65.clients.your-server.de:2087?encryption=none&security=tls&type=tcp&sni=static.91.250.109.65.clients.your-server.de&fp=chrome&flow=xtls-rprx-vision#Finland-04%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?encryption=none&security=tls&type=ws&path=%2F&sni=ifi1.modemjibi.com#Finland-05%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&type=ws&path=%2F&sni=ifi1.modemjibi.com&alpn=http%2F1.1&fp=ios#Finland-05%20%E2%94%82Finland%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&type=ws&path=%2F&sni=ifi1.modemjibi.com&alpn=http%2F1.1&fp=chrome#Finland-06%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&type=ws&host=ifi1.modemjibi.com&path=%2F&sni=ifi1.modemjibi.com#Finland-06%20%E2%94%82Finland%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&type=ws&host=ifi1.modemjibi.com&path=%2F&sni=ifi1.modemjibi.com&alpn=http%2F1.1&fp=chrome#Finland-07%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@89.167.2.185:993?security=tls&type=ws&path=%2F&sni=ifi1.modemjibi.com&alpn=http%2F1.1&fp=chrome#Finland-08%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@89.167.2.185:993?security=tls&type=ws&sni=ifi1.modemjibi.com&fp=firefox#Finland-09%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
+vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&type=ws&sni=ifi1.modemjibi.com&fp=firefox#Finland-07%20%E2%94%82Finland%20%F0%9F%87%AB%F0%9F%87%AE

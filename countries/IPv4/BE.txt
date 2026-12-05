@@ -1,7 +1,0 @@
-#profile-title: 🇧🇪 AmirVoid12 | Belgium | PattNG / PattN
-#profile-update-interval: 1
-#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 3 nodes exiting from Belgium
-# generated 2026-12-05 00:43 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-
-

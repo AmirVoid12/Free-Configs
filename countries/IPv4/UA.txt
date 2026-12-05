@@ -1,0 +1,6 @@
+#profile-title: 🇺🇦 AmirVoid12 | Ukraine | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 1 nodes exiting from Ukraine
+# generated 2026-12-05 20:07 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://659f36a2-101f-000a-a191-22e908f55199@65.109.244.83:2087?encryption=none&security=tls&type=tcp&sni=e08dc303f4245d6f.filimino.ir&fp=chrome&flow=xtls-rprx-vision#Ukraine-01%20%E2%94%82Kyiv%20%F0%9F%87%BA%F0%9F%87%A6

@@ -1,12 +1,16 @@
 #profile-title: 🇵🇱 AmirVoid12 | Poland | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 4 nodes exiting from Poland
-# generated 2026-12-05 00:43 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&security=tls&type=tcp&sni=31tawwo0.virtual-network.lol&flow=xtls-rprx-vision#Poland-01%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+# 6 nodes exiting from Poland
+# generated 2026-12-05 20:07 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&security=tls&type=tcp&sni=31tawwo0.virtual-network.lol&fp=firefox&flow=xtls-rprx-vision&packetEncoding=xudp#Poland-01%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&security=tls&type=tcp&sni=31tawwo0.virtual-network.lol&fp=firefox&flow=xtls-rprx-vision&packetEncoding=xudp#Poland-02%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&security=tls&type=tcp&sni=31tawwo0.virtual-network.lol&fp=chrome&flow=xtls-rprx-vision#Poland-02%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
 vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&path=%2F&sni=31tawwo0.virtual-network.lol&fp=chrome&flow=xtls-rprx-vision&headerType=none#Poland-03%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://498caca5-db82-4aa5-aae3-2461f3985365@game.lockaway.top:443?encryption=none&security=tls&type=xhttp&host=game.lockaway.top&path=%2Fapi%2Fv2%2Fstream%2F&mode=auto&sni=game.lockaway.top&alpn=h2%2Chttp%2F1.1&fp=firefox&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%7D%2C%22noGRPCHeader%22%3Afalse%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%7D#Poland-04%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+vless://85a0a06f-b564-48b5-a4c4-cba2f9617486@87.239.135.46:443?security=tls&type=tcp&sni=pl2.xt-game.top&flow=xtls-rprx-vision#Poland-04%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+
+vless://2268adb8-613b-42ec-85d4-abc53051517b@103.246.248.3:443?security=tls&type=tcp&sni=pl.slopworks.co.uk&alpn=h2%2Chttp%2F1.1&fp=firefox#Poland-05%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+
+vless://2268adb8-613b-42ec-85d4-abc53051517b@103.246.248.3:443?security=tls&type=tcp&sni=pl.slopworks.co.uk&fp=firefox#Poland-06%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1

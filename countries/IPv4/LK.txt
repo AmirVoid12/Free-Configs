@@ -1,0 +1,6 @@
+#profile-title: 🇱🇰 AmirVoid12 | Sri Lanka | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 1 nodes exiting from Sri Lanka
+# generated 2026-12-05 20:07 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@170.114.45.6:8080?security=none&type=ws&host=free.nadun.store&path=%2F#Sri%20Lanka-01%20%E2%94%82Sri%20Lanka%20%F0%9F%87%B1%F0%9F%87%B0

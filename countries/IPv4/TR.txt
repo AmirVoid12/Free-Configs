@@ -2,8 +2,11 @@
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 4 nodes exiting from Turkey
-# generated 2026-12-05 00:43 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+# generated 2026-12-05 20:07 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@188.132.174.237:44309?encryption=none&security=none&type=tcp#Turkey-01%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
 
+vless://a48106db-cc2e-4bd7-98c9-9000e898d5c3@game.celvixo.ir:2087?encryption=none&security=none&type=ws&host=cp.xelzano.ir&path=%2F#Turkey-02%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
 
+vless://3f4a910e-87b3-4df1-e8cf-f226dd65ad8a@game.celvixo.ir:2087?encryption=none&security=none&type=ws&host=cp.xelzano.ir&path=%2F#Turkey-03%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
 
+vless://30c09247-d8aa-4751-ac39-93737f1096bb@game.celvixo.ir:2087?encryption=none&security=none&type=ws&host=cp.xelzano.ir&path=%2F#Turkey-04%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
