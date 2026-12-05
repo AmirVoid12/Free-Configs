@@ -1,0 +1,12 @@
+#profile-title: 🇹🇷 AmirVoid12 | Turkey | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 4 nodes exiting from Turkey
+# generated 2026-12-05 00:43 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@188.132.174.237:44309?encryption=none&security=none&type=tcp#Turkey-01%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
+
+vless://51192add-5651-49f0-a13c-a34cd64e2fb5@game.celvixo.ir:2087?encryption=none&security=none&type=ws&host=cp.xelzano.ir&path=%2F#Turkey-02%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
+
+vless://a40ca258-d5c2-4c1c-4fb0-2092684c5b1a@game.celvixo.ir:2087?encryption=none&security=none&type=ws&host=cp.xelzano.ir&path=%2F#Turkey-03%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
+
+vless://605752aa-2393-47e6-4a8c-bd599733c1e6@game.celvixo.ir:2087?encryption=none&security=none&type=ws&host=cp.xelzano.ir&path=%2F#Turkey-04%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7

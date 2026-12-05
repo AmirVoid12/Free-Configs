@@ -1,6 +1,44 @@
 #profile-title: 🇳🇱 AmirVoid12 | Netherlands | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from Netherlands
-# generated 2026-12-05 00:02 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMDEg4pSCTmV0aGVybGFuZHMg8J+Hs/Cfh7EiLCAiYWRkIjogIjIwOS4zOC40Mi4yMzgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogInhtZmhscHkuY29tIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
+# 20 nodes exiting from Netherlands
+# generated 2026-12-05 00:43 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://498caca5-db82-4aa5-aae3-2461f3985365@vasya.lockaway.top:443?encryption=none&security=tls&type=xhttp&host=vasya.lockaway.top&path=%2Fapi%2Fv2%2Fstream%2F&mode=auto&sni=vasya.lockaway.top&alpn=h2%2Chttp%2F1.1&fp=edge&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%7D%2C%22noGRPCHeader%22%3Afalse%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%7D#Netherlands-01%20%E2%94%82Eygelshoven%20%F0%9F%87%B3%F0%9F%87%B1
+
+vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@148.135.208.211:30453?security=tls&type=xhttp&host=edge.148-135-208-211.sslip.io&path=%2Fxh&mode=auto&sni=edge.148-135-208-211.sslip.io&fp=firefox#Netherlands-02%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
+
+vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiTmV0aGVybGFuZHMtMDMg4pSCQW1zdGVyZGFtIPCfh7Pwn4exIiwgImFkZCI6ICIxODguMTY2LjgxLjEzNSIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
+
+vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMDQg4pSCQW1zdGVyZGFtIPCfh7Pwn4exIiwgImFkZCI6ICIxODguMTY2LjgxLjEzNSIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
+
+vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMDUg4pSCQW1zdGVyZGFtIPCfh7Pwn4exIiwgImFkZCI6ICIxODguMTY2LjgxLjEzNSIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
+
+vless://e73df646-1f62-41bf-8c50-653497d603d0@163.172.213.174:80?security=none&type=ws&host=sc-thenetherlands2.09vpn.comfreenettirthe&path=%2Fvless%2F#Netherlands-06%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
+
+vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMDcg4pSCQW1zdGVyZGFtIPCfh7Pwn4exIiwgImFkZCI6ICIyMDkuMzguNDIuMjM4IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
+
+vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMDgg4pSCQW1zdGVyZGFtIPCfh7Pwn4exIiwgImFkZCI6ICIyMDkuMzguNDIuMjM4IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiY2hyb21lIn0=
+
+vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMDkg4pSCQW1zdGVyZGFtIPCfh7Pwn4exIiwgImFkZCI6ICIyMDkuMzguNDIuMjM4IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
+
+vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.18:8443?security=tls&type=tcp&path=%2F&sni=api-v1-6b0eb825.vmagnum.win&fp=edge&flow=xtls-rprx-vision&headerType=none#Netherlands-10%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
+
+vless://40cc9b52-25b8-4cd5-8b45-715ae26e6baf@sc-thenetherlands1.09vpn.com:80?encryption=none&security=none&type=ws&host=sc-thenetherlands1.09vpn.com&path=%2Fvless%2F&packetEncoding=xudp#Netherlands-11%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
+
+vless://40cc9b52-25b8-4cd5-8b45-715ae26e6baf@sc-thenetherlands1.09vpn.com:80?type=ws&path=%2Fvless%2F&sni=sc-thenetherlands1.09vpn.com#Netherlands-12%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
+
+vless://d6eb8a46-e6a4-4891-b22e-dfaa609c6afd@153.76.190.31:2083?encryption=none&security=tls&type=ws&path=%2Fvless-ws&sni=speedtestmark.com&fp=ios#Netherlands-13%20%E2%94%82Oude%20Meer%20%F0%9F%87%B3%F0%9F%87%B1
+
+vless://d6eb8a46-e6a4-4891-b22e-dfaa609c6afd@153.76.190.31:2083?encryption=none&security=tls&type=ws&host=speedtestmark.com&path=%2Fvless-ws&sni=speedtestmark.com&fp=ios#Netherlands-14%20%E2%94%82Oude%20Meer%20%F0%9F%87%B3%F0%9F%87%B1
+
+vless://c800361a-87da-4247-9f08-4cd3b518f9b5@srv1.upinet.ir:443?type=raw#Netherlands-15%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
+
+vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.18:8443?security=tls&type=tcp&path=%2F&sni=api-v1-6b0eb825.vmagnum.win&fp=safari&flow=xtls-rprx-vision&headerType=none#Netherlands-16%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
+
+vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.18:8443?encryption=none&security=tls&type=tcp&sni=api-v1-6b0eb825.vmagnum.win&fp=chrome&flow=xtls-rprx-vision#Netherlands-17%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
+
+vless://4777d90d-265b-4927-a0d1-63f36ed1421c@201.34.142.108:443?security=tls&type=xhttp&path=%2Fassets%2Fnlrelay01%2F&mode=auto&fp=chrome#Netherlands-18%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
+
+vless://364D2D52-E61E-4E52-80EC-2BC6BDF15349@167.17.70.66:443?security=tls&type=ws&path=%2F700gvl&sni=fr-free.fastestrelay.com#Netherlands-19%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
+
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xinnusvpn.duckdns.org:8443?encryption=none&security=tls&type=ws&host=xinnusvpn.duckdns.org&path=%2Fwsnl&sni=xinnusvpn.duckdns.org&fp=random#Netherlands-20%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1

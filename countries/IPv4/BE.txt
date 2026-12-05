@@ -1,0 +1,10 @@
+#profile-title: 🇧🇪 AmirVoid12 | Belgium | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 3 nodes exiting from Belgium
+# generated 2026-12-05 00:43 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.185:443?encryption=none&security=tls&type=grpc&serviceName=a66a7ab7623a8868&mode=gun&sni=fern-quarry.cdn.cachefleet.com&fp=ios#Belgium-01%20%E2%94%82Namur%20%F0%9F%87%A7%F0%9F%87%AA
+
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.75:443?encryption=none&security=tls&type=grpc&serviceName=a66a7ab7623a8868&mode=gun&sni=juniper-flats.cdn.cachefleet.com&fp=edge#Belgium-02%20%E2%94%82Namur%20%F0%9F%87%A7%F0%9F%87%AA
+
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.197:8443?encryption=none&security=tls&type=grpc&serviceName=a66a7ab7623a8868&mode=gun&sni=fern-quarry.cdn.cachefleet.com&fp=edge#Belgium-03%20%E2%94%82Namur%20%F0%9F%87%A7%F0%9F%87%AA
