@@ -1,0 +1,6 @@
+#profile-title: 🇳🇱 AmirVoid12 | Netherlands | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 1 nodes exiting from Netherlands
+# generated 2026-12-05 00:02 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMDEg4pSCTmV0aGVybGFuZHMg8J+Hs/Cfh7EiLCAiYWRkIjogIjIwOS4zOC40Mi4yMzgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogInhtZmhscHkuY29tIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==

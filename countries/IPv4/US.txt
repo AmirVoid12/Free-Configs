@@ -1,0 +1,14 @@
+#profile-title: 🇺🇸 AmirVoid12 | United States | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 5 nodes exiting from United States
+# generated 2026-12-05 00:02 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a@69.48.201.136:30016?type=ws&host=zoom.us&path=%2Fusserver#USA-01%20%E2%94%82USA%20%F0%9F%87%BA%F0%9F%87%B8
+
+vless://ae908ff5-f749-402c-af25-e6e9aef4d6bb@45.138.100.248:14430?security=none&type=ws&path=%2Fvless&fp=chrome#USA-02%20%E2%94%82USA%20%F0%9F%87%BA%F0%9F%87%B8
+
+vless://ae908ff5-f749-402c-af25-e6e9aef4d6bb@45.138.100.248:14430?type=ws&host=45.138.100.248&path=%2Fvless&sni=45.138.100.248&headerType=none#USA-03%20%E2%94%82USA%20%F0%9F%87%BA%F0%9F%87%B8
+
+vmess://eyJ2IjogIjIiLCAicHMiOiAiVVNBLTA0IOKUglVTQSDwn4e68J+HuCIsICJhZGQiOiAiYXZnb2JlYXQub3JnIiwgInBvcnQiOiAiNDQzIiwgImlkIjogImVlNzE2MjM4LTA4MDgtNGRiNS1hNmJlLTE0NWRhYjQ3NTExNCIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAid3MiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiL2xpbmt2d3MiLCAidGxzIjogInRscyIsICJzbmkiOiAiIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
+
+vmess://eyJ2IjogIjIiLCAicHMiOiAiVVNBLTA1IOKUglNhbnRhIENsYXJhIPCfh7rwn4e4IiwgImFkZCI6ICIxNjkuMTk3LjE0Mi4yMiIsICJwb3J0IjogIjE4MDAwIiwgImlkIjogImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogInYycmF5MS5kb3phcHAueHl6IiwgInBhdGgiOiAiL2xNbnNaVU40LyIsICJ0bHMiOiAibm9uZSIsICJzbmkiOiAidjJyYXkxLmRvemFwcC54eXoiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=

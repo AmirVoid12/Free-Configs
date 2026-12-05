@@ -1,0 +1,6 @@
+#profile-title: 🇸🇪 AmirVoid12 | Sweden | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 1 nodes exiting from Sweden
+# generated 2026-12-05 00:02 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?encryption=none&security=tls&type=grpc&serviceName=138-124-86-230-sslip-io&mode=gun&sni=138-124-86-230.sslip.io&fp=chrome#Sweden-01%20%E2%94%82Sweden%20%F0%9F%87%B8%F0%9F%87%AA
