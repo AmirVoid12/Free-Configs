@@ -31,7 +31,6 @@ vless://f17a82cc-4b2b-49bc-8875-51c43cc49c36@d2hplu8rn1zhez.cloudfront.net:443?s
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiR2VybWFueS0xNCDilIJHZXJtYW55IPCfh6nwn4eqIiwgImFkZCI6ICIxNzguMTA1LjE4MC4xNDIiLCAicG9ydCI6ICI0NDQzIiwgImlkIjogImI5OWUyMWVhLWRlZjYtNDY0NS1hZTViLWEzMDRmOTA2ZjMyYiIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAibm9uZSIsICJzbmkiOiAiIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vless://05771fff-bce9-4e37-a2d5-0cc98ded8723@213.182.201.12:3090?security=none&type=grpc&serviceName=vless#Germany-15%20%E2%94%82Frankfurt%20am%20Main%20%F0%9F%87%A9%F0%9F%87%AA
 
 vless://f17a82cc-4b2b-49bc-8875-51c43cc49c36@d2hplu8rn1zhez.cloudfront.net:443?encryption=none&security=tls&type=ws&path=%2Fapi%2Fv3%2Fws%2Fevents&sni=d2hplu8rn1zhez.cloudfront.net#Germany-16%20%E2%94%82Nuremberg%20%F0%9F%87%A9%F0%9F%87%AA
 
@@ -39,4 +38,3 @@ vless://f17a82cc-4b2b-49bc-8875-51c43cc49c36@d2hplu8rn1zhez.cloudfront.net:443?s
 
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?security=tls&type=tcp&sni=hy.cksurge.ir&fp=firefox#Germany-18%20%E2%94%82Germany%20%F0%9F%87%A9%F0%9F%87%AA
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiR2VybWFueS0xOSDilIJGcmFua2Z1cnQgYW0gTWFpbiDwn4ep8J+HqiIsICJhZGQiOiAic3ViLm5pZ2dhaXNoZXJlLmlyIiwgInBvcnQiOiAiNDY3NjMiLCAiaWQiOiAiNGYwN2RjNTMtYTBkZi00NTA3LWIzMDgtODk5YWFkODQxNjAxIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICIiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==

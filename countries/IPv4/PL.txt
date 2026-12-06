@@ -11,6 +11,4 @@ vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type
 
 vless://85a0a06f-b564-48b5-a4c4-cba2f9617486@87.239.135.46:443?security=tls&type=tcp&sni=pl2.xt-game.top&flow=xtls-rprx-vision#Poland-04%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://2268adb8-613b-42ec-85d4-abc53051517b@103.246.248.3:443?security=tls&type=tcp&sni=pl.slopworks.co.uk&alpn=h2%2Chttp%2F1.1&fp=firefox#Poland-05%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://2268adb8-613b-42ec-85d4-abc53051517b@103.246.248.3:443?security=tls&type=tcp&sni=pl.slopworks.co.uk&fp=firefox#Poland-06%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1

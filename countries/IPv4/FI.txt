@@ -9,10 +9,6 @@ vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?security=none&
 
 vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?encryption=none&type=ws&path=%2Fvless#Finland-03%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://659f36a2-101f-41d7-a191-22e908f55199@static.91.250.109.65.clients.your-server.de:2087?encryption=none&security=tls&type=tcp&sni=static.91.250.109.65.clients.your-server.de&fp=chrome&flow=xtls-rprx-vision#Finland-04%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&type=ws&path=%2F&sni=ifi1.modemjibi.com&alpn=http%2F1.1&fp=ios#Finland-05%20%E2%94%82Finland%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&type=ws&host=ifi1.modemjibi.com&path=%2F&sni=ifi1.modemjibi.com#Finland-06%20%E2%94%82Finland%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&type=ws&sni=ifi1.modemjibi.com&fp=firefox#Finland-07%20%E2%94%82Finland%20%F0%9F%87%AB%F0%9F%87%AE

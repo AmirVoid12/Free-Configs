@@ -88,7 +88,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiRnJhbmNlLTE5IOKUgkZyYW5jZSDwn4er8J+HtyIsICJhZGQi
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiRnJhbmNlLTIwIOKUgkZyYW5jZSDwn4er8J+HtyIsICJhZGQiOiAiNDYuMTA1LjIyMi4xNTciLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vless://498caca5-db82-4aa5-aae3-2461f3985365@vasya.lockaway.top:443?encryption=none&security=tls&type=xhttp&host=vasya.lockaway.top&path=%2Fapi%2Fv2%2Fstream%2F&mode=auto&sni=vasya.lockaway.top&alpn=h2%2Chttp%2F1.1&fp=edge&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%7D%2C%22noGRPCHeader%22%3Afalse%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%7D#Netherlands-01%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 
 vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiTmV0aGVybGFuZHMtMDIg4pSCTmV0aGVybGFuZHMg8J+Hs/Cfh7EiLCAiYWRkIjogIjE4OC4xNjYuODEuMTM1IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
@@ -102,31 +101,24 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMDYg4pSCTmV0aGVybGFuZHMg8J+Hs/Cf
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMDcg4pSCTmV0aGVybGFuZHMg8J+Hs/Cfh7EiLCAiYWRkIjogIjIwOS4zOC40Mi4yMzgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogInhtZmhscHkuY29tIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vless://d6eb8a46-e6a4-4891-b22e-dfaa609c6afd@153.76.190.31:2083?encryption=none&security=tls&type=ws&path=%2Fvless-ws&sni=speedtestmark.com&fp=ios#Netherlands-08%20%E2%94%82Netherlands%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://ed809ef1-338d-4355-b9e8-2de0e522202f@render.com:2095?type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&path=%2F&sni=render.com#Netherlands-09%20%E2%94%82Netherlands%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://05b8bddf-ff28-4504-b12a-33df21f52319@2.27.243.120:443?encryption=none&security=tls&type=httpupgrade&path=%2F&sni=germanyhetz.onlineblog.ir&fp=firefox#Netherlands-10%20%E2%94%82Netherlands%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://d6eb8a46-e6a4-4891-b22e-dfaa609c6afd@153.76.190.31:2083?encryption=none&security=tls&type=ws&host=speedtestmark.com&path=%2Fvless-ws&sni=speedtestmark.com&fp=ios#Netherlands-11%20%E2%94%82Oude%20Meer%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://ed809ef1-338d-4355-b9e8-2de0e522202f@render.com:2095?security=none&type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&path=%2F%3Fed%3D2560&sni=xn--alspeedtest.net.onlinewebsite24.ir&packetEncoding=none#Netherlands-12%20%E2%94%82Netherlands%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://ed809ef1-338d-4355-b9e8-2de0e522202f@render.com:2095?encryption=none&security=none&type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&path=%2F#Netherlands-13%20%E2%94%82Netherlands%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://d6eb8a46-e6a4-4891-b22e-dfaa609c6afd@153.76.190.31:2083?security=tls&type=ws&path=%2Fvless-ws&sni=speedtestmark.com&alpn=h2%2Chttp%2F1.1#Netherlands-14%20%E2%94%82Oude%20Meer%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://05b8bddf-ff28-4504-b12a-33df21f52319@germanyhetz.onlineblog.ir:443?security=tls&type=httpupgrade&host=germanyhetz.onlineblog.ir&sni=germanyhetz.onlineblog.ir&alpn=http%2F1.1&fp=chrome#Netherlands-15%20%E2%94%82Netherlands%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://498caca5-db82-4aa5-aae3-2461f3985365@vasya.lockaway.top:443?security=tls&type=xhttp&host=vasya.lockaway.top&path=%2Fapi%2Fv2%2Fstream%2F&mode=auto&sni=vasya.lockaway.top&fp=edge&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%7D%2C%22noGRPCHeader%22%3Afalse%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%7D#Netherlands-16%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://1a6063be-dacc-484b-aa0f-42e91e3df5bd@89.105.208.118:2083?security=tls&type=ws&path=%2Fvless-ws&sni=onecloudstream.com&alpn=http%2F1.1&fp=firefox#Netherlands-17%20%E2%94%82Oude%20Meer%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://4777d90d-265b-4927-a0d1-63f36ed1421c@201.34.142.108:443?encryption=none&security=tls&type=xhttp&path=%2Fassets%2Fnlrelay01%2F&mode=auto&fp=firefox#Netherlands-18%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://1a6063be-dacc-484b-aa0f-42e91e3df5bd@89.105.208.118:2083?security=tls&type=ws&path=%2Fvless-ws&sni=onecloudstream.com&alpn=http%2F1.1#Netherlands-19%20%E2%94%82Oude%20Meer%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://498caca5-db82-4aa5-aae3-2461f3985365@vasya.lockaway.top:443?security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fstream%2F&sni=vasya.lockaway.top&fp=edge#Netherlands-20%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://56b7fb67-aae8-435d-9fb1-545dcfb2fb7e@kala.bestsellers1.site:443?encryption=none&security=tls&type=xhttp&host=kala.bestsellers1.site&path=%2FMeh%3Fdi%3D443&mode=auto&sni=kala.bestsellers1.site&alpn=h2&fp=chrome&extra=%7B%22scMaxBufferedPosts%22%3A30%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scStreamUpServerSecs%22%3A%2220-80%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D#Germany-01%20%E2%94%82Falkenstein%20%F0%9F%87%A9%F0%9F%87%AA
 
@@ -156,7 +148,6 @@ vless://f17a82cc-4b2b-49bc-8875-51c43cc49c36@d2hplu8rn1zhez.cloudfront.net:443?s
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiR2VybWFueS0xNCDilIJHZXJtYW55IPCfh6nwn4eqIiwgImFkZCI6ICIxNzguMTA1LjE4MC4xNDIiLCAicG9ydCI6ICI0NDQzIiwgImlkIjogImI5OWUyMWVhLWRlZjYtNDY0NS1hZTViLWEzMDRmOTA2ZjMyYiIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAibm9uZSIsICJzbmkiOiAiIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vless://05771fff-bce9-4e37-a2d5-0cc98ded8723@213.182.201.12:3090?security=none&type=grpc&serviceName=vless#Germany-15%20%E2%94%82Frankfurt%20am%20Main%20%F0%9F%87%A9%F0%9F%87%AA
 
 vless://f17a82cc-4b2b-49bc-8875-51c43cc49c36@d2hplu8rn1zhez.cloudfront.net:443?encryption=none&security=tls&type=ws&path=%2Fapi%2Fv3%2Fws%2Fevents&sni=d2hplu8rn1zhez.cloudfront.net#Germany-16%20%E2%94%82Nuremberg%20%F0%9F%87%A9%F0%9F%87%AA
 
@@ -164,7 +155,6 @@ vless://f17a82cc-4b2b-49bc-8875-51c43cc49c36@d2hplu8rn1zhez.cloudfront.net:443?s
 
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?security=tls&type=tcp&sni=hy.cksurge.ir&fp=firefox#Germany-18%20%E2%94%82Germany%20%F0%9F%87%A9%F0%9F%87%AA
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiR2VybWFueS0xOSDilIJGcmFua2Z1cnQgYW0gTWFpbiDwn4ep8J+HqiIsICJhZGQiOiAic3ViLm5pZ2dhaXNoZXJlLmlyIiwgInBvcnQiOiAiNDY3NjMiLCAiaWQiOiAiNGYwN2RjNTMtYTBkZi00NTA3LWIzMDgtODk5YWFkODQxNjAxIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICIiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiU2luZ2Fwb3JlLTAxIOKUglNpbmdhcG9yZSDwn4e48J+HrCIsICJhZGQiOiAiMTQ5Ljg4LjIzLjIwMiIsICJwb3J0IjogIjE4MDAwIiwgImlkIjogImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAibm9uZSIsICJzbmkiOiAiIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
@@ -296,9 +286,7 @@ vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type
 
 vless://85a0a06f-b564-48b5-a4c4-cba2f9617486@87.239.135.46:443?security=tls&type=tcp&sni=pl2.xt-game.top&flow=xtls-rprx-vision#Poland-04%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://2268adb8-613b-42ec-85d4-abc53051517b@103.246.248.3:443?security=tls&type=tcp&sni=pl.slopworks.co.uk&alpn=h2%2Chttp%2F1.1&fp=firefox#Poland-05%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://2268adb8-613b-42ec-85d4-abc53051517b@103.246.248.3:443?security=tls&type=tcp&sni=pl.slopworks.co.uk&fp=firefox#Poland-06%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dpdHplcmxhbmQtMDEg4pSCU3dpdHplcmxhbmQg8J+HqPCfh60iLCAiYWRkIjogIjE4Ni4xOTAuMjE1LjQiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogInhtZmhscHkuY29tIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
@@ -312,13 +300,9 @@ vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?security=none&
 
 vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?encryption=none&type=ws&path=%2Fvless#Finland-03%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://659f36a2-101f-41d7-a191-22e908f55199@static.91.250.109.65.clients.your-server.de:2087?encryption=none&security=tls&type=tcp&sni=static.91.250.109.65.clients.your-server.de&fp=chrome&flow=xtls-rprx-vision#Finland-04%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&type=ws&path=%2F&sni=ifi1.modemjibi.com&alpn=http%2F1.1&fp=ios#Finland-05%20%E2%94%82Finland%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&type=ws&host=ifi1.modemjibi.com&path=%2F&sni=ifi1.modemjibi.com#Finland-06%20%E2%94%82Finland%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&type=ws&sni=ifi1.modemjibi.com&fp=firefox#Finland-07%20%E2%94%82Finland%20%F0%9F%87%AB%F0%9F%87%AE
 
 vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?type=ws&host=95.174.68.188&path=%2Fvless&sni=95.174.68.188&headerType=none#UAE-01%20%E2%94%82UAE%20%F0%9F%87%A6%F0%9F%87%AA
 
@@ -328,21 +312,15 @@ vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?security=false&
 
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@188.132.174.237:44309?encryption=none&security=none&type=tcp#Turkey-01%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
 
-vless://a48106db-cc2e-4bd7-98c9-9000e898d5c3@game.celvixo.ir:2087?encryption=none&security=none&type=ws&host=cp.xelzano.ir&path=%2F#Turkey-02%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
 
-vless://3f4a910e-87b3-4df1-e8cf-f226dd65ad8a@game.celvixo.ir:2087?encryption=none&security=none&type=ws&host=cp.xelzano.ir&path=%2F#Turkey-03%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
 
-vless://30c09247-d8aa-4751-ac39-93737f1096bb@game.celvixo.ir:2087?encryption=none&security=none&type=ws&host=cp.xelzano.ir&path=%2F#Turkey-04%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
 
-vless://498caca5-db82-4aa5-aae3-2461f3985365@ee.lockaway.top:443?encryption=none&security=tls&type=xhttp&host=ee.lockaway.top&path=%2Fapi%2Fv2%2Fstream%2F&mode=auto&sni=ee.lockaway.top&alpn=h2%2Chttp%2F1.1&fp=firefox&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%7D%2C%22noGRPCHeader%22%3Afalse%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%7D#Estonia-01%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
 
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@170.114.45.6:8080?security=none&type=ws&host=free.nadun.store&path=%2F#Sri%20Lanka-01%20%E2%94%82Sri%20Lanka%20%F0%9F%87%B1%F0%9F%87%B0
 
-vless://659f36a2-101f-000a-a191-22e908f55199@65.109.244.83:2087?encryption=none&security=tls&type=tcp&sni=e08dc303f4245d6f.filimino.ir&fp=chrome&flow=xtls-rprx-vision#Ukraine-01%20%E2%94%82Kyiv%20%F0%9F%87%BA%F0%9F%87%A6
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiVW5rbm93bi0wMSDilIJVbmtub3duIPCfjJAiLCAiYWRkIjogIjM4LjkxLjEwNy40OSIsICJwb3J0IjogIjE4MDAwIiwgImlkIjogImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAiIiwgInNuaSI6ICIzOC45MS4xMDcuNDkiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
-vless://ecffe5b3-14b2-4ecf-9fb5-98b9de1bcffd@render.com:443?encryption=none&security=tls&type=xhttp&path=%2F&mode=stream-one&sni=germ2-orng-hi-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir&fp=chrome#Unknown-02%20%E2%94%82Unknown%20%F0%9F%8C%90
 
 vless://57f7772d-f5d6-4d8f-992d-5fa5e0d6da55@193.188.21.253:14430?security=false&type=ws&host=193.188.21.253&path=%2Fvless&fp=chrome#Unknown-03%20%E2%94%82Helsinki%20%F0%9F%8C%90
 
@@ -350,11 +328,8 @@ vless://57f7772d-f5d6-4d8f-992d-5fa5e0d6da55@193.188.21.253:14430?security=none&
 
 vless://57f7772d-f5d6-4d8f-992d-5fa5e0d6da55@193.188.21.253:14430?security=none&type=ws&host=193.188.21.253&path=%2Fvless&packetEncoding=xudp#Unknown-05%20%E2%94%82Helsinki%20%F0%9F%8C%90
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@89.167.2.185:993?security=tls&type=ws&host=ifi1.modemjibi.com&path=%2F&sni=ifi1.modemjibi.com&fp=chrome#Unknown-06%20%E2%94%82Unknown%20%F0%9F%8C%90
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@89.167.2.185:993?security=tls&type=ws&host=ifi1.modemjibi.com&sni=ifi1.modemjibi.com&fp=firefox#Unknown-07%20%E2%94%82Unknown%20%F0%9F%8C%90
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&type=ws&path=%2F&sni=ifi1.modemjibi.com&alpn=http%2F1.1&fp=chrome#Unknown-08%20%E2%94%82Unknown%20%F0%9F%8C%90
 
 vless://6ff8a124-831e-457f-b63b-1a87f82fe2cf@45.145.56.87:443?security=tls&type=grpc&sni=de.omgcloud.ru&alpn=http%2F1.1&fp=edge#Unknown-09%20%E2%94%82Unknown%20%F0%9F%8C%90
 
@@ -364,10 +339,7 @@ vless://6ff8a124-831e-457f-b63b-1a87f82fe2cf@45.145.56.87:443?encryption=none&se
 
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=none&type=tcp&path=%2F#Unknown-12%20%E2%94%82London%20%F0%9F%8C%90
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&type=ws&host=ifi1.modemjibi.com&sni=ifi1.modemjibi.com&fp=chrome#Unknown-13%20%E2%94%82Unknown%20%F0%9F%8C%90
 
 vless://ba52cc43-700d-4040-9444-29214c98e6e0@213.176.92.168:14430?security=false&type=ws&host=213.176.92.168&path=%2Fvless&fp=chrome#Unknown-14%20%E2%94%82Unknown%20%F0%9F%8C%90
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@89.167.2.185:993?security=tls&type=ws&path=%2F&sni=ifi1.modemjibi.com&alpn=http%2F1.1&fp=safari#Unknown-15%20%E2%94%82Unknown%20%F0%9F%8C%90
 
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&type=ws&path=%2F#Unknown-16%20%E2%94%82Unknown%20%F0%9F%8C%90
