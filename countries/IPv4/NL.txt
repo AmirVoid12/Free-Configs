@@ -33,7 +33,6 @@ vless://364D2D52-E61E-4E52-80EC-2BC6BDF15349@fr-free.fastestrelay.com:443?encryp
 
 vless://e73df646-1f62-41bf-8c50-653497d603d0@163.172.213.174:80?encryption=none&security=none&type=ws&host=SC-TheNetherlands2.09vpn.com&path=%2Fvless%2F&packetEncoding=xudp#Netherlands-15%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://7d01ce6f-a998-4f16-b76f-ca42461d44f3@196.240.5.22:443?encryption=none&security=tls&type=xhttp&path=%2F&mode=auto&sni=7d01ce6f.ferrin.uk&alpn=h2&fp=firefox#Netherlands-16%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://364D2D52-E61E-4E52-80EC-2BC6BDF15349@167.17.70.66:443?security=tls&type=ws&host=fr-free.fastestrelay.com&path=%2F700gvl&sni=fr-free.fastestrelay.com&fp=chrome&packetEncoding=xudp#Netherlands-17%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 

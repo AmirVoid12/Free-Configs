@@ -81,7 +81,6 @@ vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiR2VybWFueS0xNyDilIJGcmFua2Z1cnQgYW0gTWFpbiDw
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiR2VybWFueS0xOCDilIJGcmFua2Z1cnQgYW0gTWFpbiDwn4ep8J+HqiIsICJhZGQiOiAiMTg1LjE3Ny4yMjkuOTUiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiR2VybWFueS0xOSDilIJOdXJlbWJlcmcg8J+HqfCfh6oiLCAiYWRkIjogIjE3OC4xMDUuMTgwLjE0MiIsICJwb3J0IjogIjQ0NDMiLCAiaWQiOiAiYjk5ZTIxZWEtZGVmNi00NjQ1LWFlNWItYTMwNGY5MDZmMzJiIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJub25lIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiR2VybWFueS0yMCDilIJOdXJlbWJlcmcg8J+HqfCfh6oiLCAiYWRkIjogIjE3OC4xMDUuMTgwLjE0MiIsICJwb3J0IjogIjQ0NDMiLCAiaWQiOiAiYjk5ZTIxZWEtZGVmNi00NjQ1LWFlNWItYTMwNGY5MDZmMzJiIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJub25lIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
@@ -155,7 +154,6 @@ vless://364D2D52-E61E-4E52-80EC-2BC6BDF15349@fr-free.fastestrelay.com:443?encryp
 
 vless://e73df646-1f62-41bf-8c50-653497d603d0@163.172.213.174:80?encryption=none&security=none&type=ws&host=SC-TheNetherlands2.09vpn.com&path=%2Fvless%2F&packetEncoding=xudp#Netherlands-15%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://7d01ce6f-a998-4f16-b76f-ca42461d44f3@196.240.5.22:443?encryption=none&security=tls&type=xhttp&path=%2F&mode=auto&sni=7d01ce6f.ferrin.uk&alpn=h2&fp=firefox#Netherlands-16%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://364D2D52-E61E-4E52-80EC-2BC6BDF15349@167.17.70.66:443?security=tls&type=ws&host=fr-free.fastestrelay.com&path=%2F700gvl&sni=fr-free.fastestrelay.com&fp=chrome&packetEncoding=xudp#Netherlands-17%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 
@@ -187,7 +185,6 @@ vless://efda5555-4c2c-563e-956d-1478ca33eb77@8.6.112.0:2087?security=tls&type=ws
 
 vless://31bb50c4-06cf-43f0-a599-71cc3e76dc10@177.3.209.36:443?encryption=none&security=tls&type=ws&host=se3.mmgse.dynv6.net&path=%2Fws-direct-se3&sni=se3.mmgse.dynv6.net&alpn=http%2F1.1&fp=firefox#Sweden-11%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
 
-vless://29b35931-5e4f-434f-8f5a-615b6bd6f0a6@188.130.231.29:8508?security=tls&type=tcp&sni=janena.karzino-connected.com&flow=xtls-rprx-vision#Sweden-12%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
 
 vless://80de563a-cac8-40ea-8cb0-4cb082dd92f9@5.178.109.174:14430?security=false&type=ws&host=5.178.109.174&path=%2Fvless&fp=chrome&headerType=none#Sweden-13%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
 
@@ -195,7 +192,6 @@ vless://80de563a-cac8-40ea-8cb0-4cb082dd92f9@5.178.109.174:14430?security=none&t
 
 vless://80de563a-cac8-40ea-8cb0-4cb082dd92f9@5.178.109.174:14430?security=none&type=ws&path=%2Fvless&sni=5.178.109.174#Sweden-15%20%E2%94%82Sweden%20%F0%9F%87%B8%F0%9F%87%AA
 
-vless://e58384f2-76ba-400b-ae0a-8271b4c9c310@188.114.98.0:443?security=tls&type=xhttp&host=crm.dpdns.org&path=%2Fapi%2Fv1%2Fstream&mode=auto&sni=crm.dpdns.org&alpn=h2%2Chttp%2F1.1&packetEncoding=xudp#UK-01%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&type=tcp&sni=57.129.131.200#UK-02%20%E2%94%82Barking%20%F0%9F%87%AC%F0%9F%87%A7
 
@@ -205,31 +201,24 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMDQg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6ICIx
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMDUg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6ICIxNDkuNy4xNi4yMjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogInhtZmhscHkuY29tIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vless://e58384f2-76ba-400b-ae0a-8271b4c9c310@188.114.98.0:443?security=tls&type=xhttp&host=crm.dpdns.org&path=%2Fapi%2Fv1%2Fstream&mode=auto&sni=crm.dpdns.org#UK-06%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
 vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiVUstMDcg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6ICIxNDkuNy4xNi4yMjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogInhtZmhscHkuY29tIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMDgg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6ICIxNDkuNy4xNi4yMjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogInhtZmhscHkuY29tIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vless://e58384f2-76ba-400b-ae0a-8271b4c9c310@188.114.98.0:443?encryption=none&security=tls&type=xhttp&host=crm.dpdns.org&path=%2Fapi%2Fv1%2Fstream&mode=auto&sni=crm.dpdns.org#UK-09%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMTAg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6ICIxNDIuMjAyLjUxLjQyIiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?encryption=none&security=none&type=tcp#UK-11%20%E2%94%82Barking%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=none&type=tcp#UK-12%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:52856?encryption=none&security=none&type=tcp&headerType=none#UK-13%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMTQg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6ICIxNDIuMjAyLjUxLjQyIiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?encryption=none&security=none&type=tcp#UK-15%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMTYg4pSCVUsg8J+HrPCfh6ciLCAiYWRkIjogIjU3LjEyOS4xMzIuMjIzIiwgInBvcnQiOiAiODAiLCAiaWQiOiAiYTI1Y2JmMTEtMjkwOC00YTFiLWEzYTgtOWE1NzE3NzdkY2EzIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIvdm1lc3MvIiwgInRscyI6ICIiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vless://55b3fd10-3658-40a2-8951-ec90932d1d30@188.114.98.0:443?security=tls&type=ws&host=sinavm2.soft10.ir&path=%2FSiNAVM-SiNAVM-SiNAVM-SiNAVM&sni=sinavm2.soft10.ir&alpn=http%2F1.1#UK-17%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMTgg4pSCVUsg8J+HrPCfh6ciLCAiYWRkIjogIjU3LjEyOS4xMzIuMjIzIiwgInBvcnQiOiAiODAiLCAiaWQiOiAiYTI1Y2JmMTEtMjkwOC00YTFiLWEzYTgtOWE1NzE3NzdkY2EzIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICI1Ny4xMjkuMTMyLjIyMyIsICJwYXRoIjogIi92bWVzcy8iLCAidGxzIjogIiIsICJzbmkiOiAiNTcuMTI5LjEzMi4yMjMiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
 vless://55b3fd10-3658-40a2-8951-ec90932d1d30@188.114.98.0:443?security=tls&type=ws&host=sinavm2.soft10.ir&path=%2FSiNAVM-SiNAVM-SiNAVM-SiNAVM&sni=sinavm2.soft10.ir&alpn=http%2F1.1&packetEncoding=xudp#UK-19%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
@@ -263,7 +252,6 @@ vless://0314428a-6fe4-4f90-ab0e-559ac1f8a190@168.110.21.56:18461?security=none&t
 
 vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiSmFwYW4tMTQg4pSCT3Nha2Eg8J+Hr/Cfh7UiLCAiYWRkIjogIjE2OC4xMzguNDMuNzUiLCAicG9ydCI6ICI4MCIsICJpZCI6ICIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIi9jY3R2MTMubTN1OCIsICJ0bHMiOiAiIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
-vless://0314428a-6fe4-4f90-ab0e-559ac1f8a190@168.110.21.56:18461?encryption=none&security=none&type=tcp&headerType=none#Japan-15%20%E2%94%82Tokyo%20%F0%9F%87%AF%F0%9F%87%B5
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiQXVzdHJpYS0wMSDilIJBdXN0cmlhIPCfh6bwn4e5IiwgImFkZCI6ICIxNTQuNDcuMTkuMjI1IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
@@ -349,11 +337,8 @@ vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type
 
 vless://85a0a06f-b564-48b5-a4c4-cba2f9617486@87.239.135.46:443?security=tls&type=tcp&sni=pl2.xt-game.top&flow=xtls-rprx-vision#Poland-04%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@99.86.127.15:443?encryption=none&security=tls&type=ws&host=d2ex4nxd2e01ub.cloudfront.net&path=%2F&sni=d2ex4nxd2e01ub.cloudfront.net&alpn=http%2F1.1&fp=chrome#Poland-05%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@99.86.127.15:443?encryption=none&security=tls&type=ws&host=d2ex4nxd2e01ub.cloudfront.net&path=%2F&sni=d2ex4nxd2e01ub.cloudfront.net&alpn=http%2F1.1&fp=chrome&fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delay%22%3A%221%22%2C%22length%22%3A%223%22%2C%22packets%22%3A%22tlshello%22%2C%22maxSplit%22%3A%220-5%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D#Poland-06%20%E2%94%82Poland%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@99.86.127.15:443?encryption=none&security=tls&type=ws&path=%2F&sni=djb2br1cgydas.cloudfront.net&fp=chrome#Poland-07%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
 vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?security=false&type=ws&host=45.144.234.157&path=%2Fvless&fp=chrome&headerType=none#Finland-01%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
@@ -409,9 +394,7 @@ vless://ba52cc43-700d-4040-9444-29214c98e6e0@213.176.92.168:14430?security=none&
 
 vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiVW5rbm93bi0xMyDilIJMb3MgQW5nZWxlcyDwn4yQIiwgImFkZCI6ICJhdmdvYmVhdC5vcmciLCAicG9ydCI6ICI0NDMiLCAiaWQiOiAiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJhdmdvYmVhdC5vcmciLCAicGF0aCI6ICIvbGlua3Z3cyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
-vless://7d01ce6f-a998-4f16-b76f-ca42461d44f3@196.240.5.22:443?encryption=none&security=tls&type=xhttp&path=%2F&mode=auto&sni=7d01ce6f.ferrin.uk&alpn=h2&fp=chrome#Unknown-14%20%E2%94%82Amsterdam%20%F0%9F%8C%90
 
-vless://7d01ce6f-a998-4f16-b76f-ca42461d44f3@196.240.5.22:443?security=tls&type=xhttp&sni=7d01ce6f.ferrin.uk&alpn=h2&fp=chrome#Unknown-15%20%E2%94%82Amsterdam%20%F0%9F%8C%90
 
 vless://ba52cc43-700d-4040-9444-29214c98e6e0@213.176.92.168:14430?security=none&type=ws&host=213.176.92.168&path=%2Fvless&sni=213.176.92.168&fp=qq#Unknown-16%20%E2%94%82Helsinki%20%F0%9F%8C%90
 
@@ -421,4 +404,3 @@ vless://05b8bddf-ff28-4504-b12a-33df21f52319@2.27.243.120:443?encryption=none&se
 
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@8.6.112.86:8080?security=false&type=ws&host=free.nadun.store&path=%2F&fp=chrome&headerType=none#Unknown-19%20%E2%94%82Singapore%20%F0%9F%8C%90
 
-vless://70bd7e36-518b-4ff7-a185-9085d220bdda@188.114.98.0:443?security=tls&type=ws&host=dry-snow-82af.xncncnxnnsnz.workers.dev&path=%2F%3Fed%3D2560fp%3Dchrome&sni=dry-snow-82af.xncncnxnnsnz.workers.dev&alpn=http%2F1.1#Unknown-20%20%E2%94%82Reston%20%F0%9F%8C%90

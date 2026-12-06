@@ -25,7 +25,6 @@ vless://efda5555-4c2c-563e-956d-1478ca33eb77@8.6.112.0:2087?security=tls&type=ws
 
 vless://31bb50c4-06cf-43f0-a599-71cc3e76dc10@177.3.209.36:443?encryption=none&security=tls&type=ws&host=se3.mmgse.dynv6.net&path=%2Fws-direct-se3&sni=se3.mmgse.dynv6.net&alpn=http%2F1.1&fp=firefox#Sweden-11%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
 
-vless://29b35931-5e4f-434f-8f5a-615b6bd6f0a6@188.130.231.29:8508?security=tls&type=tcp&sni=janena.karzino-connected.com&flow=xtls-rprx-vision#Sweden-12%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
 
 vless://80de563a-cac8-40ea-8cb0-4cb082dd92f9@5.178.109.174:14430?security=false&type=ws&host=5.178.109.174&path=%2Fvless&fp=chrome&headerType=none#Sweden-13%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
 
