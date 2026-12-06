@@ -2,15 +2,15 @@
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 6 nodes exiting from South Korea
-# generated 2026-12-05 20:07 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vmess://eyJ2IjogIjIiLCAicHMiOiAiU291dGggS29yZWEtMDEg4pSCU291dGggS29yZWEg8J+HsPCfh7ciLCAiYWRkIjogIjEyOS4xNTQuNjEuMTk2IiwgInBvcnQiOiAiODAwIiwgImlkIjogImE5MTViMWQ2LWNmMjgtNGRjOC1lNGI0LWUwOWM0OGMzN2VjMCIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAicmF3IiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAibm9uZSIsICJzbmkiOiAiIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
+# generated 2026-12-06 02:15 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vmess://eyJ2IjogIjIiLCAicHMiOiAiU291dGggS29yZWEtMDEg4pSCQ2h1bmNoZW9uIPCfh7Dwn4e3IiwgImFkZCI6ICIxMjkuMTU0LjYxLjE5NiIsICJwb3J0IjogIjgwMCIsICJpZCI6ICJhOTE1YjFkNi1jZjI4LTRkYzgtZTRiNC1lMDljNDhjMzdlYzAiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogImF1dG8iLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiU291dGggS29yZWEtMDIg4pSCU291dGggS29yZWEg8J+HsPCfh7ciLCAiYWRkIjogIjEyOS4xNTQuNjEuMTk2IiwgInBvcnQiOiAiODAwIiwgImlkIjogImE5MTViMWQ2LWNmMjgtNGRjOC1lNGI0LWUwOWM0OGMzN2VjMCIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAiIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
+vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?security=false&type=ws&path=%2F&fp=chrome&headerType=none#South%20Korea-02%20%E2%94%82Chuncheon%20%F0%9F%87%B0%F0%9F%87%B7
 
-vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?security=false&type=ws&host=152.69.226.63&path=%2F&fp=chrome#South%20Korea-03%20%E2%94%82South%20Korea%20%F0%9F%87%B0%F0%9F%87%B7
+vmess://eyJ2IjogIjIiLCAicHMiOiAiU291dGggS29yZWEtMDMg4pSCQ2h1bmNoZW9uIPCfh7Dwn4e3IiwgImFkZCI6ICIxMjkuMTU0LjYxLjE5NiIsICJwb3J0IjogIjgwMCIsICJpZCI6ICJhOTE1YjFkNi1jZjI4LTRkYzgtZTRiNC1lMDljNDhjMzdlYzAiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInJhdyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogIm5vbmUiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?security=none&type=ws&path=%2F&fp=chrome#South%20Korea-04%20%E2%94%82South%20Korea%20%F0%9F%87%B0%F0%9F%87%B7
+vmess://eyJ2IjogIjIiLCAicHMiOiAiU291dGggS29yZWEtMDQg4pSCQ2h1bmNoZW9uIPCfh7Dwn4e3IiwgImFkZCI6ICIxMjkuMTU0LjYxLjE5NiIsICJwb3J0IjogIjgwMCIsICJpZCI6ICJhOTE1YjFkNi1jZjI4LTRkYzgtZTRiNC1lMDljNDhjMzdlYzAiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInJhdyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogIm5vbmUiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiU291dGggS29yZWEtMDUg4pSCU291dGggS29yZWEg8J+HsPCfh7ciLCAiYWRkIjogIjEyOS4xNTQuNjEuMTk2IiwgInBvcnQiOiAiODAwIiwgImlkIjogImE5MTViMWQ2LWNmMjgtNGRjOC1lNGI0LWUwOWM0OGMzN2VjMCIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAiIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
+vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?security=none&type=ws&path=%2F&sni=152.69.226.63#South%20Korea-05%20%E2%94%82Chuncheon%20%F0%9F%87%B0%F0%9F%87%B7
 
-vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?security=none&type=ws&host=152.69.226.63&path=%2F&sni=152.69.226.63#South%20Korea-06%20%E2%94%82South%20Korea%20%F0%9F%87%B0%F0%9F%87%B7
+vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?type=ws&path=%2F#South%20Korea-06%20%E2%94%82Chuncheon%20%F0%9F%87%B0%F0%9F%87%B7

@@ -1,0 +1,16 @@
+#profile-title: 🇬🇧 AmirVoid12 | United Kingdom | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 6 nodes exiting from United Kingdom
+# generated 2026-12-06 02:15 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://e58384f2-76ba-400b-ae0a-8271b4c9c310@[2a06:98c1:3120::7]:443?security=tls&type=xhttp&host=crm.dpdns.org&path=%2Fapi%2Fv1%2Fstream&mode=auto&sni=crm.dpdns.org&alpn=h2%2Chttp%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0&packetEncoding=xudp#UK-01%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7%20IPv6
+
+vless://e58384f2-76ba-400b-ae0a-8271b4c9c310@[2a06:98c1:3120::7]:443?security=tls&type=xhttp&host=crm.dpdns.org&path=%2Fapi%2Fv1%2Fstream&mode=auto&sni=crm.dpdns.org&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#UK-06%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7%20IPv6
+
+vless://e58384f2-76ba-400b-ae0a-8271b4c9c310@[2a06:98c1:3120::7]:443?encryption=none&security=tls&type=xhttp&host=crm.dpdns.org&path=%2Fapi%2Fv1%2Fstream&mode=auto&sni=crm.dpdns.org&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#UK-09%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7%20IPv6
+
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@[2a06:98c1:3120::7]:443?security=tls&type=ws&host=sinavm2.soft10.ir&path=%2FSiNAVM-SiNAVM-SiNAVM-SiNAVM&sni=sinavm2.soft10.ir&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#UK-17%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7%20IPv6
+
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@[2a06:98c1:3120::7]:443?security=tls&type=ws&host=sinavm2.soft10.ir&path=%2FSiNAVM-SiNAVM-SiNAVM-SiNAVM&sni=sinavm2.soft10.ir&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0&packetEncoding=xudp#UK-19%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7%20IPv6
+
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@[2a06:98c1:3120::7]:443?encryption=none&security=tls&type=ws&host=sinavm2.soft10.ir&path=%2FSiNAVM-SiNAVM-SiNAVM-SiNAVM&sni=sinavm2.soft10.ir&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0&packetEncoding=xudp#UK-20%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7%20IPv6

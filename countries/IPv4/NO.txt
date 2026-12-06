@@ -1,0 +1,6 @@
+#profile-title: 🇳🇴 AmirVoid12 | Norway | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 1 nodes exiting from Norway
+# generated 2026-12-06 02:15 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://702d73b6-db80-436b-bd7f-69c820b24089@185.181.61.65:8443?security=tls&type=grpc&serviceName=grpc&mode=gun&sni=no.amplik.net&fp=firefox#Norway-01%20%E2%94%82Sandefjord%20%F0%9F%87%B3%F0%9F%87%B4
