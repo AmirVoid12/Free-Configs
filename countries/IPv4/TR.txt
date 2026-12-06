@@ -5,4 +5,3 @@
 # generated 2026-12-06 11:29 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@188.132.174.237:44309?encryption=none&security=none&type=tcp#Turkey-01%20%E2%94%82Turkey%20%F0%9F%87%B9%F0%9F%87%B7
 
-vless://c5459768-bed1-499a-8ad4-dc352d331e3d@game.celvixo.ir:2087?encryption=none&security=none&type=ws&host=cp.xelzano.ir&path=%2F#Turkey-02%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
