@@ -1,33 +1,24 @@
 #profile-title: 🇸🇪 AmirVoid12 | Sweden | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 15 nodes exiting from Sweden
-# generated 2026-12-06 02:15 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&type=grpc&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&alpn=h2%2Chttp%2F1.1#Sweden-01%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
+# 10 nodes exiting from Sweden
+# generated 2026-12-06 11:29 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&type=grpc&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&fp=chrome#Sweden-01%20%E2%94%82Sweden%20%F0%9F%87%B8%F0%9F%87%AA
 
 vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&type=grpc&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&fp=safari#Sweden-02%20%E2%94%82Sweden%20%F0%9F%87%B8%F0%9F%87%AA
 
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&type=grpc&path=138-124-86-230-sslip-io&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&fp=firefox#Sweden-03%20%E2%94%82Sweden%20%F0%9F%87%B8%F0%9F%87%AA
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&type=grpc&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&fp=ios#Sweden-03%20%E2%94%82Sweden%20%F0%9F%87%B8%F0%9F%87%AA
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dlZGVuLTA0IOKUglN0b2NraG9sbSDwn4e48J+HqiIsICJhZGQiOiAiMTM4LjE5OS41NS4yMzAiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
+vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dlZGVuLTA0IOKUglN3ZWRlbiDwn4e48J+HqiIsICJhZGQiOiAiNjIuOTMuMTY2LjE4NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dlZGVuLTA1IOKUglN0b2NraG9sbSDwn4e48J+HqiIsICJhZGQiOiAiMTM4LjE5OS41NS4yMzAiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICJjaHJvbWUifQ==
+vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dlZGVuLTA1IOKUglN3ZWRlbiDwn4e48J+HqiIsICJhZGQiOiAiNjIuOTMuMTY2LjE4NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dlZGVuLTA2IOKUglN0b2NraG9sbSDwn4e48J+HqiIsICJhZGQiOiAiMTM4LjE5OS41NS4yMzAiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogInhtZmhscHkuY29tIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dlZGVuLTA3IOKUglN0b2NraG9sbSDwn4e48J+HqiIsICJhZGQiOiAiNjIuOTMuMTY2LjE4NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
+vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dlZGVuLTA3IOKUglN0b2NraG9sbSDwn4e48J+HqiIsICJhZGQiOiAiMTM4LjE5OS41NS4yMzAiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiU3dlZGVuLTA4IOKUglN0b2NraG9sbSDwn4e48J+HqiIsICJhZGQiOiAiNjIuOTMuMTY2LjE4NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
+vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dlZGVuLTA4IOKUglN3ZWRlbiDwn4e48J+HqiIsICJhZGQiOiAiNjIuOTMuMTY2LjE4NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dlZGVuLTA5IOKUglN0b2NraG9sbSDwn4e48J+HqiIsICJhZGQiOiAiNjIuOTMuMTY2LjE4NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
+vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dlZGVuLTA5IOKUglN0b2NraG9sbSDwn4e48J+HqiIsICJhZGQiOiAiMTM4LjE5OS41NS4yMzAiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vless://efda5555-4c2c-563e-956d-1478ca33eb77@8.6.112.0:2087?security=tls&type=ws&host=se1.vlnet.site&path=%2Fvless&sni=se1.vlnet.site#Sweden-10%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
-
-vless://31bb50c4-06cf-43f0-a599-71cc3e76dc10@177.3.209.36:443?encryption=none&security=tls&type=ws&host=se3.mmgse.dynv6.net&path=%2Fws-direct-se3&sni=se3.mmgse.dynv6.net&alpn=http%2F1.1&fp=firefox#Sweden-11%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
-
-
-vless://80de563a-cac8-40ea-8cb0-4cb082dd92f9@5.178.109.174:14430?security=false&type=ws&host=5.178.109.174&path=%2Fvless&fp=chrome&headerType=none#Sweden-13%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
-
-vless://80de563a-cac8-40ea-8cb0-4cb082dd92f9@5.178.109.174:14430?security=none&type=ws&path=%2Fvless#Sweden-14%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
-
-vless://80de563a-cac8-40ea-8cb0-4cb082dd92f9@5.178.109.174:14430?security=none&type=ws&path=%2Fvless&sni=5.178.109.174#Sweden-15%20%E2%94%82Sweden%20%F0%9F%87%B8%F0%9F%87%AA
+vless://d91542eb-39ad-4a66-8d5d-12bb6a7cbf3a@188.114.98.0:443?encryption=none&security=tls&type=ws&host=products-reduced-products-located.trycloudflare.com&path=%2F&sni=products-reduced-products-located.trycloudflare.com&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D#Sweden-10%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA

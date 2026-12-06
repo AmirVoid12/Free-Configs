@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 2 nodes exiting from Japan
-# generated 2026-12-06 02:15 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://8344360f-0349-4784-a19f-33fd92e89389@[2a06:98c1:3120::7]:443?encryption=none&security=tls&type=grpc&host=sync.2ml.bid&serviceName=v3-direct&mode=gun&sni=sync.2ml.bid&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#Japan-06%20%E2%94%82Tokyo%20%F0%9F%87%AF%F0%9F%87%B5%20IPv6
+# generated 2026-12-06 11:29 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://2c366360-0333-4738-9423-6d5b378e3594@[2a06:98c1:3120::7]:443?security=tls&type=ws&host=jpa01.gg9901.uk&path=%2Fimages&sni=jpa01.gg9901.uk&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#Japan-09%20%E2%94%82Tokyo%20%F0%9F%87%AF%F0%9F%87%B5%20IPv6
 
-vless://2c366360-0333-4738-9423-6d5b378e3594@[2a06:98c1:3120::7]:443?security=tls&type=ws&host=jpa01.gg9901.uk&path=%2Fimages&sni=jpa01.gg9901.uk&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#Japan-11%20%E2%94%82Tokyo%20%F0%9F%87%AF%F0%9F%87%B5%20IPv6
+vless://e73d0c47-947f-49a4-aef2-967aaa7b9e6f@[2a06:98c1:3120::7]:443?encryption=none&security=tls&type=ws&host=cf.paisp.online&path=%2Fws&sni=cf.paisp.online&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#Japan-10%20%E2%94%82Osaka%20%F0%9F%87%AF%F0%9F%87%B5%20IPv6
