@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-06 11:29 UTC",
-  "total_configs": 194,
+  "generated": "2026-12-06 20:06 UTC",
+  "total_configs": 196,
   "countries": [
     {
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
       "nodes": 20,
-      "configs": 21,
+      "configs": 20,
       "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/US.txt"
     },
     {
@@ -19,14 +19,6 @@
       "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/FR.txt"
     },
     {
-      "code": "DE",
-      "name": "Germany",
-      "flag": "🇩🇪",
-      "nodes": 20,
-      "configs": 20,
-      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/DE.txt"
-    },
-    {
       "code": "NL",
       "name": "Netherlands",
       "flag": "🇳🇱",
@@ -35,43 +27,43 @@
       "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/NL.txt"
     },
     {
-      "code": "SE",
-      "name": "Sweden",
-      "flag": "🇸🇪",
-      "nodes": 10,
-      "configs": 11,
-      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/SE.txt"
+      "code": "DE",
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "nodes": 20,
+      "configs": 20,
+      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/DE.txt"
     },
     {
       "code": "SG",
       "name": "Singapore",
       "flag": "🇸🇬",
-      "nodes": 11,
-      "configs": 13,
+      "nodes": 14,
+      "configs": 16,
       "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/SG.txt"
-    },
-    {
-      "code": "JP",
-      "name": "Japan",
-      "flag": "🇯🇵",
-      "nodes": 11,
-      "configs": 13,
-      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/JP.txt"
     },
     {
       "code": "CA",
       "name": "Canada",
       "flag": "🇨🇦",
-      "nodes": 6,
-      "configs": 6,
+      "nodes": 9,
+      "configs": 9,
       "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/CA.txt"
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "flag": "🇸🇪",
+      "nodes": 9,
+      "configs": 9,
+      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/SE.txt"
     },
     {
       "code": "GB",
       "name": "United Kingdom",
       "flag": "🇬🇧",
-      "nodes": 9,
-      "configs": 9,
+      "nodes": 15,
+      "configs": 15,
       "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/GB.txt"
     },
     {
@@ -83,12 +75,28 @@
       "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/BR.txt"
     },
     {
+      "code": "JP",
+      "name": "Japan",
+      "flag": "🇯🇵",
+      "nodes": 12,
+      "configs": 16,
+      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/JP.txt"
+    },
+    {
       "code": "KR",
       "name": "South Korea",
       "flag": "🇰🇷",
       "nodes": 6,
       "configs": 6,
       "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/KR.txt"
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "flag": "🇵🇱",
+      "nodes": 4,
+      "configs": 4,
+      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/PL.txt"
     },
     {
       "code": "CH",
@@ -102,25 +110,9 @@
       "code": "FI",
       "name": "Finland",
       "flag": "🇫🇮",
-      "nodes": 6,
-      "configs": 9,
+      "nodes": 2,
+      "configs": 3,
       "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/FI.txt"
-    },
-    {
-      "code": "PL",
-      "name": "Poland",
-      "flag": "🇵🇱",
-      "nodes": 6,
-      "configs": 6,
-      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/PL.txt"
-    },
-    {
-      "code": "AE",
-      "name": "United Arab Emirates",
-      "flag": "🇦🇪",
-      "nodes": 5,
-      "configs": 5,
-      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/AE.txt"
     },
     {
       "code": "TR",
@@ -131,12 +123,28 @@
       "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/TR.txt"
     },
     {
-      "code": "AT",
-      "name": "Austria",
-      "flag": "🇦🇹",
+      "code": "BG",
+      "name": "Bulgaria",
+      "flag": "🇧🇬",
+      "nodes": 1,
+      "configs": 2,
+      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/BG.txt"
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "flag": "🇮🇳",
       "nodes": 1,
       "configs": 1,
-      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/AT.txt"
+      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/IN.txt"
+    },
+    {
+      "code": "MY",
+      "name": "Malaysia",
+      "flag": "🇲🇾",
+      "nodes": 1,
+      "configs": 1,
+      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/MY.txt"
     },
     {
       "code": "TW",
