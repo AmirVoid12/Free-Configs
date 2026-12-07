@@ -27,4 +27,3 @@ vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?encryption=non
 
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:52856?security=none&type=tcp&path=%2F#UK-12%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://6b2909d1-8ada-4b56-b361-41fc8ea603ba@188.119.149.99:443?security=tls&type=grpc&serviceName=ukaserver&sni=uka.blatonetwork.ru&fp=firefox#UK-13%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7

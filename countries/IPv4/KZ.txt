@@ -3,7 +3,6 @@
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 6 nodes exiting from Kazakhstan
 # generated 2026-12-07 02:27 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://3c06424a-b414-0002-bc88-891c0f586624@plugintile.videostockmarket.org:443?encryption=none&security=tls&type=ws&path=%2Fmedia%2Fws%2F&sni=plugintile.videostockmarket.org&fp=firefox#Kazakhstan-01%20%E2%94%82Karagandy%20%F0%9F%87%B0%F0%9F%87%BF
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiS2F6YWtoc3Rhbi0wMiDilIJBbG1hdHkg8J+HsPCfh78iLCAiYWRkIjogIjM4LjEwNy4yMzQuNTciLCAicG9ydCI6ICI4MCIsICJpZCI6ICI1NjdmNGJlNS0xMmFiLTQyZTEtYjhkOS1kYjZmZDFmZGQzMWMiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIi92bWVzcy8iLCAidGxzIjogIiIsICJzbmkiOiAiZ29vZ2xlLmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 

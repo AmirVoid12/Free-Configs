@@ -9,7 +9,6 @@ vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiU3dpdHplcmxhbmQtMDIg4pSCWsO8cmljaCDwn4eo8J+H
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dpdHplcmxhbmQtMDMg4pSCWsO8cmljaCDwn4eo8J+HrSIsICJhZGQiOiAiMTg2LjE5MC4yMTUuNCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vless://9eb74f46-a4d2-4776-8298-35b6dbb218e4@ch4.timingsupport.ir:29004?security=tls&type=xhttp&host=chtls.timingsupport.ir&mode=auto&sni=chtls.timingsupport.ir&fp=firefox#Switzerland-04%20%E2%94%82Geneva%20%F0%9F%87%A8%F0%9F%87%AD
 
 vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?security=tls&type=xhttp&host=ch2.skskks.top&path=%2Fxh&mode=auto&sni=ch2.skskks.top&alpn=h2&fp=firefox#Switzerland-05%20%E2%94%82Z%C3%BCrich%20%F0%9F%87%A8%F0%9F%87%AD
 
