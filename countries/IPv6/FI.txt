@@ -1,6 +1,18 @@
 #profile-title: 🇫🇮 AmirVoid12 | Finland | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from Finland
-# generated 2026-12-06 20:06 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@[2a06:98c1:3120::7]:443?security=tls&type=xhttp&host=pics.plumstatic.com&path=%2Fxh&mode=auto&sni=pics.plumstatic.com&alpn=h2&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#Finland-01%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE%20IPv6
+# 7 nodes exiting from Finland
+# generated 2026-12-07 02:27 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@[2a06:98c1:3120::7]:443?security=tls&type=xhttp&host=pics.plumstatic.com&path=%2Fxh&mode=auto&sni=pics.plumstatic.com&alpn=h2&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#Finland-03%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE%20IPv6
+
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@[2a06:98c1:3120::7]:443?security=tls&type=xhttp&host=pics.plumstatic.com&path=%2Fxh&mode=auto&sni=pics.plumstatic.com&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#Finland-05%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE%20IPv6
+
+vless://9f1d1576-30a9-4234-a268-0c9156abdb95@[2a06:98c1:3120::7]:443?encryption=none&security=tls&type=ws&host=fi-edge-3.vn-f6fcec78.workers.dev&path=%2Fws&sni=fi-edge-3.vn-f6fcec78.workers.dev&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#Finland-10%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE%20IPv6
+
+vless://9f1d1576-30a9-4234-a268-0c9156abdb95@[2a06:98c1:3120::7]:443?encryption=none&security=tls&type=ws&host=fi-edge-2.vn-a572f4f8.workers.dev&path=%2Fws&sni=fi-edge-2.vn-a572f4f8.workers.dev&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#Finland-11%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE%20IPv6
+
+vless://9f1d1576-30a9-4234-a268-0c9156abdb95@[2a06:98c1:3120::7]:443?encryption=none&security=tls&type=ws&host=fi-edge-1.vn-3465d4b6.workers.dev&path=%2Fws&sni=fi-edge-1.vn-3465d4b6.workers.dev&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#Finland-12%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE%20IPv6
+
+vless://50414e45-4c5f-5a45-5553-5a447647929f@[2a06:98c1:3120::7]:443?encryption=none&security=tls&type=ws&host=bbz1x6eau6gs.88bahpu62r.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F5a447647929f&sni=bbz1x6eau6gs.88bahpu62r.workers.dev&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#Finland-13%20%E2%94%82Vantaa%20%F0%9F%87%AB%F0%9F%87%AE%20IPv6
+
+vless://50414e45-4c5f-5a45-5553-5a447647929f@[2a06:98c1:3120::7]:443?encryption=none&security=tls&type=ws&host=bbz1x6eau6gs.88bahpu62r.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F5a447647929f&sni=bbz1x6eau6gs.88bahpu62r.workers.dev&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0&packetEncoding=xudp#Finland-14%20%E2%94%82Vantaa%20%F0%9F%87%AB%F0%9F%87%AE%20IPv6

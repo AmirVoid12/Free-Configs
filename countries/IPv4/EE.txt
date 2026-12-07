@@ -1,0 +1,18 @@
+#profile-title: 🇪🇪 AmirVoid12 | Estonia | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 7 nodes exiting from Estonia
+# generated 2026-12-07 02:27 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.212:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=edge&flow=xtls-rprx-vision#Estonia-01%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
+
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.212:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=edge&flow=xtls-rprx-vision&headerType=none#Estonia-02%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
+
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.212:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision&headerType=none#Estonia-03%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
+
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.230:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=firefox&flow=xtls-rprx-vision#Estonia-04%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
+
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.229:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&alpn=h2&fp=edge&flow=xtls-rprx-vision&headerType=none#Estonia-05%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
+
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.229:8443?security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#Estonia-06%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
+
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.229:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&flow=xtls-rprx-vision#Estonia-07%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA

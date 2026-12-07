@@ -1,11 +1,32 @@
 #profile-title: 🇵🇱 AmirVoid12 | Poland | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 4 nodes exiting from Poland
-# generated 2026-12-06 20:06 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&host=31tawwo0.virtual-network.lol&path=%2F&sni=31tawwo0.virtual-network.lol&flow=xtls-rprx-vision&headerType=none#Poland-01%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+# 14 nodes exiting from Poland
+# generated 2026-12-07 02:27 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&path=%2F&sni=31tawwo0.virtual-network.lol&fp=chrome&flow=xtls-rprx-vision&headerType=none#Poland-01%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&path=%2F&sni=31tawwo0.virtual-network.lol&fp=chrome&flow=xtls-rprx-vision&headerType=none#Poland-02%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&security=tls&type=tcp&sni=31tawwo0.virtual-network.lol&fp=chrome&flow=xtls-rprx-vision#Poland-02%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&security=tls&type=tcp&sni=31tawwo0.virtual-network.lol&fp=chrome&flow=xtls-rprx-vision#Poland-03%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&host=31tawwo0.virtual-network.lol&path=%2F&sni=31tawwo0.virtual-network.lol&flow=xtls-rprx-vision&headerType=none#Poland-03%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
+vless://a9e2ac8b-4041-4444-9670-2a9208f590e5@185.178.208.140:443?encryption=none&security=tls&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&sni=cubeland.top&alpn=http%2F1.1&fp=firefox#Poland-04%20%E2%94%82Wroc%C5%82aw%20%F0%9F%87%B5%F0%9F%87%B1
+
+vless://4746edeb-a879-4f9d-aea6-890e927d202a@185.178.208.140:443?encryption=none&security=tls&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&sni=cubeland.top&alpn=http%2F1.1&fp=firefox#Poland-05%20%E2%94%82Wroc%C5%82aw%20%F0%9F%87%B5%F0%9F%87%B1
+
+vless://6b2909d1-8ada-4b56-b361-41fc8ea603ba@94.183.157.58:443?security=tls&type=grpc&serviceName=plaserver&mode=gun&sni=pla.blatonetwork.ru&fp=firefox#Poland-06%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+
+vless://eb734740-8ada-4b31-927b-a0f1b6c468f8@185.178.208.140:443?encryption=none&security=tls&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&sni=cubeland.top&alpn=http%2F1.1&fp=firefox#Poland-07%20%E2%94%82Wroc%C5%82aw%20%F0%9F%87%B5%F0%9F%87%B1
+
+trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?security=tls&type=ws&host=ra-p1.victorycloud.ru&path=%2F2fc2ec03a65d451dffa4592d68c43a29&sni=ra-p1.victorycloud.ru&alpn=http%2F1.1#Poland-08%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+
+trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?security=tls&type=ws&host=ra-p1.victorycloud.ru&path=%2F2fc2ec03a65d451dffa4592d68c43a29%3F&sni=ra-p1.victorycloud.ru&alpn=http%2F1.1#Poland-09%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+
+trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?security=tls&type=ws&path=%2F2fc2ec03a65d451dffa4592d68c43a29&sni=ra-p1.victorycloud.ru&alpn=http%2F1.1&fp=chrome#Poland-10%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+
+vless://3c06424a-b414-4ccc-bc88-891c0f586624@dutygroup.nemoi-self.co.uk:443?encryption=none&security=tls&type=ws&path=%2Fmedia%2Fws%2F&sni=dutygroup.nemoi-self.co.uk&fp=firefox#Poland-11%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+
+vless://3c06424a-b414-4ccc-bc88-891c0f586624@144.31.3.191:443?encryption=none&security=tls&type=ws&path=%2Fmedia%2Fws%2F&sni=probenote.newbuzideas.org&fp=firefox#Poland-12%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+
+vless://3c06424a-b414-4ccc-bc88-891c0f586624@freshprobe.videostockmarket.org:443?encryption=none&security=tls&type=ws&path=%2Fmedia%2Fws%2F&sni=freshprobe.videostockmarket.org&fp=firefox#Poland-13%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+
+trojan://Jbg-RebNAdmgs5hQdbFcAmuwFkDyQs6v@151.115.101.137:443?security=tls&type=tcp&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#Poland-14%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1

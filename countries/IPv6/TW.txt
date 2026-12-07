@@ -1,6 +1,0 @@
-#profile-title: 🇹🇼 AmirVoid12 | Taiwan | PattNG / PattN
-#profile-update-interval: 1
-#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from Taiwan
-# generated 2026-12-06 20:06 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://2c366360-0333-4738-9423-6d5b378e3594@[2a06:98c1:3120::7]:443?security=tls&type=ws&host=tw1.bbusxxxh.top&path=%2Fimages&sni=tw1.bbusxxxh.top&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#Taiwan-01%20%E2%94%82Tianzhong%20%F0%9F%87%B9%F0%9F%87%BC%20IPv6

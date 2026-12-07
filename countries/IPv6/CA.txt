@@ -1,0 +1,10 @@
+#profile-title: 🇨🇦 AmirVoid12 | Canada | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 3 nodes exiting from Canada
+# generated 2026-12-07 02:27 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://285c39ff-a58f-4bd3-b7c7-c1da44396081@[2a06:98c1:3120::7]:443?encryption=none&security=tls&type=ws&host=wallweb-285c.acq.lat&path=%2Fvless&sni=wallweb-285c.acq.lat&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#Canada-09%20%E2%94%82Beauharnois%20%F0%9F%87%A8%F0%9F%87%A6%20IPv6
+
+vless://34828cb8-369c-4aae-8814-24c2e4e60559@[2a06:98c1:3120::7]:443?encryption=none&security=tls&type=ws&host=ghaymah-3482-proxy.1w-allw-eb-2.workers.dev&path=%2Fvless&sni=ghaymah-3482-proxy.1w-allw-eb-2.workers.dev&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#Canada-12%20%E2%94%82Laval%20%F0%9F%87%A8%F0%9F%87%A6%20IPv6
+
+vless://bf4d05cd-d7b3-44c5-96d2-7588d771f6ec@[2a06:98c1:3120::7]:443?encryption=none&security=tls&type=ws&host=ghaymah-bf4d-proxy.1w-allw-eb-2.workers.dev&path=%2Fvless&sni=ghaymah-bf4d-proxy.1w-allw-eb-2.workers.dev&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#Canada-13%20%E2%94%82Laval%20%F0%9F%87%A8%F0%9F%87%A6%20IPv6

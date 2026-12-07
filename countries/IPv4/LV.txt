@@ -1,0 +1,6 @@
+#profile-title: 🇱🇻 AmirVoid12 | Latvia | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 1 nodes exiting from Latvia
+# generated 2026-12-07 02:27 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?encryption=none&security=tls&type=xhttp&path=%2Flv&mode=stream-one&sni=96c7d0b7.ferrin.uk&alpn=h2&fp=firefox&extra=%7B%22xmux%22%3A%7B%22hMaxReusableSecs%22%3A%221140-1260%22%2C%22maxConnections%22%3A3%7D%7D#Latvia-01%20%E2%94%82Riga%20%F0%9F%87%B1%F0%9F%87%BB

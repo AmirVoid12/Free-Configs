@@ -1,6 +1,0 @@
-#profile-title: 🇮🇳 AmirVoid12 | India | PattNG / PattN
-#profile-update-interval: 1
-#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from India
-# generated 2026-12-06 20:06 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?security=none&type=ws&path=%2Fvless&sni=13.140.56.100#India-01%20%E2%94%82Mumbai%20%F0%9F%87%AE%F0%9F%87%B3
