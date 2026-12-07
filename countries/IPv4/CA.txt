@@ -17,9 +17,7 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiQ2FuYWRhLTA2IOKUgkNhbmFkYSDwn4eo8J+HpiIsICJhZGQi
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiQ2FuYWRhLTA3IOKUgkNhbmFkYSDwn4eo8J+HpiIsICJhZGQiOiAiMTkyLjkuMjUwLjI0MSIsICJwb3J0IjogIjQ0MyIsICJpZCI6ICJlZTcxNjIzOC0wODA4LTRkYjUtYTZiZS0xNDVkYWI0NzUxMTQiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogImF2Z29iZWF0Lm9yZyIsICJwYXRoIjogIi9saW5rdndzIiwgInRscyI6ICJ0bHMiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vless://758a3b08-dbf2-4ab6-9f32-92cceafe6d6d@149.248.55.175:8443?security=tls&type=ws&host=e6pk0ecg.easyiran.org&path=%2F&sni=e6pk0ecg.easyiran.org&fp=firefox#Canada-08%20%E2%94%82Toronto%20%F0%9F%87%A8%F0%9F%87%A6
 
-vless://758a3b08-dbf2-4ab6-9f32-92cceafe6d6d@149.248.55.175:8443?security=tls&type=ws&host=e6pk0ecg.easyiran.org&sni=e6pk0ecg.easyiran.org&fp=firefox#Canada-09%20%E2%94%82Toronto%20%F0%9F%87%A8%F0%9F%87%A6
 
 vless://34828cb8-369c-4aae-8814-24c2e4e60559@184.107.141.234:443?encryption=none&security=tls&type=ws&host=wallweb-3482-web-9ec8daf9.hosted.cumin.dev&path=%2Fvless&sni=wallweb-3482-web-9ec8daf9.hosted.cumin.dev&fp=chrome#Canada-10%20%E2%94%82Laval%20%F0%9F%87%A8%F0%9F%87%A6
 

@@ -15,4 +15,3 @@ vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?encryption=none&se
 
 vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?encryption=none&security=tls&type=xhttp&path=%2F&mode=auto&sni=0a6d793d.ferrin.uk&alpn=h2&fp=chrome#Turkey-06%20%E2%94%82Turkey%20%F0%9F%87%B9%F0%9F%87%B7
 
-vless://deefcba3-00a6-4236-0b0a-a7692d26fa86@game.celvixo.ir:2087?encryption=none&security=none&type=ws&host=cp.xelzano.ir&path=%2F#Turkey-07%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7

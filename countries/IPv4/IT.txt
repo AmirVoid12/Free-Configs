@@ -3,8 +3,5 @@
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 3 nodes exiting from Italy
 # generated 2026-12-07 12:37 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://83e25355-f95f-4cba-bb7c-1a3cd0013ada@99.86.109.20:443?security=tls&type=ws&host=d1ekd38nwatpse.cloudfront.net&path=%2F&sni=d1ekd38nwatpse.cloudfront.net#Italy-01%20%E2%94%82Milan%20%F0%9F%87%AE%F0%9F%87%B9
 
-vless://83e25355-f95f-4cba-bb7c-1a3cd0013ada@99.86.109.20:443?encryption=none&security=tls&type=ws&host=d1ekd38nwatpse.cloudfront.net&path=%2F&sni=d1ekd38nwatpse.cloudfront.net#Italy-02%20%E2%94%82Milan%20%F0%9F%87%AE%F0%9F%87%B9
 
-vless://83e25355-f95f-4cba-bb7c-1a3cd0013ada@65.9.30.105:443?encryption=none&security=tls&type=ws&host=d1ekd38nwatpse.cloudfront.net&path=%2F&sni=d1ekd38nwatpse.cloudfront.net#Italy-03%20%E2%94%82Milan%20%F0%9F%87%AE%F0%9F%87%B9

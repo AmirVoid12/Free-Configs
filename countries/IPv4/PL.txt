@@ -17,4 +17,3 @@ trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?security=tls&type=w
 
 trojan://Jbg-RebNAdmgs5hQdbFcAmuwFkDyQs6v@151.115.101.137:443?security=tls&type=tcp&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#Poland-07%20%E2%94%82Poland%20%F0%9F%87%B5%F0%9F%87%B1
 
-trojan://aDCk5ndEP4BSB60oUsAJHzS-xuGY6BFR@static.24ip.me:443?security=tls&type=tcp&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#Poland-08%20%E2%94%82Poland%20%F0%9F%87%B5%F0%9F%87%B1
