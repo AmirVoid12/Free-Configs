@@ -1,10 +1,18 @@
 #profile-title: 🇹🇷 AmirVoid12 | Turkey | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 3 nodes exiting from Turkey
-# generated 2026-12-07 02:27 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+# 7 nodes exiting from Turkey
+# generated 2026-12-07 12:37 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@188.132.174.237:44309?encryption=none&security=none&type=tcp#Turkey-01%20%E2%94%82Turkey%20%F0%9F%87%B9%F0%9F%87%B7
 
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@188.132.174.237:44309?security=none&type=tcp#Turkey-02%20%E2%94%82Turkey%20%F0%9F%87%B9%F0%9F%87%B7
+vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443?security=tls&type=xhttp&path=%2F&mode=auto&sni=4c922a45.ferrin.uk&alpn=h2&fp=firefox#Turkey-02%20%E2%94%82Turkey%20%F0%9F%87%B9%F0%9F%87%B7
 
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@188.132.174.237:55164?encryption=none&security=none&type=tcp#Turkey-03%20%E2%94%82Turkey%20%F0%9F%87%B9%F0%9F%87%B7
+
+vless://7c22b419-0b90-4cde-a197-88fc6a7aaeef@196.240.4.23:443?security=tls&type=xhttp&path=%2F&mode=auto&sni=7c22b419.ferrin.uk&alpn=h2&fp=firefox#Turkey-04%20%E2%94%82Turkey%20%F0%9F%87%B9%F0%9F%87%B7
+
+vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?encryption=none&security=tls&type=xhttp&sni=0a6d793d.ferrin.uk#Turkey-05%20%E2%94%82Turkey%20%F0%9F%87%B9%F0%9F%87%B7
+
+vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?encryption=none&security=tls&type=xhttp&path=%2F&mode=auto&sni=0a6d793d.ferrin.uk&alpn=h2&fp=chrome#Turkey-06%20%E2%94%82Turkey%20%F0%9F%87%B9%F0%9F%87%B7
+
+vless://deefcba3-00a6-4236-0b0a-a7692d26fa86@game.celvixo.ir:2087?encryption=none&security=none&type=ws&host=cp.xelzano.ir&path=%2F#Turkey-07%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
