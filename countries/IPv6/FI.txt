@@ -1,6 +1,0 @@
-#profile-title: 🇫🇮 AmirVoid12 | Finland | PattNG / PattN
-#profile-update-interval: 1
-#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from Finland
-# generated 2026-12-08 04:11 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://50414e45-4c5f-5a45-5553-5a447647929f@[2a06:98c1:3120::7]:443?encryption=none&security=tls&type=ws&host=bbz1x6eau6gs.88bahpu62r.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F5a447647929f&sni=bbz1x6eau6gs.88bahpu62r.workers.dev&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0&packetEncoding=xudp#Finland-13%20%E2%94%82Vantaa%20%F0%9F%87%AB%F0%9F%87%AE%20IPv6

@@ -1,27 +1,8 @@
 #profile-title: 🇫🇮 AmirVoid12 | Finland | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 13 nodes exiting from Finland
-# generated 2026-12-08 04:11 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?security=none&type=ws&path=%2Fvless&sni=45.144.234.157#Finland-01%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+# 2 nodes exiting from Finland
+# generated 2026-12-08 17:46 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?security=tls&type=xhttp&host=fi1.detectivegame.world&path=%2Fxh&mode=auto&sni=fi1.detectivegame.world&alpn=h2&fp=firefox#Finland-01%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://43875cea-4940-4e9c-8362-b3858171968f@fi1.detectivegame.world:8010?encryption=none&security=tls&type=xhttp&host=fi1.detectivegame.world&path=%2Fxh&sni=fi1.detectivegame.world&alpn=h2&fp=chrome#Finland-02%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?encryption=none&type=ws&path=%2Fvless%23Farah_VPN-67#Finland-03%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-
-vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?security=tls&type=xhttp&host=fi1.detectivegame.world&path=%2Fxh&mode=auto&sni=fi1.detectivegame.world&fp=firefox#Finland-05%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?security=tls&type=xhttp&host=fi1.detectivegame.world&path=%2Fxh&mode=auto&sni=fi1.detectivegame.world&alpn=h2&fp=firefox#Finland-06%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=edge&flow=xtls-rprx-vision#Finland-08%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.205:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&flow=xtls-rprx-vision&headerType=none#Finland-09%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?type=ws&host=45.144.234.157&path=%2Fvless#Finland-10%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://656823aa-f266-4698-b462-1c7d68076d14@13.32.121.54:443?encryption=none&security=tls&type=ws&host=d9xprvjncssd7.cloudfront.net&path=%2F&sni=d9xprvjncssd7.cloudfront.net#Finland-11%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#Finland-12%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
+vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?encryption=none&security=tls&type=xhttp&host=fi1.detectivegame.world&path=%2Fxh&mode=auto&sni=fi1.detectivegame.world&fp=chrome#Finland-02%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE

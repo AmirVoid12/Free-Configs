@@ -1,19 +1,14 @@
 #profile-title: 🇵🇱 AmirVoid12 | Poland | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 8 nodes exiting from Poland
-# generated 2026-12-08 04:11 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&host=31tawwo0.virtual-network.lol&path=%2F&sni=31tawwo0.virtual-network.lol&flow=xtls-rprx-vision&headerType=none#Poland-01%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+# 5 nodes exiting from Poland
+# generated 2026-12-08 17:46 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&security=tls&type=tcp&sni=31tawwo0.virtual-network.lol&fp=firefox&flow=xtls-rprx-vision#Poland-01%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&security=tls&type=tcp&sni=31tawwo0.virtual-network.lol&fp=firefox&flow=xtls-rprx-vision#Poland-02%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&host=31tawwo0.virtual-network.lol&path=%2F&sni=31tawwo0.virtual-network.lol&flow=xtls-rprx-vision&headerType=none#Poland-02%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&path=%2F&sni=31tawwo0.virtual-network.lol&fp=chrome&flow=xtls-rprx-vision&headerType=none#Poland-03%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&security=tls&type=tcp&sni=31tawwo0.virtual-network.lol&fp=chrome&flow=xtls-rprx-vision#Poland-03%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
+trojan://Jbg-RebNAdmgs5hQdbFcAmuwFkDyQs6v@151.115.101.137:443?security=tls&type=tcp&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#Poland-04%20%E2%94%82Poland%20%F0%9F%87%B5%F0%9F%87%B1
 
-trojan://Jbg-RebNAdmgs5hQdbFcAmuwFkDyQs6v@151.115.101.137:443?security=tls&type=tcp&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#Poland-05%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
-
-vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@217.60.25.67:443?security=tls&type=tcp&sni=docs.mediadocs.online&flow=xtls-rprx-vision#Poland-06%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
-
-vless://c63fbb55-fe82-482c-9b87-7d250ac58a39@185.178.208.140:443?encryption=none&security=tls&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&sni=cubeland.top&alpn=http%2F1.1&fp=firefox#Poland-07%20%E2%94%82Wroc%C5%82aw%20%F0%9F%87%B5%F0%9F%87%B1
-
-vless://90dff88b-715c-46e9-b3e1-3752582a4163@185.178.208.140:443?encryption=none&security=tls&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&sni=cubeland.top&alpn=http%2F1.1&fp=firefox#Poland-08%20%E2%94%82Wroc%C5%82aw%20%F0%9F%87%B5%F0%9F%87%B1
+vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@217.60.25.67:443?security=tls&type=tcp&sni=docs.mediadocs.online&flow=xtls-rprx-vision#Poland-05%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
