@@ -1,14 +1,20 @@
 #profile-title: 🇨🇭 AmirVoid12 | Switzerland | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 5 nodes exiting from Switzerland
-# generated 2026-12-07 12:37 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dpdHplcmxhbmQtMDEg4pSCWsO8cmljaCDwn4eo8J+HrSIsICJhZGQiOiAiMTg2LjE5MC4yMTUuNCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
+# 8 nodes exiting from Switzerland
+# generated 2026-12-08 04:11 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiU3dpdHplcmxhbmQtMDEg4pSCWsO8cmljaCDwn4eo8J+HrSIsICJhZGQiOiAiMTg2LjE5MC4yMTUuNCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
 vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiU3dpdHplcmxhbmQtMDIg4pSCWsO8cmljaCDwn4eo8J+HrSIsICJhZGQiOiAiMTg2LjE5MC4yMTUuNCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dpdHplcmxhbmQtMDMg4pSCWsO8cmljaCDwn4eo8J+HrSIsICJhZGQiOiAiMTg2LjE5MC4yMTUuNCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
+vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dpdHplcmxhbmQtMDMg4pSCWsO8cmljaCDwn4eo8J+HrSIsICJhZGQiOiAiMTg2LjE5MC4yMTUuNCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
 vless://43875cea-4940-4e9c-8362-b3858171968f@ch2.skskks.top:8010?encryption=none&security=tls&type=xhttp&host=ch2.skskks.top&path=%2Fxh&sni=ch2.skskks.top&alpn=h2&fp=chrome#Switzerland-04%20%E2%94%82Z%C3%BCrich%20%F0%9F%87%A8%F0%9F%87%AD
 
-vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?security=tls&type=xhttp&host=ch2.skskks.top&path=%2Fxh&mode=auto&sni=ch2.skskks.top&alpn=h2&fp=firefox#Switzerland-05%20%E2%94%82Z%C3%BCrich%20%F0%9F%87%A8%F0%9F%87%AD
+vless://43875cea-4940-4e9c-8362-b3858171968f@ch3.skskks.top:8010?encryption=none&security=tls&type=xhttp&host=ch3.skskks.top&path=%2Fxh&sni=ch3.skskks.top&alpn=h2&fp=chrome&headerType=none#Switzerland-05%20%E2%94%82Z%C3%BCrich%20%F0%9F%87%A8%F0%9F%87%AD
+
+vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?security=tls&type=xhttp&host=ch2.skskks.top&path=%2Fxh&mode=auto&sni=ch2.skskks.top&alpn=h2&fp=firefox#Switzerland-06%20%E2%94%82Z%C3%BCrich%20%F0%9F%87%A8%F0%9F%87%AD
+
+vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?encryption=none&security=tls&type=xhttp&host=ch3.skskks.top&path=%2Fxh&mode=auto&sni=ch3.skskks.top&fp=firefox#Switzerland-07%20%E2%94%82Z%C3%BCrich%20%F0%9F%87%A8%F0%9F%87%AD
+
+vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?encryption=none&security=tls&type=xhttp&host=ch3.skskks.top&path=%2Fxh&mode=auto&sni=ch3.skskks.top&fp=chrome#Switzerland-08%20%E2%94%82Z%C3%BCrich%20%F0%9F%87%A8%F0%9F%87%AD

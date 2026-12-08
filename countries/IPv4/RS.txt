@@ -1,0 +1,12 @@
+#profile-title: 🇷🇸 AmirVoid12 | Serbia | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 4 nodes exiting from Serbia
+# generated 2026-12-08 04:11 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.39:443?encryption=none&security=tls&type=grpc&serviceName=mobile.api.Event&sni=store-s73x.sagereef.org&alpn=h2&fp=firefox#Serbia-01%20%E2%94%82Belgrade%20%F0%9F%87%B7%F0%9F%87%B8
+
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?encryption=none&security=tls&type=grpc&serviceName=mobile.api.Event&sni=store-s73x.sagereef.org&alpn=h2&fp=firefox#Serbia-02%20%E2%94%82Belgrade%20%F0%9F%87%B7%F0%9F%87%B8
+
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.39:443?security=tls&type=grpc&serviceName=mobile.api.Event&sni=store-s73x.sagereef.org&fp=firefox#Serbia-03%20%E2%94%82Belgrade%20%F0%9F%87%B7%F0%9F%87%B8
+
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?security=tls&type=grpc&serviceName=mobile.api.Event&sni=store-s73x.sagereef.org&fp=firefox#Serbia-04%20%E2%94%82Belgrade%20%F0%9F%87%B7%F0%9F%87%B8

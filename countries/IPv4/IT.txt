@@ -1,7 +1,6 @@
 #profile-title: 🇮🇹 AmirVoid12 | Italy | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 3 nodes exiting from Italy
-# generated 2026-12-07 12:37 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-
-
+# 1 nodes exiting from Italy
+# generated 2026-12-08 04:11 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://656823aa-f266-4698-b462-1c7d68076d14@13.226.247.203:443?encryption=none&security=tls&type=ws&host=d1u3sn9xmbr8lo.cloudfront.net&path=%2F&sni=d1u3sn9xmbr8lo.cloudfront.net#Italy-01%20%E2%94%82Milan%20%F0%9F%87%AE%F0%9F%87%B9
