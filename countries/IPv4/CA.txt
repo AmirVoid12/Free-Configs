@@ -21,4 +21,3 @@ vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiQ2FuYWRhLTA4IOKUgkNhbmFkYSDwn4eo8J+HpiIsICJh
 
 vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiQ2FuYWRhLTA5IOKUglZhbmNvdXZlciDwn4eo8J+HpiIsICJhZGQiOiAiMTU4LjUxLjEyMy4zNCIsICJwb3J0IjogIjQ0MyIsICJpZCI6ICJlZTcxNjIzOC0wODA4LTRkYjUtYTZiZS0xNDVkYWI0NzUxMTQiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogImF2Z29iZWF0Lm9yZyIsICJwYXRoIjogIi9saW5rdndzIiwgInRscyI6ICJ0bHMiLCAic25pIjogImF2Z29iZWF0Lm9yZyIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vless://bf4d05cd-d7b3-44c5-96d2-7588d771f6ec@184.107.141.234:443?security=tls&type=ws&host=wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev&path=%2Fvless&sni=wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev&fp=chrome&headerType=none#Canada-10%20%E2%94%82Laval%20%F0%9F%87%A8%F0%9F%87%A6

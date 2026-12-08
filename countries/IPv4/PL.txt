@@ -9,7 +9,6 @@ vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&s
 
 vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&path=%2F&sni=31tawwo0.virtual-network.lol&fp=chrome&flow=xtls-rprx-vision&headerType=none#Poland-03%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://3354842e-8323-4ea1-88a9-e8c2e2c2427c@79.98.38.45:443?encryption=none&security=tls&type=xhttp&host=pl.vitalbest.site&path=%2Fxh&mode=auto&sni=pl.vitalbest.site&alpn=h2%2Chttp%2F1.1&fp=firefox#Poland-04%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
 trojan://Jbg-RebNAdmgs5hQdbFcAmuwFkDyQs6v@151.115.101.137:443?security=tls&type=tcp&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#Poland-05%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
