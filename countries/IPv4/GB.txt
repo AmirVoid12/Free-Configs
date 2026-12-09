@@ -29,7 +29,6 @@ vless://6bdb99f8-ff57-48de-bc83-f81339e95337@46.33.9.244:443?security=tls&type=x
 
 vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@45.61.138.145:443?security=tls&type=grpc&serviceName=assets0949de8b9829&sni=lond-1.turbo-tunnel.com&fp=firefox#UK-13%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?encryption=none&security=none&type=tcp#UK-14%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
 vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@lond-1.turbo-tunnel.com:443?security=tls&type=grpc&serviceName=assets0949de8b9829&sni=lond-1.turbo-tunnel.com&fp=chrome#UK-15%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
@@ -37,8 +36,6 @@ vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@45.61.138.145:443?security=tls&type
 
 vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@lond-1.turbo-tunnel.com:443?encryption=none&security=tls&type=grpc&serviceName=assets0949de8b9829&mode=gun&sni=lond-1.turbo-tunnel.com&alpn=h2&fp=chrome&packetEncoding=xudp#UK-17%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:52856?security=none&type=tcp&path=%2F#UK-18%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMTkg4pSCVUsg8J+HrPCfh6ciLCAiYWRkIjogIjU3LjEyOS4xMzIuMjIzIiwgInBvcnQiOiAiODAiLCAiaWQiOiAiYTI1Y2JmMTEtMjkwOC00YTFiLWEzYTgtOWE1NzE3NzdkY2EzIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICI1Ny4xMjkuMTMyLjIyMyIsICJwYXRoIjogIi92bWVzcy8iLCAidGxzIjogIm5vbmUiLCAic25pIjogIjU3LjEyOS4xMzIuMjIzIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
 vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiVUstMjAg4pSCVUsg8J+HrPCfh6ciLCAiYWRkIjogIjU3LjEyOS4xMzIuMjIzIiwgInBvcnQiOiAiODAiLCAiaWQiOiAiYTI1Y2JmMTEtMjkwOC00YTFiLWEzYTgtOWE1NzE3NzdkY2EzIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJ2aWJlci5jb20iLCAicGF0aCI6ICIvdm1lc3MvIiwgInRscyI6ICJub25lIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
