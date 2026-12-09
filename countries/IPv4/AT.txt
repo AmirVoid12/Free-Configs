@@ -1,10 +1,6 @@
 #profile-title: 🇦🇹 AmirVoid12 | Austria | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 3 nodes exiting from Austria
-# generated 2026-12-09 03:18 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vmess://eyJ2IjogIjIiLCAicHMiOiAiQXVzdHJpYS0wMSDilIJBdXN0cmlhIPCfh6bwn4e5IiwgImFkZCI6ICIxNTQuNDcuMTkuMjI1IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
-
-vmess://eyJ2IjogIjIiLCAicHMiOiAiQXVzdHJpYS0wMiDilIJBdXN0cmlhIPCfh6bwn4e5IiwgImFkZCI6ICIxNTQuNDcuMTkuMjI1IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
-
-vmess://eyJ2IjogIjIiLCAicHMiOiAiQXVzdHJpYS0wMyDilIJBdXN0cmlhIPCfh6bwn4e5IiwgImFkZCI6ICIxNTQuNDcuMTkuMjI1IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
+# 1 nodes exiting from Austria
+# generated 2026-12-09 19:59 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://ae9dc139-1208-4c31-a029-855f4c0ed296@93.188.187.70:8443?encryption=none&security=tls&type=xhttp&path=%2Fapi%2Fupdate&mode=auto&sni=2rt9-at.cdnpro.online&fp=ios#Austria-01%20%E2%94%82Austria%20%F0%9F%87%A6%F0%9F%87%B9

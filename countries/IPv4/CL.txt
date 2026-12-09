@@ -1,0 +1,6 @@
+#profile-title: 🇨🇱 AmirVoid12 | Chile | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 1 nodes exiting from Chile
+# generated 2026-12-09 19:59 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vmess://eyJ2IjogIjIiLCAicHMiOiAiQ2hpbGUtMDEg4pSCQ3VyaWPDsyDwn4eo8J+HsSIsICJhZGQiOiAiMTcwLjIzOS44Ni4xNzYiLCAicG9ydCI6ICI0MDcwOCIsICJpZCI6ICI1MzAwNWFjOC1lZWQxLTRlMzItODE4My03MTUyZTA5OTg3N2EiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIi9hcmtpIiwgInRscyI6ICIiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==

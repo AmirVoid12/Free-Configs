@@ -1,5 +1,0 @@
-#profile-title: 🇨🇺 AmirVoid12 | CU | PattNG / PattN
-#profile-update-interval: 1
-#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from CU
-# generated 2026-12-09 03:18 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt

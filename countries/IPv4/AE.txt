@@ -1,6 +1,8 @@
 #profile-title: 🇦🇪 AmirVoid12 | United Arab Emirates | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from United Arab Emirates
-# generated 2026-12-09 03:18 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?encryption=none&security=none&type=ws&host=uae.unixzone.us&path=%2F&packetEncoding=xudp#UAE-01%20%E2%94%82Dubai%20%F0%9F%87%A6%F0%9F%87%AA
+# 2 nodes exiting from United Arab Emirates
+# generated 2026-12-09 19:59 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?type=ws&host=uae.unixzone.us&path=%2F&sni=uae.unixzone.us#UAE-01%20%E2%94%82Dubai%20%F0%9F%87%A6%F0%9F%87%AA
+
+vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?security=none&type=ws&host=uae.unixzone.us&path=%2F&fp=firefox#UAE-02%20%E2%94%82Dubai%20%F0%9F%87%A6%F0%9F%87%AA
