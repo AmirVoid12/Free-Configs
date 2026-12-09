@@ -1,0 +1,6 @@
+#profile-title: 🇨🇺 AmirVoid12 | CU | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 1 nodes exiting from CU
+# generated 2026-12-09 03:18 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://50414e45-4c5f-5a45-5553-647c99716a54@[2a06:98c1:3120::7]:443?security=tls&type=ws&host=1pzep5e9up1s.b7zk1gewun8s.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F647c99716a54%2Floc-0&sni=1pzep5e9up1s.b7zk1gewun8s.workers.dev&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#CU-01%20%E2%94%82CU%20%F0%9F%87%A8%F0%9F%87%BA%20IPv6
