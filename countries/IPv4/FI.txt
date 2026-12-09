@@ -7,7 +7,6 @@ vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?security=tls&type
 
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.205:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&flow=xtls-rprx-vision&headerType=none#Finland-02%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?encryption=none&type=ws&path=%2Fvless%23Farah_VPN-12#Finland-03%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
 vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?encryption=none&security=tls&type=xhttp&host=fi1.detectivegame.world&path=%2Fxh&mode=auto&sni=fi1.detectivegame.world&fp=chrome#Finland-04%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
@@ -19,11 +18,9 @@ vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&s
 
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=edge&flow=xtls-rprx-vision#Finland-08%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?security=false&type=ws&host=45.144.234.157&path=%2Fvless&fp=chrome&headerType=none#Finland-09%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision&headerType=none#Finland-10%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?security=none&type=ws&host=45.144.234.157&path=%2Fvless&sni=45.144.234.157#Finland-11%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.205:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision&headerType=none#Finland-12%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 

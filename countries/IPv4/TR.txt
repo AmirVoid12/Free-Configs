@@ -8,5 +8,4 @@ vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@188.132.174.237:44309?encryption=no
 vless://4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18@direct-turkey.gamecenter-apple.info:443?encryption=none&security=tls&type=ws&host=direct-turkey.gamecenter-apple.info&path=%2F2PDrNF7CCXQrRUSXflJ1Mw3l&sni=direct-turkey.gamecenter-apple.info&alpn=http%2F1.1&fp=ios#Turkey-02%20%E2%94%82Turkey%20%F0%9F%87%B9%F0%9F%87%B7
 
 
-vless://4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18@78.135.73.190:443?security=tls&type=ws&host=direct-turkey.gamecenter-apple.info&path=%2F2PDrNF7CCXQrRUSXflJ1Mw3l&sni=direct-turkey.gamecenter-apple.info&alpn=http%2F1.1&fp=chrome#Turkey-04%20%E2%94%82Turkey%20%F0%9F%87%B9%F0%9F%87%B7
 

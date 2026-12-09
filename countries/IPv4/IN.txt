@@ -3,6 +3,4 @@
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 2 nodes exiting from India
 # generated 2026-12-09 03:18 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://cb37b50d-6568-0003-a138-793bc34e02ca@93.152.217.175:443?encryption=none&security=tls&type=ws&path=%2Fmedia%2Fws%2F&sni=insightfailover.ratethatrestaurant.org&fp=chrome#India-01%20%E2%94%82Bengaluru%20%F0%9F%87%AE%F0%9F%87%B3
 
-vless://cb37b50d-6568-0003-a138-793bc34e02ca@insightfailover.ratethatrestaurant.org:443?encryption=none&security=tls&type=ws&path=%2Fmedia%2Fws%2F&sni=insightfailover.ratethatrestaurant.org&fp=firefox#India-02%20%E2%94%82Bengaluru%20%F0%9F%87%AE%F0%9F%87%B3
