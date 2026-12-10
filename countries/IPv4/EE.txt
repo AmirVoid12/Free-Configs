@@ -3,8 +3,5 @@
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 3 nodes exiting from Estonia
 # generated 2026-12-09 19:59 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://c88aef5e-f53f-49e8-967e-dae4f4647eb2@95.85.224.86:8445?security=tls&type=xhttp&path=%2F-WvWvu3gqAxUlwuItpDopJav&mode=auto&sni=ee.minonvpn.com&fp=firefox#Estonia-01%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
 
-vless://c88aef5e-f53f-49e8-967e-dae4f4647eb2@95.85.224.86:8445?security=tls&type=xhttp&path=%2F-WvWvu3gqAxUlwuItpDopJav&mode=auto&sni=ee.minonvpn.com&alpn=h2&fp=firefox#Estonia-02%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
 
-vless://c88aef5e-f53f-49e8-967e-dae4f4647eb2@ee.minonvpn.com:8445?encryption=none&security=tls&type=xhttp&path=%2F-WvWvu3gqAxUlwuItpDopJav&mode=auto&sni=ee.minonvpn.com&alpn=h2&fp=firefox#Estonia-03%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA

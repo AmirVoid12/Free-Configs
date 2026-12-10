@@ -3,4 +3,3 @@
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 1 nodes exiting from Austria
 # generated 2026-12-09 19:59 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://ae9dc139-1208-4c31-a029-855f4c0ed296@93.188.187.70:8443?encryption=none&security=tls&type=xhttp&path=%2Fapi%2Fupdate&mode=auto&sni=2rt9-at.cdnpro.online&fp=ios#Austria-01%20%E2%94%82Austria%20%F0%9F%87%A6%F0%9F%87%B9

@@ -41,4 +41,3 @@ vless://4a677799-92e2-41bf-88be-b84edfe2820a@196.240.125.236:8443?encryption=non
 
 vless://e23dc6f2-6042-4e52-ad4d-0ee11fc92dec@3.169.84.61:443?encryption=none&security=tls&type=xhttp&host=d12e8whhdr6uuh.cloudfront.net&path=%2Fcf&mode=packet-up&sni=d12e8whhdr6uuh.cloudfront.net&alpn=h3%2C%20http%2F1.1%2C%20h2&fp=chrome#Netherlands-19%20%E2%94%82Netherlands%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://d84598a7-2d4c-48c5-a30d-0a8304777740@sapatapanel-production-9b067995.up.railway.app:443?security=tls&type=ws&host=sapatapanel-production-9b067995.up.railway.app&path=%2Fws%2Fecde2985-3fcd-470a-b27c-0f6e7a57632b%3Fed%3D2560&sni=sapatapanel-production-9b067995.up.railway.app&alpn=http%2F1.1&fp=chrome#Netherlands-20%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1

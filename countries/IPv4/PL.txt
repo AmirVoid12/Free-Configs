@@ -9,8 +9,5 @@ vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type
 
 vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&path=%2F&sni=31tawwo0.virtual-network.lol&fp=chrome&flow=xtls-rprx-vision&headerType=none#Poland-03%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://c88aef5e-f53f-49e8-967e-dae4f4647eb2@pl.minon.pro:8445?encryption=none&security=tls&type=xhttp&path=%2FO21p4r-2op85lbFFYZhNb6dQ&mode=auto&sni=pl.minon.pro&alpn=h2&fp=firefox#Poland-04%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-trojan://h8dhLh-35rDZgGLgWpDQsZXQ1FUR0vHR@151.115.101.137:443?security=tls&type=tcp&sni=static.24ip.me#Poland-05%20%E2%94%82Poland%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://c88aef5e-f53f-49e8-967e-dae4f4647eb2@74.112.102.124:8445?security=tls&type=xhttp&path=%2FO21p4r-2op85lbFFYZhNb6dQ&mode=auto&sni=pl.minon.pro&alpn=h2&fp=firefox#Poland-06%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1

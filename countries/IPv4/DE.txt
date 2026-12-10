@@ -39,6 +39,5 @@ vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiR2VybWFueS0xNyDilIJHZXJtYW55IPCfh6nwn4eqIiwg
 
 vless://ec55cce3-9349-42a5-a90e-75755f636a4a@n-eu-kdcs.cedarloopsync.com:10443?security=tls&type=ws&host=n-eu-kdcs.cedarloopsync.com&path=%2Fws-vless-free&sni=n-eu-kdcs.cedarloopsync.com&fp=chrome&headerType=none&packet-encoding=xudp#Germany-18%20%E2%94%82Germany%20%F0%9F%87%A9%F0%9F%87%AA
 
-vless://cb0d5adb-1cd5-4b02-b53c-e39feb9cf108@orai5dfe.easyiran.org:8443?security=tls&type=ws&host=orai5dfe.easyiran.org&path=%2F&sni=orai5dfe.easyiran.org&alpn=h2%2Chttp%2F1.1%2Ch3&fp=chrome#Germany-19%20%E2%94%82Frankfurt%20am%20Main%20%F0%9F%87%A9%F0%9F%87%AA
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiR2VybWFueS0yMCDilIJHZXJtYW55IPCfh6nwn4eqIiwgImFkZCI6ICI2Mi42MC4yMTcuMTc5IiwgInBvcnQiOiAiODg4OSIsICJpZCI6ICIyNzg0ODczOS03ZTYyLTQxMzgtOWZkMy05MzhhNjM5NjRiNmIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogIm5vbmUiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==

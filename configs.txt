@@ -114,7 +114,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMTIg4pSCVUsg8J+HrPCfh6ciLCAiYWRkIjogIjE0OS43
 
 vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@45.61.138.145:443?security=tls&type=grpc&serviceName=assets0949de8b9829&sni=lond-1.turbo-tunnel.com&fp=firefox#UK-13%20%E2%94%82UK%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:52856?encryption=none&security=none&type=tcp&headerType=none#UK-14%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
 vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@lond-1.turbo-tunnel.com:443?encryption=none&security=tls&type=grpc&serviceName=assets0949de8b9829&mode=gun&sni=lond-1.turbo-tunnel.com&alpn=h2&fp=chrome#UK-15%20%E2%94%82UK%20%F0%9F%87%AC%F0%9F%87%A7
 
@@ -122,7 +121,6 @@ vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@45.61.138.145:443?security=tls&type
 
 vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@lond-1.turbo-tunnel.com:443?security=tls&type=grpc&serviceName=assets0949de8b9829&sni=lond-1.turbo-tunnel.com&fp=chrome#UK-17%20%E2%94%82UK%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?encryption=none&security=none&type=tcp#UK-18%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
 vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@45.61.138.145:443?security=tls&type=grpc&serviceName=assets0949de8b9829&sni=lond-1.turbo-tunnel.com&fp=chrome#UK-19%20%E2%94%82UK%20%F0%9F%87%AC%F0%9F%87%A7
 
@@ -202,7 +200,6 @@ vless://4a677799-92e2-41bf-88be-b84edfe2820a@196.240.125.236:8443?encryption=non
 
 vless://e23dc6f2-6042-4e52-ad4d-0ee11fc92dec@3.169.84.61:443?encryption=none&security=tls&type=xhttp&host=d12e8whhdr6uuh.cloudfront.net&path=%2Fcf&mode=packet-up&sni=d12e8whhdr6uuh.cloudfront.net&alpn=h3%2C%20http%2F1.1%2C%20h2&fp=chrome#Netherlands-19%20%E2%94%82Netherlands%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://d84598a7-2d4c-48c5-a30d-0a8304777740@sapatapanel-production-9b067995.up.railway.app:443?security=tls&type=ws&host=sapatapanel-production-9b067995.up.railway.app&path=%2Fws%2Fecde2985-3fcd-470a-b27c-0f6e7a57632b%3Fed%3D2560&sni=sapatapanel-production-9b067995.up.railway.app&alpn=http%2F1.1&fp=chrome#Netherlands-20%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://56b7fb67-aae8-435d-9fb1-545dcfb2fb7e@91.107.191.188:443?encryption=none&security=tls&type=xhttp&host=kala.bestsellers1.site&path=%2FMeh%3Fdi%3D443&mode=auto&sni=kala.bestsellers1.site&alpn=h2&fp=chrome#Germany-01%20%E2%94%82Falkenstein%20%F0%9F%87%A9%F0%9F%87%AA
 
@@ -240,7 +237,6 @@ vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiR2VybWFueS0xNyDilIJHZXJtYW55IPCfh6nwn4eqIiwg
 
 vless://ec55cce3-9349-42a5-a90e-75755f636a4a@n-eu-kdcs.cedarloopsync.com:10443?security=tls&type=ws&host=n-eu-kdcs.cedarloopsync.com&path=%2Fws-vless-free&sni=n-eu-kdcs.cedarloopsync.com&fp=chrome&headerType=none&packet-encoding=xudp#Germany-18%20%E2%94%82Germany%20%F0%9F%87%A9%F0%9F%87%AA
 
-vless://cb0d5adb-1cd5-4b02-b53c-e39feb9cf108@orai5dfe.easyiran.org:8443?security=tls&type=ws&host=orai5dfe.easyiran.org&path=%2F&sni=orai5dfe.easyiran.org&alpn=h2%2Chttp%2F1.1%2Ch3&fp=chrome#Germany-19%20%E2%94%82Frankfurt%20am%20Main%20%F0%9F%87%A9%F0%9F%87%AA
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiR2VybWFueS0yMCDilIJHZXJtYW55IPCfh6nwn4eqIiwgImFkZCI6ICI2Mi42MC4yMTcuMTc5IiwgInBvcnQiOiAiODg4OSIsICJpZCI6ICIyNzg0ODczOS03ZTYyLTQxMzgtOWZkMy05MzhhNjM5NjRiNmIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogIm5vbmUiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
@@ -262,7 +258,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiU2luZ2Fwb3JlLTA4IOKUglNpbmdhcG9yZSDwn4e48J+HrCIs
 
 vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiU2luZ2Fwb3JlLTA5IOKUglNpbmdhcG9yZSDwn4e48J+HrCIsICJhZGQiOiAiMTQ5Ljg4LjEwNy41MSIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiU2luZ2Fwb3JlLTEwIOKUglNpbmdhcG9yZSDwn4e48J+HrCIsICJhZGQiOiAiOC4yMjIuMTcyLjE0NiIsICJwb3J0IjogIjU0MzI3IiwgImlkIjogIjhhM2QwM2JjLTliMzUtNDNiNC1kOTAxLWM4NTMxZjJiYmM2ZCIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAid3MiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiL3BhZ2VzIiwgInRscyI6ICJub25lIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiQnJhemlsLTAxIOKUgkJyYXppbCDwn4en8J+HtyIsICJhZGQiOiAiMTAzLjg4LjIzMi41NSIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
@@ -364,11 +359,8 @@ vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type
 
 vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&path=%2F&sni=31tawwo0.virtual-network.lol&fp=chrome&flow=xtls-rprx-vision&headerType=none#Poland-03%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://c88aef5e-f53f-49e8-967e-dae4f4647eb2@pl.minon.pro:8445?encryption=none&security=tls&type=xhttp&path=%2FO21p4r-2op85lbFFYZhNb6dQ&mode=auto&sni=pl.minon.pro&alpn=h2&fp=firefox#Poland-04%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-trojan://h8dhLh-35rDZgGLgWpDQsZXQ1FUR0vHR@151.115.101.137:443?security=tls&type=tcp&sni=static.24ip.me#Poland-05%20%E2%94%82Poland%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://c88aef5e-f53f-49e8-967e-dae4f4647eb2@74.112.102.124:8445?security=tls&type=xhttp&path=%2FO21p4r-2op85lbFFYZhNb6dQ&mode=auto&sni=pl.minon.pro&alpn=h2&fp=firefox#Poland-06%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
 vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?security=none&type=ws&path=%2F&packetEncoding=xudp#South%20Korea-01%20%E2%94%82South%20Korea%20%F0%9F%87%B0%F0%9F%87%B7
 
@@ -378,17 +370,13 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiU291dGggS29yZWEtMDMg4pSCU2VvdWwg8J+HsPCfh7ciLCAi
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiU291dGggS29yZWEtMDQg4pSCU2VvdWwg8J+HsPCfh7ciLCAiYWRkIjogIjEzMi4xNDUuODAuMjMwIiwgInBvcnQiOiAiODAiLCAiaWQiOiAiNTE1NTg2MGUtZDA3ZC00NmMzLTkxMjgtM2FmYmQ4NDYyNmM3IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJrcjAyLmEwYS54eXoiLCAicGF0aCI6ICIvY2N0djEzLm0zdTgiLCAidGxzIjogIiIsICJzbmkiOiAiIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vless://c88aef5e-f53f-49e8-967e-dae4f4647eb2@95.85.224.86:8445?security=tls&type=xhttp&path=%2F-WvWvu3gqAxUlwuItpDopJav&mode=auto&sni=ee.minonvpn.com&fp=firefox#Estonia-01%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
 
-vless://c88aef5e-f53f-49e8-967e-dae4f4647eb2@95.85.224.86:8445?security=tls&type=xhttp&path=%2F-WvWvu3gqAxUlwuItpDopJav&mode=auto&sni=ee.minonvpn.com&alpn=h2&fp=firefox#Estonia-02%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
 
-vless://c88aef5e-f53f-49e8-967e-dae4f4647eb2@ee.minonvpn.com:8445?encryption=none&security=tls&type=xhttp&path=%2F-WvWvu3gqAxUlwuItpDopJav&mode=auto&sni=ee.minonvpn.com&alpn=h2&fp=firefox#Estonia-03%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
 
 vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?type=ws&host=uae.unixzone.us&path=%2F&sni=uae.unixzone.us#UAE-01%20%E2%94%82Dubai%20%F0%9F%87%A6%F0%9F%87%AA
 
 vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?security=none&type=ws&host=uae.unixzone.us&path=%2F&fp=firefox#UAE-02%20%E2%94%82Dubai%20%F0%9F%87%A6%F0%9F%87%AA
 
-vless://ae9dc139-1208-4c31-a029-855f4c0ed296@93.188.187.70:8443?encryption=none&security=tls&type=xhttp&path=%2Fapi%2Fupdate&mode=auto&sni=2rt9-at.cdnpro.online&fp=ios#Austria-01%20%E2%94%82Austria%20%F0%9F%87%A6%F0%9F%87%B9
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiQ2hpbGUtMDEg4pSCQ3VyaWPDsyDwn4eo8J+HsSIsICJhZGQiOiAiMTcwLjIzOS44Ni4xNzYiLCAicG9ydCI6ICI0MDcwOCIsICJpZCI6ICI1MzAwNWFjOC1lZWQxLTRlMzItODE4My03MTUyZTA5OTg3N2EiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIi9hcmtpIiwgInRscyI6ICIiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
