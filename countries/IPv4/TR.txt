@@ -1,6 +1,10 @@
 #profile-title: 🇹🇷 AmirVoid12 | Turkey | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from Turkey
-# generated 2026-12-09 19:59 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+# 3 nodes exiting from Turkey
+# generated 2026-12-10 09:21 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@188.132.174.237:44309?encryption=none&security=none&type=tcp#Turkey-01%20%E2%94%82Turkey%20%F0%9F%87%B9%F0%9F%87%B7
+
+vless://dd2387c6-c189-43ae-8e61-ffbfc91739f0@92.223.124.62:443?encryption=none&security=tls&type=xhttp&host=mvszvelycuavqavoayvudv.gcorecdn.net&path=%2Fsakeneko%3Fed%3D2048&mode=auto&sni=portal.gcore.com&alpn=h2&fp=chrome&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pcs=2f46da1aa616ddbabd59b4ddd2338505dd0c0ed52fbabac6fa3eedc14117a06b#Turkey-02%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
+
+vless://a12875f4-5f79-463c-8f16-6b4099ccb24c@45.141.148.251:2087?encryption=none&security=tls&type=ws&host=45.141.148.251&path=%2Fyt-28aa510a&sni=45.141.148.251&alpn=http%2F1.1&fp=chrome#Turkey-03%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7

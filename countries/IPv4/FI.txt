@@ -1,6 +1,24 @@
 #profile-title: 🇫🇮 AmirVoid12 | Finland | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from Finland
-# generated 2026-12-09 19:59 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://db8494dd-389e-4bda-985a-14f79ccabe79@129.101.99.45:443?encryption=none&security=tls&type=xhttp&host=vod1.fragbase.club&path=%2Fstatic%2Fchunk%2Ff2a94e46&mode=auto&sni=vod1.fragbase.club&alpn=h2&fp=safari#Finland-01%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+# 10 nodes exiting from Finland
+# generated 2026-12-10 09:21 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?security=tls&type=xhttp&host=fi1.detectivegame.world&path=%2Fxh&mode=auto&sni=fi1.detectivegame.world&alpn=h2&fp=firefox#Finland-01%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&fp=chrome#Finland-02%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?encryption=none&security=tls&type=xhttp&host=fi1.detectivegame.world&path=%2Fxh&mode=auto&sni=fi1.detectivegame.world&fp=chrome#Finland-03%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&fp=firefox#Finland-04%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?encryption=none&security=tls&type=xhttp&host=fi1.detectivegame.world&path=%2Fxh&mode=auto&sni=fi1.detectivegame.world&fp=firefox#Finland-05%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://ceb0ae99-d8ac-4d93-9fb3-8aeb7770515e@185.179.154.13:443?encryption=none&security=tls&type=ws&path=%2Fapi%2Fv2%2Fstream&sni=ws3.myspctr.ru&fp=chrome#Finland-06%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://b5bf9485-f066-448d-afb6-ad4a003573cd@151.245.139.15:2053?security=tls&type=ws&host=d-fi3.mixerobxod.site&path=%2Fe836aaccf195&sni=d-fi3.mixerobxod.site&alpn=http%2F1.1&fp=firefox#Finland-07%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://b5bf9485-f066-448d-afb6-ad4a003573cd@d-fi3.mixerobxod.site:2053?encryption=none&security=tls&type=ws&host=d-fi3.mixerobxod.site&path=%2Fe836aaccf195&sni=d-fi3.mixerobxod.site&alpn=http%2F1.1&fp=chrome#Finland-08%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://ceb0ae99-d8ac-4d93-9fb3-8aeb7770515e@185.179.154.13:443?encryption=none&security=tls&type=ws&host=ws3.myspctr.ru&path=%2Fapi%2Fv2%2Fstream&sni=ws3.myspctr.ru&fp=chrome#Finland-09%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://ceb0ae99-d8ac-4d93-9fb3-8aeb7770515e@ws-fi.myspctr.ru:443?encryption=none&security=tls&type=ws&host=ws-fi.myspctr.ru&path=%2Fapi%2Fv2%2Fstream&sni=ws-fi.myspctr.ru&fp=chrome#Finland-10%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE

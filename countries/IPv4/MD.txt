@@ -1,6 +1,10 @@
 #profile-title: 🇲🇩 AmirVoid12 | Moldova | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from Moldova
-# generated 2026-12-09 19:59 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+# 3 nodes exiting from Moldova
+# generated 2026-12-10 09:21 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?security=tls&type=grpc&serviceName=mobile.api.Event&sni=feeds-k8uw.sagereef.org&fp=firefox#Moldova-01%20%E2%94%82Chisinau%20%F0%9F%87%B2%F0%9F%87%A9
+
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?encryption=none&security=tls&type=grpc&serviceName=mobile.api.Event&sni=feeds-k8uw.sagereef.org&fp=chrome#Moldova-02%20%E2%94%82Chisinau%20%F0%9F%87%B2%F0%9F%87%A9
+
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?encryption=none&security=tls&type=grpc&serviceName=mobile.api.Event&sni=feeds-k8uw.sagereef.org&fp=firefox#Moldova-03%20%E2%94%82Chisinau%20%F0%9F%87%B2%F0%9F%87%A9
