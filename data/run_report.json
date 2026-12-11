@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T09:21:06Z",
+  "generated": "2026-12-11T05:14:34Z",
   "status": "ok",
   "sources": {
     "https://openproxylist.com/v2ray/rawlist/text": {
@@ -9,18 +9,18 @@
     },
     "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt": {
       "failed": false,
-      "lines": 1171,
-      "parsed": 852
+      "lines": 1168,
+      "parsed": 869
     },
     "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs_tested.txt": {
       "failed": false,
-      "lines": 804,
-      "parsed": 172
+      "lines": 778,
+      "parsed": 145
     },
     "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt": {
       "failed": false,
-      "lines": 393,
-      "parsed": 186
+      "lines": 390,
+      "parsed": 172
     },
     "https://raw.githubusercontent.com/HnCgs/HomayounConfigs/refs/heads/main/configs.txt": {
       "failed": false,
@@ -29,8 +29,8 @@
     },
     "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/vless": {
       "failed": false,
-      "lines": 20180,
-      "parsed": 20180
+      "lines": 20233,
+      "parsed": 20233
     },
     "https://raw.githubusercontent.com/Mahdi0024/ProxyCollector/master/sub/proxies.txt": {
       "failed": false,
@@ -40,7 +40,7 @@
     "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt": {
       "failed": false,
       "lines": 4004,
-      "parsed": 3263
+      "parsed": 3209
     },
     "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/refs/heads/main/servers/ss_servers.txt": {
       "failed": false,
@@ -64,8 +64,8 @@
     },
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": {
       "failed": false,
-      "lines": 5,
-      "parsed": 2
+      "lines": 13,
+      "parsed": 8
     },
     "https://raw.githubusercontent.com/ShadowException/VPN/refs/heads/main/configs/VPN-cat": {
       "failed": false,
@@ -74,8 +74,8 @@
     },
     "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/all_configs.txt": {
       "failed": false,
-      "lines": 13024,
-      "parsed": 11198
+      "lines": 13300,
+      "parsed": 11507
     },
     "https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/refs/heads/main/mix/sub.html": {
       "failed": false,
@@ -84,53 +84,53 @@
     },
     "https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt": {
       "failed": false,
-      "lines": 8833,
-      "parsed": 6575
+      "lines": 8839,
+      "parsed": 6585
     },
     "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt": {
       "failed": false,
-      "lines": 388,
-      "parsed": 212
+      "lines": 60,
+      "parsed": 53
     },
     "https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/base64.txt": {
       "failed": false,
-      "lines": 201,
-      "parsed": 101
+      "lines": 230,
+      "parsed": 132
     },
     "https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/cloudflare-base64.txt": {
       "failed": false,
-      "lines": 11,
-      "parsed": 11
+      "lines": 36,
+      "parsed": 36
     },
     "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt": {
       "failed": false,
-      "lines": 1664,
-      "parsed": 1658
+      "lines": 3303,
+      "parsed": 3297
     },
     "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS_mobile.txt": {
       "failed": false,
-      "lines": 155,
-      "parsed": 148
+      "lines": 156,
+      "parsed": 150
     },
     "https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/xray/mix": {
       "failed": false,
-      "lines": 300,
-      "parsed": 269
+      "lines": 310,
+      "parsed": 270
     },
     "https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/data/githubmirror/clean/trojan.txt": {
       "failed": false,
-      "lines": 837,
-      "parsed": 837
+      "lines": 813,
+      "parsed": 813
     },
     "https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/data/githubmirror/clean/vless.txt": {
       "failed": false,
-      "lines": 6934,
-      "parsed": 6934
+      "lines": 6708,
+      "parsed": 6708
     },
     "https://raw.githubusercontent.com/luxxuria/harvester/refs/heads/main/speed_tested.txt": {
       "failed": false,
-      "lines": 112,
-      "parsed": 112
+      "lines": 116,
+      "parsed": 116
     },
     "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt": {
       "failed": false,
@@ -140,22 +140,22 @@
     "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt": {
       "failed": false,
       "lines": 30,
-      "parsed": 18
+      "parsed": 16
     },
     "https://raw.githubusercontent.com/mheidari98/.proxy/main/trojan": {
       "failed": false,
-      "lines": 1401,
-      "parsed": 1401
+      "lines": 1256,
+      "parsed": 1256
     },
     "https://raw.githubusercontent.com/mheidari98/.proxy/main/vless": {
       "failed": false,
-      "lines": 9479,
-      "parsed": 9479
+      "lines": 8893,
+      "parsed": 8893
     },
     "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt": {
       "failed": false,
-      "lines": 385,
-      "parsed": 200
+      "lines": 334,
+      "parsed": 121
     },
     "https://raw.githubusercontent.com/prominbro/sub/refs/heads/main/212.txt": {
       "failed": false,
@@ -164,112 +164,111 @@
     },
     "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub": {
       "failed": false,
-      "lines": 20,
-      "parsed": 14
+      "lines": 18,
+      "parsed": 12
     },
     "https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt": {
       "failed": false,
-      "lines": 109,
-      "parsed": 37
+      "lines": 99,
+      "parsed": 33
     },
     "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/all_valid_proxies.txt": {
       "failed": false,
-      "lines": 6385,
-      "parsed": 4923
+      "lines": 6187,
+      "parsed": 4834
     },
     "https://raw.githubusercontent.com/v2FreeHub/v2hub-configs/refs/heads/main/Sub-AutoUpdate": {
       "failed": false,
-      "lines": 1437,
-      "parsed": 926
+      "lines": 1268,
+      "parsed": 812
     },
     "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt": {
       "failed": false,
-      "lines": 106,
-      "parsed": 106
+      "lines": 83,
+      "parsed": 83
     }
   },
   "funnel": [
     {
       "stage": "raw lines",
-      "survivors": 84582
+      "survivors": 84839
     },
     {
       "stage": "parsed+deduped",
-      "survivors": 50305
+      "survivors": 51164
     },
     {
       "stage": "transformed",
-      "survivors": 28807
+      "survivors": 28632
     },
     {
       "stage": "healthy",
-      "survivors": 1517
+      "survivors": 1697
     },
     {
       "stage": "above quality floors",
-      "survivors": 833
+      "survivors": 1059
     },
     {
       "stage": "published",
-      "survivors": 210
+      "survivors": 234
     }
   ],
   "dropped": {
-    "converted_to_tls_rule_9": 3194,
-    "dropped_ad_in_functional_field": 5146,
-    "dropped_duplicate": 6984,
-    "dropped_rule_1_security": 423,
-    "dropped_rule_2_transport": 641,
-    "dropped_rule_3_no_host": 1287,
-    "dropped_rule_4_port": 533,
+    "converted_to_tls_rule_9": 3187,
+    "dropped_ad_in_functional_field": 5062,
+    "dropped_duplicate": 8098,
+    "dropped_rule_1_security": 427,
+    "dropped_rule_2_transport": 591,
+    "dropped_rule_3_no_host": 1338,
+    "dropped_rule_4_port": 444,
     "dropped_rule_7_8080_with_tls": 605,
-    "dropped_rule_8_443_without_tls": 115,
-    "dropped_vmess_cannot_carry_fm": 1729,
-    "duplicates_dropped": 23303,
-    "rejected_bad_port": 1265,
+    "dropped_rule_8_443_without_tls": 118,
+    "dropped_vmess_cannot_carry_fm": 1733,
+    "duplicates_dropped": 22993,
+    "rejected_bad_port": 1254,
     "rejected_empty_password": 2,
-    "rejected_insecure_flag": 762,
-    "rejected_invalid_uuid": 851,
-    "rejected_local_or_private_address": 72,
-    "rejected_local_or_private_host": 1,
-    "rejected_malformed_host": 931,
-    "rejected_malformed_sni": 77,
+    "rejected_insecure_flag": 673,
+    "rejected_invalid_uuid": 854,
+    "rejected_local_or_private_address": 247,
+    "rejected_local_or_private_sni": 1,
+    "rejected_malformed_host": 935,
+    "rejected_malformed_sni": 76,
     "rejected_non_printable": 74,
-    "dropped_below_download_floor": 544,
-    "dropped_jitter_too_high": 94,
-    "dropped_above_latency_ceiling": 13,
-    "dropped_below_upload_floor": 33
+    "dropped_below_download_floor": 475,
+    "dropped_below_upload_floor": 25,
+    "dropped_above_latency_ceiling": 8,
+    "dropped_jitter_too_high": 130
   },
   "countries": {
+    "ZZ": 22,
     "US": 20,
+    "DE": 20,
     "FR": 20,
     "NL": 20,
     "GB": 20,
-    "DE": 20,
-    "RS": 14,
-    "CH": 13,
+    "JP": 16,
+    "RS": 16,
     "SE": 12,
-    "HR": 10,
-    "FI": 10,
-    "KR": 9,
-    "SG": 8,
+    "HR": 12,
+    "SG": 9,
+    "CA": 8,
     "BR": 6,
-    "JP": 6,
-    "PL": 4,
-    "CA": 3,
+    "KR": 6,
+    "PL": 6,
+    "CH": 6,
+    "AT": 3,
+    "CL": 3,
+    "FI": 3,
     "MD": 3,
-    "TR": 3,
-    "CL": 2,
-    "ES": 2,
-    "LV": 2,
-    "ZZ": 2,
+    "IN": 2,
     "BY": 1
   },
   "gates": [],
   "timings_s": {
-    "fetch": 3.36,
-    "transform": 62.22,
-    "total": 0.59
+    "fetch": 4.02,
+    "transform": 62.77,
+    "total": 0.65
   },
   "shards": {
     "total": 12,
@@ -277,25 +276,25 @@
     "failed": []
   },
   "counters": {
-    "cf_unknown_dns_failed": 4554,
-    "final_total": 28807,
-    "kept_after_rules_1_to_8": 14046,
-    "not_cloudflare_kept_as_is": 21745,
-    "parsed": 50305,
+    "cf_unknown_dns_failed": 4501,
+    "final_total": 28632,
+    "kept_after_rules_1_to_8": 15323,
+    "not_cloudflare_kept_as_is": 21407,
+    "parsed": 51164,
     "sources": 37,
     "sources_failed": 0,
-    "published": 210,
+    "published": 234,
     "published_variants": 2,
-    "published_without_tls": 15,
-    "published_with_fm": 2,
-    "published_with_dialMode": 1,
+    "published_without_tls": 21,
+    "published_with_fm": 12,
+    "published_with_dialMode": 6,
     "published_with_ech": 0,
     "published_with_echOutbound": 0,
-    "published_with_fp": 194,
-    "published_with_cs": 1,
+    "published_with_fp": 213,
+    "published_with_cs": 6,
     "published_with_cp": 0,
     "published_with_esr": 0,
     "published_with_tut": 0,
-    "plain_published": 209
+    "plain_published": 228
   }
 }

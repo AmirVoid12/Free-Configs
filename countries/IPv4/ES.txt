@@ -1,6 +1,0 @@
-#profile-title: 🇪🇸 AmirVoid12 | Spain | PattNG / PattN
-#profile-update-interval: 1
-#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 2 nodes exiting from Spain
-# generated 2026-12-10 09:21 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-
