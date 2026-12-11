@@ -1,0 +1,6 @@
+#profile-title: 🇹🇷 AmirVoid12 | Turkey | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 1 nodes exiting from Turkey
+# generated 2026-12-11 22:56 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://13982bad-0fae-4878-aafc-b185c8422abc@196.240.6.121:443?encryption=none&security=tls&type=xhttp&path=%2F&mode=auto&sni=13982bad.ferrin.uk&alpn=h2&fp=firefox#Turkey-01%20%E2%94%82Turkey%20%F0%9F%87%B9%F0%9F%87%B7

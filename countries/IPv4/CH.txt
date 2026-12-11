@@ -1,16 +1,14 @@
 #profile-title: 🇨🇭 AmirVoid12 | Switzerland | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 6 nodes exiting from Switzerland
-# generated 2026-12-11 05:14 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+# 5 nodes exiting from Switzerland
+# generated 2026-12-11 22:56 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
 vless://43875cea-4940-4e9c-8362-b3858171968f@ch3.skskks.top:8010?encryption=none&security=tls&type=xhttp&host=ch3.skskks.top&path=%2Fxh&sni=ch3.skskks.top&alpn=h2&fp=chrome&headerType=none#Switzerland-01%20%E2%94%82Switzerland%20%F0%9F%87%A8%F0%9F%87%AD
 
-vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?encryption=none&security=tls&type=xhttp&host=ch3.skskks.top&path=%2Fxh&mode=auto&sni=ch3.skskks.top&alpn=h2&fp=firefox&headerType=none#Switzerland-02%20%E2%94%82Switzerland%20%F0%9F%87%A8%F0%9F%87%AD
+vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?encryption=none&security=tls&type=xhttp&host=ch3.skskks.top&path=%2Fxh&mode=auto&sni=ch3.skskks.top&alpn=h2&fp=chrome#Switzerland-02%20%E2%94%82Switzerland%20%F0%9F%87%A8%F0%9F%87%AD
 
-vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?encryption=none&security=tls&type=xhttp&host=ch3.skskks.top&path=%2Fxh&mode=auto&sni=ch3.skskks.top&alpn=h2&fp=chrome#Switzerland-03%20%E2%94%82Switzerland%20%F0%9F%87%A8%F0%9F%87%AD
+vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?encryption=none&security=tls&type=xhttp&host=ch3.skskks.top&path=%2Fxh&mode=auto&sni=ch3.skskks.top&alpn=h2&fp=firefox&headerType=none#Switzerland-03%20%E2%94%82Switzerland%20%F0%9F%87%A8%F0%9F%87%AD
 
 vless://43875cea-4940-4e9c-8362-b3858171968f@ch2.skskks.top:8010?encryption=none&security=tls&type=xhttp&host=ch2.skskks.top&path=%2Fxh&sni=ch2.skskks.top&alpn=h2&fp=chrome#Switzerland-04%20%E2%94%82Z%C3%BCrich%20%F0%9F%87%A8%F0%9F%87%AD
 
-vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?security=tls&type=xhttp&host=ch2.skskks.top&path=%2Fxh&mode=auto&sni=ch2.skskks.top&alpn=h2&fp=firefox#Switzerland-05%20%E2%94%82Z%C3%BCrich%20%F0%9F%87%A8%F0%9F%87%AD
-
-vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?encryption=none&security=tls&type=xhttp&host=ch2.skskks.top&path=%2Fxh&mode=auto&sni=ch2.skskks.top&fp=firefox#Switzerland-06%20%E2%94%82Z%C3%BCrich%20%F0%9F%87%A8%F0%9F%87%AD
+vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?encryption=none&security=tls&type=xhttp&host=ch2.skskks.top&path=%2Fxh&mode=auto&sni=ch2.skskks.top&alpn=h2&fp=chrome#Switzerland-05%20%E2%94%82Z%C3%BCrich%20%F0%9F%87%A8%F0%9F%87%AD

@@ -1,44 +1,30 @@
 #profile-title: 🇬🇧 AmirVoid12 | United Kingdom | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 20 nodes exiting from United Kingdom
-# generated 2026-12-11 05:14 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiVUstMDEg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6ICIxNDkuNy4xNi4yMjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogInhtZmhscHkuY29tIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
+# 13 nodes exiting from United Kingdom
+# generated 2026-12-11 22:56 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMDEg4pSCVUsg8J+HrPCfh6ciLCAiYWRkIjogIjE0Mi4yMDIuNTEuNDIiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@46.33.9.244:443?security=tls&type=xhttp&host=net.happ-soft.com&path=%2Fassets%2Fv2%2Fpush%2FimuDlbSfrJ&mode=stream-up&sni=net.happ-soft.com&alpn=h2%2Chttp%2F1.1&fp=firefox#UK-02%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
+vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?encryption=none&security=none&type=tcp#UK-02%20%E2%94%82UK%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&type=tcp&sni=57.129.131.200#UK-03%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
+vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMDMg4pSCVUsg8J+HrPCfh6ciLCAiYWRkIjogIjE0Mi4yMDIuNTEuNDIiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?encryption=none&security=none&type=tcp#UK-04%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@46.33.9.244:443?security=tls&type=xhttp&host=net.happ-soft.com&path=%2Fassets%2Fv2%2Fpush%2FimuDlbSfrJ&mode=stream-up&sni=net.happ-soft.com&fp=firefox#UK-04%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMDUg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6ICIxNDkuNy4xNi4yMjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@46.33.9.244:443?security=tls&type=xhttp&host=net.happ-soft.com&path=%2Fassets%2Fv2%2Fpush%2FimuDlbSfrJ&mode=stream-up&sni=net.happ-soft.com&alpn=h2%2Chttp%2F1.1&fp=firefox#UK-05%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMDYg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6ICIxNDkuNy4xNi4yMjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
+vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiVUstMDYg4pSCVUsg8J+HrPCfh6ciLCAiYWRkIjogIjE0OS43LjE2LjIyOCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMDcg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6ICIxNDIuMjAyLjUxLjQyIiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
+vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&type=tcp#UK-07%20%E2%94%82UK%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&type=tcp&path=%2F#UK-08%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
+vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?type=tcp&path=%2F&headerType=none#UK-08%20%E2%94%82UK%20%F0%9F%87%AC%F0%9F%87%A7
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMDkg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6ICIxNDIuMjAyLjUxLjQyIiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
+vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiVUstMDkg4pSCVUsg8J+HrPCfh6ciLCAiYWRkIjogIjE0Mi4yMDIuNTEuNDIiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogInhtZmhscHkuY29tIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMTAg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6ICIxNDIuMjAyLjUxLjQyIiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
+vless://dbb78c94-9f87-4d7d-b945-2000b60352fd@57.129.132.223:80?encryption=none&security=none&type=ws&path=%2Fvless%2F#UK-10%20%E2%94%82UK%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@46.33.9.244:443?security=tls&type=xhttp&host=net.happ-soft.com&path=%2Fassets%2Fv2%2Fpush%2FimuDlbSfrJ&mode=stream-up&sni=net.happ-soft.com&fp=firefox#UK-11%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
+vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiVUstMTEg4pSCVUsg8J+HrPCfh6ciLCAiYWRkIjogIjE0OS43LjE2LjIyOCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICJjaHJvbWUifQ==
 
-vless://dbb78c94-9f87-4d7d-b945-2000b60352fd@57.129.132.223:80?encryption=none&security=none&type=ws&path=%2Fvless%2F#UK-12%20%E2%94%82UK%20%F0%9F%87%AC%F0%9F%87%A7
+vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMTIg4pSCVUsg8J+HrPCfh6ciLCAiYWRkIjogIjU3LjEyOS4xMzIuMjIzIiwgInBvcnQiOiAiODAiLCAiaWQiOiAiYTI1Y2JmMTEtMjkwOC00YTFiLWEzYTgtOWE1NzE3NzdkY2EzIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJnb29nbGUuY29tIiwgInBhdGgiOiAiL3ZtZXNzLyIsICJ0bHMiOiAiIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
-vless://9e20b04d-5a81-4e16-b421-01e502f0aac6@57.129.132.223:80?security=false&type=ws&path=%2Fvless%2F&fp=chrome#UK-13%20%E2%94%82UK%20%F0%9F%87%AC%F0%9F%87%A7
-
-vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMTQg4pSCVUsg8J+HrPCfh6ciLCAiYWRkIjogIjU3LjEyOS4xMzIuMjIzIiwgInBvcnQiOiAiODAiLCAiaWQiOiAiYTI1Y2JmMTEtMjkwOC00YTFiLWEzYTgtOWE1NzE3NzdkY2EzIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJnb29nbGUuY29tIiwgInBhdGgiOiAiL3ZtZXNzLyIsICJ0bHMiOiAiIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
-
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@uk1.connectsuite.org:443?security=tls&type=ws&host=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws&sni=uk1.connectsuite.org&fp=chrome#UK-15%20%E2%94%82Barking%20%F0%9F%87%AC%F0%9F%87%A7
-
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.38.71.147:443?security=tls&type=ws&path=%2Fcdn-cgi%2Fws&sni=uk1.connectsuite.org#UK-16%20%E2%94%82Barking%20%F0%9F%87%AC%F0%9F%87%A7
-
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@uk1.connectsuite.org:443?security=tls&type=ws&path=%2Fcdn-cgi%2Fws&sni=uk1.connectsuite.org&fp=chrome&packetEncoding=xudp#UK-17%20%E2%94%82UK%20%F0%9F%87%AC%F0%9F%87%A7
-
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.38.71.147:443?security=tls&type=ws&path=%2Fcdn-cgi%2Fws&sni=uk1.connectsuite.org&fp=chrome#UK-18%20%E2%94%82UK%20%F0%9F%87%AC%F0%9F%87%A7
-
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.38.71.147:443?security=tls&type=ws&host=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws&sni=uk1.connectsuite.org#UK-19%20%E2%94%82UK%20%F0%9F%87%AC%F0%9F%87%A7
-
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@217.110.20.141:443?security=tls&type=ws&host=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws&sni=uk1.connectsuite.org&fp=chrome#UK-20%20%E2%94%82Barking%20%F0%9F%87%AC%F0%9F%87%A7
+vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMTMg4pSCVUsg8J+HrPCfh6ciLCAiYWRkIjogIjU3LjEyOS4xMzIuMjIzIiwgInBvcnQiOiAiODAiLCAiaWQiOiAiYTI1Y2JmMTEtMjkwOC00YTFiLWEzYTgtOWE1NzE3NzdkY2EzIiwgImFpZCI6ICIwIiwgInNjeSI6ICJub25lIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJnb29nbGUuY29tIiwgInBhdGgiOiAiL3ZtZXNzLyIsICJ0bHMiOiAiIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=

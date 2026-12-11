@@ -1,13 +1,10 @@
 #profile-title: 🇵🇱 AmirVoid12 | Poland | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 6 nodes exiting from Poland
-# generated 2026-12-11 05:14 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&security=tls&type=tcp&sni=31tawwo0.virtual-network.lol&fp=firefox&flow=xtls-rprx-vision#Poland-01%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+# 3 nodes exiting from Poland
+# generated 2026-12-11 22:56 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&host=31tawwo0.virtual-network.lol&path=%2F&sni=31tawwo0.virtual-network.lol&flow=xtls-rprx-vision&headerType=none#Poland-01%20%E2%94%82Poland%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&host=31tawwo0.virtual-network.lol&path=%2F&sni=31tawwo0.virtual-network.lol&flow=xtls-rprx-vision&headerType=none#Poland-02%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
+vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&security=tls&type=tcp&sni=31tawwo0.virtual-network.lol&fp=firefox&flow=xtls-rprx-vision#Poland-02%20%E2%94%82Poland%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&path=%2F&sni=31tawwo0.virtual-network.lol&fp=chrome&flow=xtls-rprx-vision&headerType=none#Poland-03%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
-
-
-
+vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&security=tls&type=tcp&sni=31tawwo0.virtual-network.lol&fp=chrome&flow=xtls-rprx-vision#Poland-03%20%E2%94%82Poland%20%F0%9F%87%B5%F0%9F%87%B1
