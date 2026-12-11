@@ -9,8 +9,5 @@ vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type
 
 vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&path=%2F&sni=31tawwo0.virtual-network.lol&fp=chrome&flow=xtls-rprx-vision&headerType=none#Poland-03%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?security=tls&type=ws&host=ra-p1.victorycloud.ru&path=%2F2fc2ec03a65d451dffa4592d68c43a29%3F&sni=ra-p1.victorycloud.ru&alpn=http%2F1.1#Poland-04%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?security=tls&type=ws&host=ra-p1.victorycloud.ru&path=%2F2fc2ec03a65d451dffa4592d68c43a29&sni=ra-p1.victorycloud.ru&alpn=http%2F1.1#Poland-05%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?security=tls&type=ws&path=%2F2fc2ec03a65d451dffa4592d68c43a29&sni=ra-p1.victorycloud.ru&alpn=http%2F1.1&fp=chrome#Poland-06%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
