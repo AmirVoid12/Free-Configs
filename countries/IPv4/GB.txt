@@ -25,20 +25,13 @@ vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiVUstMTAg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6
 
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?encryption=none&type=tcp#UK-11%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@45.61.138.145:443?security=tls&type=grpc&serviceName=assets0949de8b9829&sni=lond-1.turbo-tunnel.com&fp=firefox#UK-12%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMTMg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6ICIxNDkuNy4xNi4yMjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@lond-1.turbo-tunnel.com:443?encryption=none&security=tls&type=grpc&serviceName=assets0949de8b9829&mode=gun&sni=lond-1.turbo-tunnel.com&alpn=h2&fp=chrome&authority=lond-1.turbo-tunnel.com#UK-14%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@lond-1.turbo-tunnel.com:443?encryption=none&security=tls&type=grpc&serviceName=assets0949de8b9829&mode=gun&sni=lond-1.turbo-tunnel.com&alpn=h2&fp=chrome#UK-15%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@lond-1.turbo-tunnel.com:443?encryption=none&security=tls&type=grpc&serviceName=assets0949de8b9829&mode=gun&sni=lond-1.turbo-tunnel.com&alpn=h2&fp=chrome&packetEncoding=xudp#UK-16%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@45.61.138.145:443?security=tls&type=grpc&serviceName=assets0949de8b9829&sni=lond-1.turbo-tunnel.com&alpn=h2&fp=chrome#UK-17%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@45.61.138.145:443?security=tls&type=grpc&serviceName=assets0949de8b9829&sni=lond-1.turbo-tunnel.com&fp=chrome#UK-18%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
-vless://86adcc37-9d3e-afaf-7229-0e9a8ba3b073@xray-aluhxppg-sunny-comet-7.cloady.io:443?encryption=none&security=tls&type=ws&host=xray-aluhxppg-sunny-comet-7.cloady.io&path=%2Fd89b78726bc16da6&sni=xray-aluhxppg-sunny-comet-7.cloady.io&fp=chrome#UK-19%20%E2%94%82UK%20%F0%9F%87%AC%F0%9F%87%A7
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMjAg4pSCVUsg8J+HrPCfh6ciLCAiYWRkIjogIjU3LjEyOS4xMzIuMjIzIiwgInBvcnQiOiAiODAiLCAiaWQiOiAiYTI1Y2JmMTEtMjkwOC00YTFiLWEzYTgtOWE1NzE3NzdkY2EzIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIvdm1lc3MvIiwgInRscyI6ICIiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==

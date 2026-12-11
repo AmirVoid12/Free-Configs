@@ -37,8 +37,6 @@ vmess://eyJ2IjogIk5vbmUiLCAicHMiOiAiR2VybWFueS0xNiDilIJHZXJtYW55IPCfh6nwn4eqIiwg
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiR2VybWFueS0xNyDilIJHZXJtYW55IPCfh6nwn4eqIiwgImFkZCI6ICIyMTYuMTA2LjE4Ny4xMzciLCAicG9ydCI6ICI0NDMiLCAiaWQiOiAiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIvbGlua3Z3cyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJhdmdvYmVhdC5vcmciLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
-vless://ec55cce3-9349-42a5-a90e-75755f636a4a@n-eu-kdcs.cedarloopsync.com:10443?security=tls&type=ws&host=n-eu-kdcs.cedarloopsync.com&path=%2Fws-vless-free&sni=n-eu-kdcs.cedarloopsync.com&fp=chrome&headerType=none&packet-encoding=xudp#Germany-18%20%E2%94%82Germany%20%F0%9F%87%A9%F0%9F%87%AA
 
-vless://ec55cce3-9349-42a5-a90e-75755f636a4a@n-eu-kdcs.cedarloopsync.com:10443?security=tls&type=ws&host=n-eu-kdcs.cedarloopsync.com&path=%2Fws-vless-free&sni=n-eu-kdcs.cedarloopsync.com&fp=chrome#Germany-19%20%E2%94%82Germany%20%F0%9F%87%A9%F0%9F%87%AA
 
 vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:8080?encryption=none&security=tls&type=tcp&sni=direct.tkteam-shop.com&fp=chrome&flow=xtls-rprx-vision#Germany-20%20%E2%94%82Falkenstein%20%F0%9F%87%A9%F0%9F%87%AA

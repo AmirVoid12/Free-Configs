@@ -3,6 +3,4 @@
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 2 nodes exiting from Latvia
 # generated 2026-12-10 09:21 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://ceb0ae99-d8ac-4d93-9fb3-8aeb7770515e@31.57.200.182:443?security=tls&type=ws&host=ws3.myspctr.ru&path=%2Fapi%2Fv2%2Fstream&sni=ws3.myspctr.ru&fp=chrome#Latvia-01%20%E2%94%82Riga%20%F0%9F%87%B1%F0%9F%87%BB
 
-vless://ceb0ae99-d8ac-4d93-9fb3-8aeb7770515e@31.57.200.182:443?encryption=none&security=tls&type=ws&host=ws3.myspctr.ru&path=%2Fapi%2Fv2%2Fstream&sni=ws3.myspctr.ru&fp=chrome#Latvia-02%20%E2%94%82Riga%20%F0%9F%87%B1%F0%9F%87%BB

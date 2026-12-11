@@ -9,4 +9,3 @@ vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type
 
 vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&security=tls&type=tcp&sni=31tawwo0.virtual-network.lol&fp=firefox&flow=xtls-rprx-vision#Poland-03%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
-vless://1f43201f-a694-0017-bf02-7403987c198b@170.168.5.35:443?security=tls&type=ws&host=ru1g.offzaim.online&path=%2Fcd&sni=ru1g.offzaim.online&fp=firefox#Poland-04%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1

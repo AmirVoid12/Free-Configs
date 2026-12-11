@@ -25,20 +25,14 @@ vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xinnusvpn.duckdns.org:8443?security
 
 vless://829550b4-590f-4394-a72e-18028629a1fb@135.126.12.79:443?encryption=none&security=tls&type=ws&path=%2Fws&sni=netherlands.please-ne-bante.site&fp=firefox#Netherlands-11%20%E2%94%82Eygelshoven%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://6b79c862-21da-4a27-aba4-40a08d4a5464@196.240.125.237:8443?security=tls&type=tcp&sni=api-v1-6b18bb8f.sirius.com.de&alpn=h2&fp=chrome&flow=xtls-rprx-vision#Netherlands-12%20%E2%94%82Netherlands%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://4a677799-92e2-41bf-88be-b84edfe2820a@196.240.125.236:8443?encryption=none&security=tls&type=tcp&sni=api-v1-6b182f95.sirius.com.de&alpn=h2&flow=xtls-rprx-vision&headerType=none#Netherlands-13%20%E2%94%82Netherlands%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://4a677799-92e2-41bf-88be-b84edfe2820a@196.240.125.236:8443?security=tls&type=tcp&sni=api-v1-6b182f95.sirius.com.de&fp=firefox&flow=xtls-rprx-vision#Netherlands-14%20%E2%94%82Netherlands%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fnl-xhttp%2F&mode=auto&sni=ru-nltw1.wemakecode.ru#Netherlands-15%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://31bb50c4-06cf-43f0-a599-71cc3e76dc10@31.77.131.6:443?encryption=none&security=tls&type=ws&host=nl6.mmgse.dynv6.net&path=%2Fe7b3f2a1&sni=nl6.mmgse.dynv6.net&alpn=http%2F1.1&fp=firefox#Netherlands-16%20%E2%94%82Eygelshoven%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.240.125.237:8443?security=tls&type=tcp&sni=api-v1-6b18bb80.sirius.com.de&fp=ios&flow=xtls-rprx-vision#Netherlands-17%20%E2%94%82Netherlands%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://6b79c862-21da-4a27-aba4-40a08d4a5464@196.240.125.237:8443?security=tls&type=tcp&path=%2F&sni=api-v1-6b18bb8f.sirius.com.de&fp=chrome&flow=xtls-rprx-vision&headerType=none#Netherlands-18%20%E2%94%82Netherlands%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://4777d90d-265b-4927-a0d1-63f36ed1421c@201.34.142.108:443?security=tls&type=xhttp&path=%2Fassets%2Fnlrelay01%2F&mode=auto&fp=chrome#Netherlands-19%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 
-vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.240.125.238:8443?security=tls&type=tcp&sni=api-v1-6b192ca5.sirius.com.de&alpn=h2&fp=firefox&flow=xtls-rprx-vision#Netherlands-20%20%E2%94%82Netherlands%20%F0%9F%87%B3%F0%9F%87%B1
