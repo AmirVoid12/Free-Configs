@@ -1,10 +1,26 @@
 #profile-title: 🇫🇮 AmirVoid12 | Finland | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 3 nodes exiting from Finland
-# generated 2026-12-11 22:56 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&fp=chrome#Finland-01%20%E2%94%82Finland%20%F0%9F%87%AB%F0%9F%87%AE
+# 11 nodes exiting from Finland
+# generated 2026-12-12 13:18 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&fp=firefox#Finland-01%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?security=tls&type=xhttp&mode=auto&sni=a7db48c8.adhara.sarl&fp=firefox#Finland-02%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&fp=chrome#Finland-02%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
 vless://c57dfe75-f85d-45db-a59a-56ec1563ea84@65.109.182.74:8585?encryption=none&security=none&type=tcp#Finland-03%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.206:8443?security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#Finland-04%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=edge&flow=xtls-rprx-vision#Finland-05%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?security=tls&type=tcp&path=%2F&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision&headerType=none#Finland-06%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.205:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision&headerType=none#Finland-07%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#Finland-08%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision-udp443&headerType=none#Finland-09%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?security=tls&type=tcp&path=%2F&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision&headerType=none#Finland-10%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision&headerType=none#Finland-11%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE

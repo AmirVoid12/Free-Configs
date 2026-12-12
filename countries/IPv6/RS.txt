@@ -1,6 +1,0 @@
-#profile-title: 🇷🇸 AmirVoid12 | Serbia | PattNG / PattN
-#profile-update-interval: 1
-#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from Serbia
-# generated 2026-12-11 22:56 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@[2a06:98c1:3120::7]:443?encryption=none&security=tls&type=xhttp&host=res-g4wj.sagereef.org&path=%2Fapi%2Fv1%2Fmedia%2Fupload%2F&mode=auto&sni=res-g4wj.sagereef.org&alpn=h2%2Chttp%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2Fapi%2Fv1%2Fmedia%2Fupload%2F%22%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxBufferedPosts%22%3A30%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D#Serbia-15%20%E2%94%82Serbia%20%F0%9F%87%B7%F0%9F%87%B8%20IPv6
