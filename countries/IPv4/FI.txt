@@ -25,6 +25,5 @@ vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?security=tls&t
 
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=edge&flow=xtls-rprx-vision#Finland-11%20%E2%94%82Finland%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@217.199.252.36:8443?security=tls&type=xhttp&host=sub1.wemakecode.ru&path=%2Fapi%2Fv2%2Ffi-xhttp%2F&mode=auto&sni=sub1.wemakecode.ru&fp=edge#Finland-12%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.205:8443?encryption=none&security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision&headerType=none#Finland-13%20%E2%94%82Finland%20%F0%9F%87%AB%F0%9F%87%AE
