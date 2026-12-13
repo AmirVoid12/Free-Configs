@@ -731,10 +731,20 @@ def _fetch(port: int, host: str, path: str, limit: int, timeout: float) -> bytes
         connection.close()
 
 
+def _probe_city(port: int, country: str = "") -> str:
+    """The exit city seen through the node on ``port``. Several services are
+    tried in turn, so one that rate-limits does not leave the city empty."""
+    for host, path in geoscan.CITY_SOURCES:
+        body = _fetch(port, host, path, 16384, GEO_TIMEOUT).decode("utf-8", "replace")
+        city = geoscan.parse_city(body, country)
+        if city:
+            return city
+    return ""
+
+
 def _measure(port: int) -> tuple[str, int]:
     """``(city, KB/s)`` through the node on ``port``; 0 means it failed."""
-    city = geoscan.parse_city(
-        _fetch(port, "ipinfo.io", "/json", 16384, GEO_TIMEOUT).decode("utf-8", "replace"))
+    city = _probe_city(port)
     started = time.monotonic()
     body = _fetch(port, SPEED_HOST, f"/__down?bytes={SPEED_BYTES}", SPEED_BYTES, SPEED_TIMEOUT)
     seconds = max(time.monotonic() - started, 0.001)
@@ -810,8 +820,7 @@ def _post_bytes(port: int, host: str, path: str, size: int, timeout: float) -> t
 def _quality(port: int) -> dict:
     """Everything measured through the node on ``port`` in one go."""
     _ip, country = _probe_country(port)
-    city = geoscan.parse_city(
-        _fetch(port, "ipinfo.io", "/json", 16384, GEO_TIMEOUT).decode("utf-8", "replace"))
+    city = _probe_city(port, country)
     pings = []
     for _ in range(PING_SAMPLES):
         size, seconds = _timed_get(port, SPEED_HOST, "/__down?bytes=1", 1024, REQUEST_TIMEOUT)

@@ -123,11 +123,33 @@ def decide(answers: dict[str, str], quorum: int = QUORUM) -> str:
     return country
 
 
-def parse_city(text: str) -> str:
-    """The city in a provider's JSON reply, or ""."""
+def parse_city(text: str, country: str = "") -> str:
+    """The city in a provider's JSON reply, or "".
+
+    With ``country`` given, a reply that names a different country is ignored:
+    providers disagree about some IPs, and a city from the wrong country would
+    put a wrong name next to the flag."""
     try:
         data = json.loads(text)
     except ValueError:
         return ""
-    city = data.get("city") if isinstance(data, dict) else None
+    if not isinstance(data, dict):
+        return ""
+    if country:
+        said = _clean(data.get("country_code") or data.get("country"))
+        if said and said != country:
+            return ""
+    city = data.get("city")
     return " ".join(city.split())[:30] if isinstance(city, str) else ""
+
+
+# Every one of these answers with a JSON object that has a "city" field. They
+# are tried in turn until one gives a city: ipinfo.io alone throttles the many
+# parallel build machines, which left most nodes named after their country.
+CITY_SOURCES: tuple[tuple[str, str], ...] = (
+    ("ipinfo.io", "/json"),
+    ("api.seeip.org", "/geoip"),
+    ("ipwho.is", "/"),
+    ("api.ip.sb", "/geoip"),
+    ("get.geojs.io", "/v1/ip/geo.json"),
+)

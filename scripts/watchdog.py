@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 MIN_SURVIVE_RATIO = float(os.environ.get("WATCHDOG_MIN_SURVIVE", "0.5"))
 MIN_KEEP = int(os.environ.get("WATCHDOG_MIN_KEEP", "10"))
-LIST_FILES = ["configs.txt", "configs_plain.txt"] + sorted(glob.glob("countries/**/*.txt", recursive=True))
+LIST_FILES = ["configs.txt", "configs_plain.txt", "stable.txt"] + sorted(glob.glob("countries/**/*.txt", recursive=True))
 LINK_PREFIXES = ("vless://", "vmess://", "trojan://", "ss://")
 
 
@@ -25,9 +25,21 @@ def links_in(text: str) -> list[str]:
 
 
 def prune_text(text: str, dead: set[str]) -> str:
-    """Remove dead link lines, keep headers and comments."""
-    keep = [l for l in text.splitlines() if l.strip() not in dead]
-    return "\n".join(keep) + ("\n" if text.endswith("\n") else "")
+    """Remove dead link lines, keep headers and comments.
+
+    The lists put one blank line between two links and none elsewhere. Dropping
+    a link must not leave its separator behind, or blank lines pile up with
+    every run, so a blank line is kept only when it follows a link."""
+    out: list[str] = []
+    for line in text.splitlines():
+        if line.strip() in dead:
+            continue
+        if not line.strip() and not (out and out[-1].strip().startswith(LINK_PREFIXES)):
+            continue
+        out.append(line)
+    while out and not out[-1].strip():
+        out.pop()
+    return "\n".join(out) + "\n"
 
 
 def decide(checked: list[str], alive: set[str]) -> set[str] | None:

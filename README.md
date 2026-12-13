@@ -89,7 +89,7 @@ To add a provider, append one `Provider(...)` line to `PROVIDERS` in `scripts/ge
 | The GitHub ID in every name | `GITHUB_ID` in `scripts/geo.py` |
 | Where nodes come from | `sources.txt` (one URL per line) |
 | Published variants | `scripts/transform.py` |
-| How many releases are kept | the `14` in the `Prune old releases` step of `build.yml` |
+| How many releases are kept | the `56` in the `Prune old releases` step of `build.yml` |
 | GEO providers | `scripts/geoscan.py` |
 
 ## Releases
@@ -109,7 +109,7 @@ https://github.com/AmirVoid12/Free-Configs/releases/latest/download/US.txt
 https://github.com/AmirVoid12/Free-Configs/releases/latest/download/configs.txt
 ```
 
-The newest 14 releases are kept; older ones are deleted automatically. Nothing is released when a build changed nothing.
+The newest 56 releases (about a week) are kept; older ones are deleted automatically. Nothing is released when a build changed nothing.
 
 ## Run it locally
 

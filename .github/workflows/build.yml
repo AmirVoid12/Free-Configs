@@ -243,8 +243,8 @@ jobs:
             --notes-file release-notes.md \
             --latest
 
-      # Keep the newest 14 releases (and drop their tags); a new one is made
-      # every day, and nobody needs last month's dead nodes.
+      # Keep the newest 56 releases (and drop their tags); up to 8 builds a day make one each,
+      # so that is about a week of history; nobody needs older dead nodes.
       - name: Prune old releases
         if: steps.commit.outputs.committed == 'true'
         env:

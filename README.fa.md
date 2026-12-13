@@ -88,7 +88,7 @@ Canada-01 │Toronto 🇨🇦
 | آیدی گیت‌هاب توی اسم همه‌ی کانفیگ‌ها | `GITHUB_ID` در `scripts/geo.py` |
 | منبع نودها | `sources.txt` (هر خط یک URL) |
 | variantهای منتشرشده | `scripts/transform.py` |
-| تعداد ریلیزهای نگه‌داشته‌شده | عدد `14` در مرحله‌ی `Prune old releases` فایل `build.yml` |
+| تعداد ریلیزهای نگه‌داشته‌شده | عدد `56` در مرحله‌ی `Prune old releases` فایل `build.yml` |
 | سرویس‌های GEO | `scripts/geoscan.py` |
 
 ## ریلیزها

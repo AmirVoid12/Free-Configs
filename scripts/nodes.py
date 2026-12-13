@@ -199,7 +199,7 @@ class Node:
 
     def _to_vmess_link(self) -> str:
         payload = {
-            "v": str(self.extra.get("v", "2")),
+            "v": "2" if str(self.extra.get("v") or "") in ("", "None", "null") else str(self.extra["v"]),
             "ps": self.tag,
             "add": self.address,
             "port": str(self.port),
@@ -424,7 +424,14 @@ def _parse_vmess(line: str) -> Node | None:
         value = data.get(vmess_key, "")
         params[param_key] = "" if value is None else str(value)
 
-    extra = {"v": str(data.get("v", "2")), "aid": str(data.get("aid", "0"))}
+    # A source may send "v": null or "aid": null; str(None) would publish the
+    # literal "None", which is not a valid vmess version.
+    def _field(key: str, default: str) -> str:
+        value = data.get(key)
+        text = "" if value is None else str(value).strip()
+        return default if text in ("", "None", "null") else text
+
+    extra = {"v": _field("v", "2"), "aid": _field("aid", "0")}
     if data.get("scy"):
         extra["scy"] = str(data["scy"])
     for key, value in data.items():

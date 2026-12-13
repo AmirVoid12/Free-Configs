@@ -36,7 +36,7 @@ import geo  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STAGING = "release"
 NOTES_FILE = "release-notes.md"   # beside the staging dir, so it is not an asset
-KEEP = 14                      # releases kept; the workflow deletes older ones
+KEEP = 56                      # releases kept; the workflow deletes older ones
 EXTRA_ASSETS = ("configs.txt", "configs_base64.txt", "stable.txt")
 _TAG = re.compile(r"v\d{4}\.\d{2}\.\d{2}(?:\.\d+)?")
 

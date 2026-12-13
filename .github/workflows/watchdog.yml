@@ -81,12 +81,12 @@ jobs:
       - name: Commit and push
         run: |
           set -euo pipefail
-          if [ -z "$(git status --porcelain -- configs.txt configs_base64.txt configs_plain.txt configs_plain_base64.txt countries)" ]; then
+          if [ -z "$(git status --porcelain -- configs.txt configs_base64.txt configs_plain.txt configs_plain_base64.txt stable.txt countries)" ]; then
             echo "nothing to commit"; exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- configs.txt configs_base64.txt configs_plain.txt configs_plain_base64.txt countries
+          git add -A -- configs.txt configs_base64.txt configs_plain.txt configs_plain_base64.txt stable.txt countries
           git commit -m "Watchdog: drop dead configs"
           for attempt in 1 2 3; do
             if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
