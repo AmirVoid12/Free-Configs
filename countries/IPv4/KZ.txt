@@ -1,0 +1,6 @@
+#profile-title: 🇰🇿 AmirVoid12 | Kazakhstan | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 1 nodes exiting from Kazakhstan
+# generated 2026-12-13 23:26 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://2424febb-43cb-488d-bdd1-401e923c8e48@38.107.234.57:8443?security=tls&type=ws&path=%2Fvless%2F&sni=3h-kazakhstan1.09vpn.com#Kazakhstan-01%20%E2%94%82Almaty%20%F0%9F%87%B0%F0%9F%87%BF
