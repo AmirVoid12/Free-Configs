@@ -1,0 +1,8 @@
+#profile-title: 🇷🇴 AmirVoid12 | Romania | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 2 nodes exiting from Romania
+# generated 2026-12-13 06:04 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@18.66.102.11:443?encryption=none&security=tls&type=ws&host=d21u9742rrz9nv.cloudfront.net&path=%2F&sni=d21u9742rrz9nv.cloudfront.net&alpn=http%2F1.1&fp=chrome#Romania-01%20%E2%94%82Bucharest%20%F0%9F%87%B7%F0%9F%87%B4
+
+vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@18.66.102.11:443?security=tls&type=ws&host=d21u9742rrz9nv.cloudfront.net&sni=d21u9742rrz9nv.cloudfront.net&fp=chrome#Romania-02%20%E2%94%82Bucharest%20%F0%9F%87%B7%F0%9F%87%B4

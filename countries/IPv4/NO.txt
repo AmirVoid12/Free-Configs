@@ -1,0 +1,6 @@
+#profile-title: 🇳🇴 AmirVoid12 | Norway | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 1 nodes exiting from Norway
+# generated 2026-12-13 06:04 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@18.66.102.79:443?encryption=none&security=tls&type=ws&host=d1y5cwafaum5pz.cloudfront.net&path=%2F&sni=d1y5cwafaum5pz.cloudfront.net&alpn=http%2F1.1&fp=chrome#Norway-01%20%E2%94%82Oslo%20%F0%9F%87%B3%F0%9F%87%B4
