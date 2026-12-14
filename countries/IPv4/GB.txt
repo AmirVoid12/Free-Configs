@@ -33,8 +33,6 @@ vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.38.71.147:443?security=tls&type=
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMTUg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6ICI4My4xNDcuMTkuMjQyIiwgInBvcnQiOiAiODQ0OCIsICJpZCI6ICJlYzIzYWJiYS1lNmFlLTM5NWEtODk4Ni0yYmQzOWEzNzdhNzgiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAiYXV0byIsICJob3N0IjogImdvb2dsZS5jb20iLCAicGF0aCI6ICIveHJheS92bWVzcyIsICJ0bHMiOiAiIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiVUstMTYg4pSCTG9uZG9uIPCfh6zwn4enIiwgImFkZCI6ICI1Ny4xMjkuMTMyLjIyMyIsICJwb3J0IjogIjgwIiwgImlkIjogImEyNWNiZjExLTI5MDgtNGExYi1hM2E4LTlhNTcxNzc3ZGNhMyIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAid3MiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiL3ZtZXNzLyIsICJ0bHMiOiAiIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
-
 vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.38.71.147:443?security=tls&type=ws&host=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws&sni=uk1.connectsuite.org&fp=chrome&headerType=none#UK-17%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7
 
 vless://fda89998-7e9a-4494-857a-cd0d00661b58@uk1.connectsuite.org:443?security=tls&type=ws&path=%2Fcdn-cgi%2Fws&sni=uk1.connectsuite.org&fp=firefox#UK-18%20%E2%94%82London%20%F0%9F%87%AC%F0%9F%87%A7

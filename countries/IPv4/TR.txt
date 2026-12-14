@@ -3,6 +3,4 @@
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 2 nodes exiting from Turkey
 # generated 2026-12-13 23:26 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://e9756df6-c789-416d-b264-6d94035b9e17@196.240.6.122:443?security=tls&type=xhttp&mode=auto&sni=e9756df6.ferrin.uk&fp=firefox&packetEncoding=xudp#Turkey-01%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
-
 vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.6.122:443?encryption=none&security=tls&type=xhttp&mode=auto&sni=96c7d0b7.ferrin.uk&fp=firefox#Turkey-02%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
