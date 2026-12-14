@@ -10,5 +10,3 @@ vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?encryption=none
 vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?security=tls&type=xhttp&host=ch2.skskks.top&path=%2Fxh&mode=auto&sni=ch2.skskks.top&alpn=h2&fp=firefox#Switzerland-03%20%E2%94%82Z%C3%BCrich%20%F0%9F%87%A8%F0%9F%87%AD
 
 vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?encryption=none&security=tls&type=xhttp&host=ch3.skskks.top&path=%2Fxh&sni=ch3.skskks.top&fp=chrome#Switzerland-04%20%E2%94%82Zurich%20%F0%9F%87%A8%F0%9F%87%AD
-
-vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?encryption=none&security=tls&type=xhttp&host=ch2.skskks.top&path=%2Fxh&mode=auto&sni=ch2.skskks.top&fp=chrome#Switzerland-05%20%E2%94%82Z%C3%BCrich%20%F0%9F%87%A8%F0%9F%87%AD

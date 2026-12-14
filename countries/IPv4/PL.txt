@@ -14,5 +14,3 @@ vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@185.138.90.76:443?encryption=none&s
 vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@185.138.90.76:443?encryption=none&security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fupload%2F498aee2dc35eba90cf437ae8&mode=stream-one&sni=pl1.efv.me&fp=chrome#Poland-05%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
 vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?encryption=none&security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fupload%2F498aee2dc35eba90cf437ae8&mode=stream-one&sni=pl1.efv.me&fp=chrome#Poland-06%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
-
-vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.139.13:8506?security=tls&type=tcp&sni=figuno.karzino-connected.com&alpn=h2%2Chttp%2F1.1&fp=firefox&flow=xtls-rprx-vision#Poland-07%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
