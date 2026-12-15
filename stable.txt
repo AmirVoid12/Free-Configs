@@ -223,10 +223,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiU291dGggS29yZWEtMDMg4pSCQ2h1bmNoZW9uIPCfh7Dwn4e3
 
 vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?security=none&type=ws&path=%2F&packetEncoding=xudp#South%20Korea-04%20%E2%94%82Chuncheon%20%F0%9F%87%B0%F0%9F%87%B7
 
-vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@185.138.90.76:443?encryption=none&security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fupload%2F498aee2dc35eba90cf437ae8&mode=stream-one&sni=pl1.efv.me&fp=firefox#Poland-01%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
-
-vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@185.138.90.76:443?encryption=none&security=tls&type=xhttp&host=pl1.efv.me&path=%2Fapi%2Fv2%2Fupload%2F498aee2dc35eba90cf437ae8&mode=stream-one&sni=pl1.efv.me&fp=firefox#Poland-03%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
-
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?encryption=none&security=tls&type=grpc&sni=45.145.56.78&alpn=http%2F1.1&fp=chrome#Unknown-01%20%E2%94%82Elyakhin%20%F0%9F%8C%90
 
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?encryption=none&security=tls&type=grpc&mode=gun&sni=45.145.56.78&fp=chrome#Unknown-02%20%E2%94%82Elyakhin%20%F0%9F%8C%90
