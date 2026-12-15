@@ -1,0 +1,8 @@
+#profile-title: 🇭🇰 AmirVoid12 | Hong Kong | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 2 nodes exiting from Hong Kong
+# generated 2026-12-15 09:32 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vmess://eyJ2IjogIjIiLCAicHMiOiAiSG9uZyBLb25nLTAxIOKUgkhvbmcgS29uZyDwn4et8J+HsCIsICJhZGQiOiAiMTUxLjI0Ny40NC44IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
+
+trojan://UX82473651@185.14.47.138:443?security=tls&type=tcp&sni=peaceful-lamprey.otter826.click&headerType=none#Hong%20Kong-02%20%E2%94%82Hong%20Kong%20%F0%9F%87%AD%F0%9F%87%B0
