@@ -33,31 +33,37 @@ Canada-01 │Toronto 🇨🇦
 | 🇺🇸 ایالات متحده (`US`) | 20 | 20 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/US.txt` |
 | 🇨🇦 کانادا (`CA`) | 20 | 20 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/CA.txt` |
 | 🇸🇬 سنگاپور (`SG`) | 20 | 20 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/SG.txt` |
-| 🇸🇪 سوئد (`SE`) | 20 | 20 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/SE.txt` |
 | 🇩🇪 آلمان (`DE`) | 20 | 20 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/DE.txt` |
 | 🇫🇷 فرانسه (`FR`) | 20 | 20 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/FR.txt` |
 | 🇳🇱 هلند (`NL`) | 20 | 20 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/NL.txt` |
+| 🇸🇪 سوئد (`SE`) | 20 | 20 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/SE.txt` |
 | 🇧🇪 بلژیک (`BE`) | 20 | 20 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/BE.txt` |
-| 🇦🇹 اتریش (`AT`) | 10 | 10 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/AT.txt` |
-| 🇯🇵 ژاپن (`JP`) | 11 | 11 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/JP.txt` |
+| 🇯🇵 ژاپن (`JP`) | 16 | 17 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/JP.txt`<br>IPv6: `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv6/JP.txt` |
+| 🇬🇧 بریتانیا (`GB`) | 14 | 14 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/GB.txt` |
+| 🇰🇷 کره جنوبی (`KR`) | 14 | 14 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/KR.txt` |
+| 🇦🇹 اتریش (`AT`) | 12 | 12 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/AT.txt` |
 | 🇭🇰 هنگ‌کنگ (`HK`) | 10 | 10 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/HK.txt` |
-| 🇬🇧 بریتانیا (`GB`) | 10 | 10 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/GB.txt` |
-| 🇹🇷 ترکیه (`TR`) | 9 | 9 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/TR.txt` |
-| 🇨🇭 سوئیس (`CH`) | 8 | 8 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/CH.txt` |
-| 🇵🇱 لهستان (`PL`) | 9 | 9 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/PL.txt` |
-| 🇰🇷 کره جنوبی (`KR`) | 5 | 5 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/KR.txt` |
+| 🇨🇭 سوئیس (`CH`) | 9 | 9 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/CH.txt` |
+| 🇵🇱 لهستان (`PL`) | 12 | 12 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/PL.txt` |
 | 🇫🇮 فنلاند (`FI`) | 7 | 7 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/FI.txt` |
-| 🇧🇷 برزیل (`BR`) | 3 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/BR.txt` |
-| 🇳🇴 نروژ (`NO`) | 5 | 5 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/NO.txt` |
+| 🇳🇴 نروژ (`NO`) | 6 | 6 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/NO.txt` |
+| 🇧🇷 برزیل (`BR`) | 5 | 5 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/BR.txt` |
+| 🇳🇿 نیوزیلند (`NZ`) | 3 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/NZ.txt` |
+| 🇹🇷 ترکیه (`TR`) | 6 | 6 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/TR.txt` |
+| 🇧🇬 بلغارستان (`BG`) | 3 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/BG.txt` |
+| 🇱🇰 سریلانکا (`LK`) | 3 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/LK.txt` |
+| 🇭🇺 مجارستان (`HU`) | 3 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/HU.txt` |
+| 🇮🇪 ایرلند (`IE`) | 5 | 5 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/IE.txt` |
+| 🇨🇴 کلمبیا (`CO`) | 3 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/CO.txt` |
 | 🇪🇸 اسپانیا (`ES`) | 3 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/ES.txt` |
 | 🇭🇷 کرواسی (`HR`) | 3 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/HR.txt` |
-| 🇧🇬 بلغارستان (`BG`) | 2 | 2 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/BG.txt` |
-| 🇨🇴 کلمبیا (`CO`) | 2 | 2 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/CO.txt` |
-| 🇬🇷 یونان (`GR`) | 2 | 2 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/GR.txt` |
-| 🇮🇪 ایرلند (`IE`) | 2 | 2 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/IE.txt` |
-| 🇭🇺 مجارستان (`HU`) | 1 | 1 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/HU.txt` |
-| 🇳🇿 نیوزیلند (`NZ`) | 1 | 1 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/NZ.txt` |
-| 🇵🇹 پرتغال (`PT`) | 1 | 1 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/PT.txt` |
+| 🇵🇹 پرتغال (`PT`) | 3 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/PT.txt` |
+| 🇰🇿 قزاقستان (`KZ`) | 3 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/KZ.txt` |
+| 🇸🇰 اسلواکی (`SK`) | 3 | 3 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/SK.txt` |
+| 🇮🇹 ایتالیا (`IT`) | 2 | 2 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/IT.txt` |
+| 🇦🇺 استرالیا (`AU`) | 1 | 1 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/AU.txt` |
+| 🇬🇷 یونان (`GR`) | 1 | 1 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/GR.txt` |
+| 🇷🇺 روسیه (`RU`) | 1 | 1 | `https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/RU.txt` |
 <!-- COUNTRIES:END -->
 
 این جدول در هر build خودکار بازنویسی می‌شه. نودهایی که کشورشون مشخص نشد هم توی `configs.txt` با اسم `🌐 Unknown-NN` منتشر می‌شن، ولی فایل کشور جدا ندارن.

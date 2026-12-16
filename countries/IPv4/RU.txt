@@ -1,0 +1,6 @@
+#profile-title: 🇷🇺 AmirVoid12 | Russia | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 1 nodes exiting from Russia
+# generated 2026-12-16 23:54 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@warmgull.com:2083?security=tls&type=xhttp&host=warmgull.com&path=%2Fapi%2Fv1%2Fupload&mode=auto&sni=warmgull.com&fp=firefox&extra=%7B#Russia-01%20%E2%94%82Moscow%20%F0%9F%87%B7%F0%9F%87%BA
