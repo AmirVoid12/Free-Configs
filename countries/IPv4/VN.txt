@@ -1,6 +1,0 @@
-#profile-title: 🇻🇳 AmirVoid12 | Vietnam | PattNG / PattN
-#profile-update-interval: 1
-#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from Vietnam
-# generated 2026-12-16 05:40 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=none&type=tcp&fp=chrome#Vietnam-01%20%E2%94%82Hanoi%20%F0%9F%87%BB%F0%9F%87%B3
