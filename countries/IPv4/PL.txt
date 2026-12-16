@@ -28,7 +28,3 @@ vless://019c3410-5bef-4be8-997b-41a80ce2391e@pl-35.cdcult.ru:443?security=tls&ty
 vmess://eyJ2IjogIjIiLCAicHMiOiAiUG9sYW5kLTEyIOKUgldhcnNhdyDwn4e18J+HsSIsICJhZGQiOiAiMzEuNzcuNzUuNzguc3NsaXAuaW8iLCAicG9ydCI6ICIyMDk2IiwgImlkIjogIjU1ZWIzNGQ4LTVkMWEtNDQxNy05ZWY4LTkzZDdhZmRiZjcyMSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAid3MiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiL3dzIiwgInRscyI6ICJ0bHMiLCAic25pIjogIjMxLjc3Ljc1Ljc4LnNzbGlwLmlvIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
 vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.139.13:8506?security=tls&type=tcp&sni=figuno.karzino-connected.com&fp=firefox&flow=xtls-rprx-vision#Poland-13%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
-
-trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?security=tls&type=ws&host=ra-p1.victorycloud.ru&path=%2F2fc2ec03a65d451dffa4592d68c43a29&sni=ra-p1.victorycloud.ru&alpn=http%2F1.1#Poland-14%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
-
-trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?security=tls&type=ws&host=ra-p1.victorycloud.ru&path=%2F2fc2ec03a65d451dffa4592d68c43a29%3F&sni=ra-p1.victorycloud.ru&alpn=http%2F1.1#Poland-15%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1

@@ -31,14 +31,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMTMg4pSCQW1zdGVyZGFtIPCfh7Pwn4ex
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMTQg4pSCQW1zdGVyZGFtIPCfh7Pwn4exIiwgImFkZCI6ICIxNDcuOTAuMzEuMjQiLCAicG9ydCI6ICIxMTM3MSIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInJhdyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
-vless://ec4d4019-f8a4-4507-9f23-7abbdacfde6d@165.231.104.220:8443?security=tls&type=tcp&sni=admin.adhara.gripe&alpn=h2&fp=firefox&flow=xtls-rprx-vision#Netherlands-15%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
-
 vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMTYg4pSCQW1zdGVyZGFtIPCfh7Pwn4exIiwgImFkZCI6ICIxNDcuOTAuMzEuMjQiLCAicG9ydCI6ICIxMTM3MSIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInJhdyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
-
-vless://34cc7dc4-021d-4dc1-852a-a432c4c01750@89.105.208.118:2083?encryption=none&security=tls&type=ws&path=%2Fvless-ws&sni=onecloudstream.com&fp=firefox#Netherlands-17%20%E2%94%82Oude%20Meer%20%F0%9F%87%B3%F0%9F%87%B1
-
-vless://34cc7dc4-021d-4dc1-852a-a432c4c01750@89.105.208.118:2083?security=tls&type=ws&path=%2Fvless-ws&sni=onecloudstream.com&alpn=http%2F1.1&fp=firefox#Netherlands-18%20%E2%94%82Oude%20Meer%20%F0%9F%87%B3%F0%9F%87%B1
-
-vless://34cc7dc4-021d-4dc1-852a-a432c4c01750@89.105.208.118:2083?encryption=none&security=tls&type=ws&path=%2Fvless-ws&sni=onecloudstream.com&alpn=http%2F1.1&fp=firefox#Netherlands-19%20%E2%94%82Oude%20Meer%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://f9817ce9-0df4-4440-b58f-62349e0a2b6c@185.178.208.140:443?encryption=none&security=tls&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&sni=cubeland.top&alpn=http%2F1.1&fp=firefox#Netherlands-20%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
