@@ -2,5 +2,5 @@
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 1 nodes exiting from Australia
-# generated 2026-12-17 04:13 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+# generated 2026-12-17 12:23 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
 trojan://UX82473651@87.121.33.206:443?security=tls&type=tcp&sni=inviting-serval.otter826.click&fp=chrome#Australia-01%20%E2%94%82Sydney%20%F0%9F%87%A6%F0%9F%87%BA
