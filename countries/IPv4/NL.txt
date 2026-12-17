@@ -39,6 +39,4 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMTcg4pSCQW1zdGVyZGFtIPCfh7Pwn4ex
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMTgg4pSCQW1zdGVyZGFtIPCfh7Pwn4exIiwgImFkZCI6ICIxNDcuOTAuMzEuMjQiLCAicG9ydCI6ICIxMTM3MSIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInJhdyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
-vless://032263ca-0978-481b-9b44-7f108a819340@189.74.114.86:443?encryption=none&security=tls&type=grpc&serviceName=3e99d50d5740985d&sni=poldernet.top&fp=firefox#Netherlands-19%20%E2%94%82Halfweg%20%F0%9F%87%B3%F0%9F%87%B1
-
 vless://d6191293-d0fc-4f2b-8d89-4b94002e80e7@37.221.92.230:443?security=tls&type=raw&sni=jivacu.friends-connected.com&alpn=h2%2Chttp%2F1.1&fp=chrome&flow=xtls-rprx-vision#Netherlands-20%20%E2%94%82Eygelshoven%20%F0%9F%87%B3%F0%9F%87%B1
