@@ -38,7 +38,3 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMTYg4pSCQW1zdGVyZGFtIPCfh7Pwn4ex
 vless://4777d90d-265b-4927-a0d1-63f36ed1421c@201.34.142.108:443?security=tls&type=xhttp&path=%2Fassets%2Fnlrelay01%2F&mode=auto&sni=201.34.142.108&fp=firefox#Netherlands-17%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://4777d90d-265b-4927-a0d1-63f36ed1421c@201.34.142.108:443?encryption=none&security=tls&type=xhttp&path=%2Fassets%2Fnlrelay01%2F&mode=packet-up&sni=201.34.142.108&fp=safari#Netherlands-18%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
-
-vless://fb29fb77-c176-4c1d-aa0a-3a31895fe9dc@baseshield.comparecarprices.org:443?encryption=none&security=tls&type=ws&path=%2Fmedia%2Fws%2F&sni=baseshield.comparecarprices.org&fp=firefox#Netherlands-19%20%E2%94%82Eygelshoven%20%F0%9F%87%B3%F0%9F%87%B1
-
-vless://6cc6dd41-fe96-4caa-80ea-dda2b83156b2@nl-ams-6.fresh-sh.xyz:443?encryption=none&security=tls&type=xhttp&path=%2FVLSpdG9k&mode=stream-one&sni=nl-ams-6.fresh-sh.xyz&alpn=h2%2Chttp%2F1.1&fp=chrome#Netherlands-20%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1

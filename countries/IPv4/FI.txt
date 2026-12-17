@@ -24,7 +24,3 @@ vless://c57dfe75-f85d-45db-a59a-56ec1563ea84@65.109.182.74:8585?security=none&ty
 vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0xMCDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNSIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0xMSDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNSIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
-
-vless://718764e6-765d-4d4b-8b54-81d91e07d4d3@intezfin92.windowsmain.com.de:2443?encryption=none&security=tls&type=xhttp&host=intezfin92.windowsmain.com.de&path=%2Fsyncxer&mode=auto&sni=intezfin92.windowsmain.com.de&fp=chrome#Finland-12%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://718764e6-765d-4d4b-8b54-81d91e07d4d3@intezfin92.windowsmain.com.de:2443?encryption=none&security=tls&type=xhttp&host=intezfin92.windowsmain.com.de&path=%2Fsyncxer&mode=auto&sni=intezfin92.windowsmain.com.de&fp=chrome&packetEncoding=xudp#Finland-13%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE

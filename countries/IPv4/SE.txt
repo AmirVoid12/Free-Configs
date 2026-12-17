@@ -5,8 +5,6 @@
 # generated 2026-12-17 04:13 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
 vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&type=grpc&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&fp=ios#Sweden-01%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
 
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&type=grpc&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&fp=safari#Sweden-02%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
-
 vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&type=grpc&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&fp=firefox#Sweden-03%20%E2%94%82Stockholm%20%F0%9F%87%B8%F0%9F%87%AA
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiU3dlZGVuLTA0IOKUglN0b2NraG9sbSDwn4e48J+HqiIsICJhZGQiOiAiNjIuOTMuMTY2LjE4NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
