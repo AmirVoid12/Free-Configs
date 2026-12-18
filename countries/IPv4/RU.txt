@@ -1,5 +1,0 @@
-#profile-title: 🇷🇺 AmirVoid12 | Russia | PattNG / PattN
-#profile-update-interval: 1
-#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 9 nodes exiting from Russia
-# generated 2026-12-18 00:18 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
