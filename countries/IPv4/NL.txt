@@ -40,5 +40,3 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiTmV0aGVybGFuZHMtMTcg4pSCQW1zdGVyZGFtIPCfh7Pwn4ex
 vless://4777d90d-265b-4927-a0d1-63f36ed1421c@201.34.142.108:443?security=tls&type=xhttp&path=%2Fassets%2Fnlrelay01%2F&mode=packet-up&sni=201.34.142.108&fp=safari#Netherlands-18%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
 
 vless://40cc9b52-25b8-4cd5-8b45-715ae26e6baf@SC-TheNetherlands1.09vpn.com:80?encryption=none&security=none&type=ws&host=SC-TheNetherlands1.09vpn.com&path=%2Fvless%2F&packetEncoding=xudp#Netherlands-19%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
-
-vless://d9e8e41c-5db6-4854-b02f-84129f7d566c@187.55.160.223:443?encryption=none&security=tls&type=grpc&serviceName=67h2o3erm0t9imsj&sni=thistle-reach.cdn.cachefleet.com&fp=qq#Netherlands-20%20%E2%94%82Amsterdam%20%F0%9F%87%B3%F0%9F%87%B1
