@@ -20,11 +20,3 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiUG9sYW5kLTA3IOKUgldhcnNhdyDwn4e18J+HsSIsICJhZGQi
 vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?encryption=none&security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fupload%2F498aee2dc35eba90cf437ae8&mode=stream-one&sni=pl1.efv.me&fp=chrome#Poland-08%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiUG9sYW5kLTA5IOKUgldhcnNhdyDwn4e18J+HsSIsICJhZGQiOiAiMTc4Ljk1LjIyNC42IiwgInBvcnQiOiAiMTEzNzEiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
-
-vless://091fe49f-a1bc-4e5f-8835-5ce7ac2d6727@54.192.137.208:443?encryption=none&security=tls&type=ws&path=%2F&sni=d2ex4nxd2e01ub.cloudfront.net&fp=chrome#Poland-10%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
-
-vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.139.13:8506?encryption=none&security=tls&type=tcp&sni=figuno.karzino-connected.com&alpn=h2%2Chttp%2F1.1&fp=chrome&flow=xtls-rprx-vision#Poland-11%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
-
-vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.139.13:8506?security=tls&type=tcp&sni=figuno.karzino-connected.com&flow=xtls-rprx-vision#Poland-12%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
-
-trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?security=tls&type=ws&host=ra-p1.victorycloud.ru&path=%2F2fc2ec03a65d451dffa4592d68c43a29%3F&sni=ra-p1.victorycloud.ru&alpn=http%2F1.1#Poland-13%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
