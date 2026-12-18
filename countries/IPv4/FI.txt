@@ -1,14 +1,12 @@
 #profile-title: 🇫🇮 AmirVoid12 | Finland | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 5 nodes exiting from Finland
-# generated 2026-12-18 15:59 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?encryption=none&security=tls&type=xhttp&host=a7db48c8.adhara.sarl&path=%2F&mode=auto&sni=a7db48c8.adhara.sarl&fp=firefox#Finland-01%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+# 4 nodes exiting from Finland
+# generated 2026-12-18 21:43 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?encryption=none&security=tls&type=xhttp&mode=auto&sni=a7db48c8.adhara.sarl&fp=chrome#Finland-01%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://6ce3e17c-4be9-4932-8941-78c72fc6061a@196.196.203.58:443?security=tls&type=xhttp&mode=auto&sni=6ce3e17c.adhara.sarl&fp=firefox#Finland-02%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wMiDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNSIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wMyDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNSIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wNCDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNSIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
-
-vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wNSDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNSIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
