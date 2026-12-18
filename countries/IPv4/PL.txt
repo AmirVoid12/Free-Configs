@@ -17,8 +17,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiUG9sYW5kLTA2IOKUgldhcnNhdyDwn4e18J+HsSIsICJhZGQi
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiUG9sYW5kLTA3IOKUgldhcnNhdyDwn4e18J+HsSIsICJhZGQiOiAiMTc4Ljk1LjIyNC44IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
-vless://d6e21890-850f-4397-ba0f-1ae53f7dd50d@179.253.95.140:2053?security=tls&type=xhttp&host=streamlive-vash.portal-guard.com&path=%2Fassets%2Fstream-7e92c4%2F&mode=auto&sni=streamlive-vash.portal-guard.com&alpn=h2&fp=firefox#Poland-08%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
-
 vless://091fe49f-a1bc-4e5f-8835-5ce7ac2d6727@54.192.137.208:443?encryption=none&security=tls&type=ws&path=%2F&sni=d2ex4nxd2e01ub.cloudfront.net&fp=chrome#Poland-09%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
 vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.139.13:8506?security=tls&type=tcp&path=%2F&sni=figuno.karzino-connected.com&fp=chrome&flow=xtls-rprx-vision&headerType=none#Poland-10%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
@@ -26,5 +24,3 @@ vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.139.13:8506?security=tls&ty
 vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?encryption=none&security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fupload%2F498aee2dc35eba90cf437ae8&mode=stream-one&sni=pl1.efv.me&fp=firefox#Poland-11%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
 vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.139.13:8506?encryption=none&security=tls&type=tcp&sni=figuno.karzino-connected.com&alpn=h2%2Chttp%2F1.1&fp=chrome&flow=xtls-rprx-vision#Poland-12%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
-
-vless://1f43201f-a694-0017-bf02-7403987c198b@170.168.5.35:443?encryption=none&security=tls&type=ws&path=%2Fcd&sni=ru1g.offzaim.online&fp=firefox#Poland-13%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1

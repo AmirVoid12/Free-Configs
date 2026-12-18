@@ -19,10 +19,4 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wNyDilIJIZWxzaW5raSDwn4er8J+HriIsICJh
 
 vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&alpn=h2%2Chttp%2F1.1&fp=firefox#Finland-08%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://718764e6-765d-4d4b-8b54-81d91e07d4d3@31.77.105.188:2443?security=tls&type=xhttp&path=%2Fsyncxer&mode=auto&sni=senfin42.windowsmain.com.de&alpn=h2%2Ch3%2Chttp%2F1.1&fp=firefox#Finland-09%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
 vless://c57dfe75-f85d-45db-a59a-56ec1563ea84@65.109.182.74:8585?security=none&type=tcp#Finland-10%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://718764e6-765d-4d4b-8b54-81d91e07d4d3@intezfin92.windowsmain.com.de:2443?encryption=none&security=tls&type=xhttp&host=intezfin92.windowsmain.com.de&path=%2Fsyncxer&mode=auto&sni=intezfin92.windowsmain.com.de&fp=chrome&packetEncoding=xudp#Finland-11%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://718764e6-765d-4d4b-8b54-81d91e07d4d3@intezfin92.windowsmain.com.de:2443?encryption=none&security=tls&type=xhttp&host=intezfin92.windowsmain.com.de&path=%2Fsyncxer&mode=auto&sni=intezfin92.windowsmain.com.de&fp=chrome#Finland-12%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
