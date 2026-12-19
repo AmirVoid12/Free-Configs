@@ -1,0 +1,6 @@
+#profile-title: 🇸🇨 AmirVoid12 | SC | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 1 nodes exiting from SC
+# generated 2026-12-19 16:36 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?encryption=none&security=tls&type=grpc&sni=45.145.56.78&alpn=http%2F1.1&fp=edge#SC-01%20%E2%94%82SC%20%F0%9F%87%B8%F0%9F%87%A8
