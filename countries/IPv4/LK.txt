@@ -1,5 +1,0 @@
-#profile-title: 🇱🇰 AmirVoid12 | Sri Lanka | PattNG / PattN
-#profile-update-interval: 1
-#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 3 nodes exiting from Sri Lanka
-# generated 2026-12-19 03:28 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
