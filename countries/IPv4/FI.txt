@@ -3,8 +3,6 @@
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 11 nodes exiting from Finland
 # generated 2026-12-20 09:13 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&fp=firefox#Finland-01%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
 vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wMiDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNSIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wMyDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNSIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==

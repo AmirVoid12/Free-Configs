@@ -32,7 +32,3 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiUG9sYW5kLTEzIOKUgldhcnNhdyDwn4e18J+HsSIsICJhZGQi
 vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?encryption=none&security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fupload%2F498aee2dc35eba90cf437ae8&mode=stream-one&sni=pl1.efv.me&fp=firefox#Poland-14%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
 
 vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?encryption=none&security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fupload%2F498aee2dc35eba90cf437ae8&mode=stream-one&sni=pl1.efv.me&fp=firefox&packetEncoding=xudp#Poland-15%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
-
-vless://71215f7b-ae32-4170-ba7f-82b7eb1c924c@87.239.135.100:443?encryption=none&security=tls&type=tcp&sni=pl4.google-service765.com&alpn=h2%2Chttp%2F1.1&fp=firefox&flow=xtls-rprx-vision#Poland-16%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
-
-vless://71215f7b-ae32-4170-ba7f-82b7eb1c924c@87.239.135.100:443?security=tls&type=tcp&sni=pl4.google-service765.com&fp=firefox&flow=xtls-rprx-vision#Poland-17%20%E2%94%82Warsaw%20%F0%9F%87%B5%F0%9F%87%B1
