@@ -30,7 +30,3 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiUG9sYW5kLTEyIOKUgldhcnNhdyDwn4e18J+HsSIsICJhZGQi
 vmess://eyJ2IjogIjIiLCAicHMiOiAiUG9sYW5kLTEzIOKUgldhcnNhdyDwn4e18J+HsSIsICJhZGQiOiAiODQuMjAuNC44NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiUG9sYW5kLTE0IOKUgldhcnNhdyDwn4e18J+HsSIsICJhZGQiOiAiODQuMjAuNC44NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
-
-vless://514ece91-3091-4b6a-b2be-344276bc57c1@13.143.141.142:15443?security=tls&type=tcp&sni=pine-cabinet-l26.river-fishing.org&fp=firefox&flow=xtls-rprx-vision#Poland-15%20%E2%94%82Wroc%C5%82aw%20%F0%9F%87%B5%F0%9F%87%B1
-
-vless://514ece91-3091-4b6a-b2be-344276bc57c1@13.143.141.142:15443?security=tls&type=tcp&sni=pine-cabinet-l26.river-fishing.org&alpn=http%2F1.1&fp=firefox&flow=xtls-rprx-vision#Poland-16%20%E2%94%82Wroc%C5%82aw%20%F0%9F%87%B5%F0%9F%87%B1

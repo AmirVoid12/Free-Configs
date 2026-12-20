@@ -3,8 +3,3 @@
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 3 nodes exiting from Sri Lanka
 # generated 2026-12-20 03:16 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@8.6.112.86:8080?security=none&type=ws&host=free.nadun.store&fp=chrome#Sri%20Lanka-01%20%E2%94%82Dambulla%20%F0%9F%87%B1%F0%9F%87%B0
-
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@185.193.30.94:8080?security=none&type=ws&host=free.nadun.store&path=%2F&packetEncoding=xudp#Sri%20Lanka-02%20%E2%94%82Dambulla%20%F0%9F%87%B1%F0%9F%87%B0
-
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@170.114.46.6:8080?security=none&type=ws&host=free.nadun.store#Sri%20Lanka-03%20%E2%94%82Dambulla%20%F0%9F%87%B1%F0%9F%87%B0
