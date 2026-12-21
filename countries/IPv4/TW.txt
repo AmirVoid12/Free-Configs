@@ -1,0 +1,6 @@
+#profile-title: 🇹🇼 AmirVoid12 | Taiwan | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 1 nodes exiting from Taiwan
+# generated 2026-12-21 20:58 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vmess://eyJ2IjogIjIiLCAicHMiOiAiVGFpd2FuLTAxIOKUglRhaWNodW5nIPCfh7nwn4e8IiwgImFkZCI6ICJkb2ctdHcua3VubHVuMDFkbnMuY29tIiwgInBvcnQiOiAiMjEwMzQiLCAiaWQiOiAiOTQ2NGNhNDAtZGQ3NS0zNzQyLWE2MjgtZDkzMWE5ZjQxM2IyIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICIiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
