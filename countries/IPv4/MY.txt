@@ -2,5 +2,5 @@
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 1 nodes exiting from Malaysia
-# generated 2026-12-20 19:28 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+# generated 2026-12-21 00:30 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
 vmess://eyJ2IjogIjIiLCAicHMiOiAiTWFsYXlzaWEtMDEg4pSCS3VhbGEgTHVtcHVyIPCfh7Lwn4e+IiwgImFkZCI6ICIxNTIuMjMzLjMuMzMiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
