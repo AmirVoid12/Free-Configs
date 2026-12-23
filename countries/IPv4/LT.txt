@@ -3,4 +3,3 @@
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 1 nodes exiting from Lithuania
 # generated 2026-12-23 01:10 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru19.net:443?security=tls&type=tcp&sni=app.streamru19.net&fp=firefox&flow=xtls-rprx-vision#Lithuania-01%20%E2%94%82%C5%A0iauliai%20%F0%9F%87%B1%F0%9F%87%B9
