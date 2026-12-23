@@ -30,5 +30,3 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0xMiDilIJIZWxzaW5raSDwn4er8J+HriIsICJh
 vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0xMyDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNyIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
 vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&alpn=h2%2Chttp%2F1.1&fp=firefox#Finland-14%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&fp=chrome#Finland-15%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
