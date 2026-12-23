@@ -1,13 +1,8 @@
 {
   "sources": {
     "https://openproxylist.com/v2ray/rawlist/text": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 22,
-          "passed": 2,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 39,
           "passed": 2,
@@ -152,17 +147,17 @@
           "given": 37,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 33,
+          "passed": 3,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 474,
-          "passed": 29,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 450,
           "passed": 43,
@@ -307,17 +302,17 @@
           "given": 1769,
           "passed": 143,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 1891,
+          "passed": 135,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs_tested.txt": {
-      "last_full": "2026-12-22T10:01:26Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 57,
-          "passed": 5,
-          "t": "2026-12-11T05:14:35Z"
-        },
         {
           "given": 126,
           "passed": 9,
@@ -462,17 +457,17 @@
           "given": 903,
           "passed": 64,
           "t": "2026-12-22T10:01:26Z"
+        },
+        {
+          "given": 1028,
+          "passed": 72,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 173,
-          "passed": 74,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 129,
           "passed": 36,
@@ -617,11 +612,16 @@
           "given": 348,
           "passed": 146,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 340,
+          "passed": 128,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/HnCgs/HomayounConfigs/refs/heads/main/configs.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
         {
           "given": 1,
@@ -767,17 +767,17 @@
           "given": 3,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 2,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/vless": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 10674,
-          "passed": 3,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 10795,
           "passed": 4,
@@ -922,17 +922,17 @@
           "given": 11158,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 11149,
+          "passed": 5,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/Mahdi0024/ProxyCollector/master/sub/proxies.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 72,
-          "passed": 5,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 57,
           "passed": 2,
@@ -1077,17 +1077,17 @@
           "given": 481,
           "passed": 30,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 582,
+          "passed": 14,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 1993,
-          "passed": 0,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 1947,
           "passed": 3,
@@ -1232,17 +1232,17 @@
           "given": 1912,
           "passed": 7,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 1855,
+          "passed": 3,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/refs/heads/main/servers/trojan_servers.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 20,
-          "passed": 0,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 20,
           "passed": 0,
@@ -1387,17 +1387,17 @@
           "given": 46,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 9,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/refs/heads/main/servers/vless_servers.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 498,
-          "passed": 0,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 500,
           "passed": 0,
@@ -1542,17 +1542,17 @@
           "given": 555,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 113,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/refs/heads/main/servers/vmess_servers.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 29,
-          "passed": 2,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 24,
           "passed": 2,
@@ -1697,17 +1697,17 @@
           "given": 69,
           "passed": 7,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 22,
+          "passed": 3,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 1,
-          "passed": 0,
-          "t": "2026-12-09T19:59:00Z"
-        },
         {
           "given": 3,
           "passed": 0,
@@ -1852,17 +1852,17 @@
           "given": 2,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 2,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/ShadowException/VPN/refs/heads/main/configs/VPN-cat": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 80,
-          "passed": 0,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 80,
           "passed": 0,
@@ -2007,17 +2007,17 @@
           "given": 80,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 80,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/all_configs.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 2985,
-          "passed": 1,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 3007,
           "passed": 4,
@@ -2162,17 +2162,17 @@
           "given": 3798,
           "passed": 14,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 4051,
+          "passed": 30,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/refs/heads/main/mix/sub.html": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 145,
-          "passed": 0,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 146,
           "passed": 0,
@@ -2317,17 +2317,17 @@
           "given": 150,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 146,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 2447,
-          "passed": 14,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 2505,
           "passed": 6,
@@ -2472,17 +2472,17 @@
           "given": 2314,
           "passed": 45,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 2150,
+          "passed": 46,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 3,
-          "passed": 0,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 9,
           "passed": 0,
@@ -2627,17 +2627,17 @@
           "given": 89,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 80,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/base64.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 27,
-          "passed": 2,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 13,
           "passed": 0,
@@ -2782,6 +2782,11 @@
           "given": 105,
           "passed": 1,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 104,
+          "passed": 2,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
@@ -2841,13 +2846,8 @@
       ]
     },
     "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 141,
-          "passed": 0,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 154,
           "passed": 0,
@@ -2992,17 +2992,17 @@
           "given": 128,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 252,
+          "passed": 1,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS_mobile.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 3,
-          "passed": 0,
-          "t": "2026-12-10T09:21:07Z"
-        },
         {
           "given": 1,
           "passed": 0,
@@ -3147,17 +3147,17 @@
           "given": 19,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 15,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/xray/mix": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 132,
-          "passed": 0,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 132,
           "passed": 1,
@@ -3302,17 +3302,17 @@
           "given": 131,
           "passed": 2,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 135,
+          "passed": 2,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/data/githubmirror/clean/trojan.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 117,
-          "passed": 0,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 111,
           "passed": 0,
@@ -3457,17 +3457,17 @@
           "given": 266,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 226,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/data/githubmirror/clean/vless.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 1353,
-          "passed": 0,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 1104,
           "passed": 1,
@@ -3612,17 +3612,17 @@
           "given": 1189,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 1158,
+          "passed": 1,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/luxxuria/harvester/refs/heads/main/speed_tested.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 26,
-          "passed": 3,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 25,
           "passed": 0,
@@ -3767,17 +3767,17 @@
           "given": 4,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 7,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 785,
-          "passed": 0,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 819,
           "passed": 0,
@@ -3922,17 +3922,17 @@
           "given": 932,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 887,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 7,
-          "passed": 0,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 5,
           "passed": 0,
@@ -4077,17 +4077,17 @@
           "given": 3,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 4,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/mheidari98/.proxy/main/trojan": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 271,
-          "passed": 0,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 265,
           "passed": 0,
@@ -4232,17 +4232,17 @@
           "given": 219,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 221,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/mheidari98/.proxy/main/vless": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 3855,
-          "passed": 9,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 3655,
           "passed": 11,
@@ -4387,6 +4387,11 @@
           "given": 3227,
           "passed": 4,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 3031,
+          "passed": 7,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
@@ -4516,13 +4521,8 @@
       ]
     },
     "https://raw.githubusercontent.com/prominbro/sub/refs/heads/main/212.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 27,
-          "passed": 0,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 27,
           "passed": 0,
@@ -4667,11 +4667,16 @@
           "given": 27,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 27,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
         {
           "given": 4,
@@ -4762,11 +4767,16 @@
           "given": 3,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 1,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
         {
           "given": 1,
@@ -4897,17 +4907,17 @@
           "given": 2,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 28,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/all_valid_proxies.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 1020,
-          "passed": 18,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 937,
           "passed": 19,
@@ -5052,17 +5062,17 @@
           "given": 1117,
           "passed": 13,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 1122,
+          "passed": 18,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/v2FreeHub/v2hub-configs/refs/heads/main/Sub-AutoUpdate": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 449,
-          "passed": 28,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 457,
           "passed": 31,
@@ -5207,17 +5217,17 @@
           "given": 1509,
           "passed": 108,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 1501,
+          "passed": 88,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     },
     "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt": {
-      "last_full": "2026-12-22T18:49:11Z",
+      "last_full": "2026-12-23T01:10:00Z",
       "runs": [
-        {
-          "given": 21,
-          "passed": 0,
-          "t": "2026-12-11T22:56:35Z"
-        },
         {
           "given": 20,
           "passed": 0,
@@ -5362,6 +5372,11 @@
           "given": 21,
           "passed": 0,
           "t": "2026-12-22T18:49:11Z"
+        },
+        {
+          "given": 10,
+          "passed": 0,
+          "t": "2026-12-23T01:10:00Z"
         }
       ]
     }
