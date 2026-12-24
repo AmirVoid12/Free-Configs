@@ -3,8 +3,3 @@
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 3 nodes exiting from Estonia
 # generated 2026-12-24 09:57 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@ee2.relaysurf.icu:8443?encryption=none&security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=ee2.relaysurf.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Estonia-01%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
-
-vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@ee3.relayhub.icu:8443?encryption=none&security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=ee3.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Estonia-02%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
-
-vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@ee1.relayhub.icu:8443?encryption=none&security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=ee1.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Estonia-03%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
