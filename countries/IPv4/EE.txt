@@ -8,7 +8,3 @@ vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@ee2.relaysurf.icu:8443?encryption=n
 vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@ee3.relayhub.icu:8443?encryption=none&security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=ee3.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Estonia-02%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
 
 vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@ee1.relayhub.icu:8443?encryption=none&security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=ee1.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Estonia-03%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
-
-vless://645710cd-317d-420b-bb07-db6620cc65d0@87.232.116.50:443?encryption=none&security=tls&type=grpc&serviceName=67h2o3erm0t9imsj&mode=gun&sni=7sc8q8kwlv0z9d5h.cdn.cachefleet.com&fp=ios#Estonia-04%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
-
-vless://645710cd-317d-420b-bb07-db6620cc65d0@201.10.76.172:443?encryption=none&security=tls&type=grpc&serviceName=67h2o3erm0t9imsj&mode=gun&sni=7sc8q8kwlv0z9d5h.cdn.cachefleet.com&fp=edge#Estonia-05%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA

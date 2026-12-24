@@ -711,12 +711,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiSXJlbGFuZC0xMiDilIJEdWJsaW4g8J+HrvCfh6oiLCAiYWRk
 
 vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@aws32-6220.ir-learn.com:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&sni=aws32-6220.ir-learn.com&alpn=http%2F1.1&fp=chrome#Ireland-13%20%E2%94%82Dublin%20%F0%9F%87%AE%F0%9F%87%AA
 
-vless://8fc5c745-cc94-42f1-b162-9e8c58701ec7@99.80.253.204:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag&sni=aws59-8a46.ir-learn.com&fp=chrome#Ireland-14%20%E2%94%82Dublin%20%F0%9F%87%AE%F0%9F%87%AA
-
-vless://8fc5c745-cc94-42f1-b162-9e8c58701ec7@99.80.253.204:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag&sni=aws59-8a46.ir-learn.com&alpn=http%2F1.1&fp=chrome&headerType=none#Ireland-15%20%E2%94%82Dublin%20%F0%9F%87%AE%F0%9F%87%AA
-
-vless://8fc5c745-cc94-42f1-b162-9e8c58701ec7@99.80.253.204:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag&sni=aws59-8a46.ir-learn.com&alpn=http%2F1.1&fp=chrome#Ireland-16%20%E2%94%82Dublin%20%F0%9F%87%AE%F0%9F%87%AA
-
 vless://50a6b5fc-c9f5-47f3-a419-d5f130afc5d9@aws14-9484.ir-learn.com:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dy9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji&sni=aws14-9484.ir-learn.com&alpn=http%2F1.1&fp=chrome#Ireland-17%20%E2%94%82Dublin%20%F0%9F%87%AE%F0%9F%87%AA
 
 vless://23edfcca-b804-4fbf-a284-f54ca645192c@aws50-3e74.ir-learn.com:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dpk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai&sni=aws50-3e74.ir-learn.com&alpn=http%2F1.1&fp=chrome#Ireland-18%20%E2%94%82Dublin%20%F0%9F%87%AE%F0%9F%87%AA
@@ -792,10 +786,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiQnVsZ2FyaWEtMTIg4pSCU29maWEg8J+Hp/Cfh6wiLCAiYWRk
 vmess://eyJ2IjogIjIiLCAicHMiOiAiQnVsZ2FyaWEtMTMg4pSCU29maWEg8J+Hp/Cfh6wiLCAiYWRkIjogImxldmlrby1iZzIyMzQuc2hvcGluZ2dnZy5pciIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiQnVsZ2FyaWEtMTQg4pSCU29maWEg8J+Hp/Cfh6wiLCAiYWRkIjogIjgyLjIyLjk5LjE1IiwgInBvcnQiOiAiMTEzNzEiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
-
-vless://5dc83196-dc0b-4998-a811-6e678c2db4f0@88.80.147.250:8453?security=tls&type=raw&sni=delivery.msk-video-pro.biz&flow=xtls-rprx-vision#Bulgaria-15%20%E2%94%82Sofia%20%F0%9F%87%A7%F0%9F%87%AC
-
-vless://5dc83196-dc0b-4998-a811-6e678c2db4f0@88.80.150.83:8453?security=tls&type=raw&sni=bg-cam.msk-video-pro.biz&flow=xtls-rprx-vision#Bulgaria-16%20%E2%94%82Sofia%20%F0%9F%87%A7%F0%9F%87%AC
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiSG9uZyBLb25nLTAxIOKUgkhvbmcgS29uZyDwn4et8J+HsCIsICJhZGQiOiAiODcuODMuMTcxLjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogInhtZmhscHkuY29tIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
@@ -901,10 +891,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0xMiDilIJIZWxzaW5raSDwn4er8J+HriIsICJh
 
 vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&fp=chrome#Finland-13%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://479e0867-9fea-4033-bacc-75209b3ee18f@31.76.112.48:444?security=tls&type=ws&host=node2.statepro.org&path=%2F8reo3903end8320&sni=fl.statepro.org#Finland-14%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://14288ba3-e8e7-4287-bd29-992eb1c40958@188.114.98.0:443?security=tls&type=ws&host=ws.holograms.media&path=%2Fws&sni=ws.holograms.media&alpn=http%2F1.1#Finland-15%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
 vmess://eyJ2IjogIjIiLCAicHMiOiAiVHVya2V5LTAxIOKUgklzdGFuYnVsIPCfh7nwn4e3IiwgImFkZCI6ICIxNjguMjIyLjY2LjE3IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiVHVya2V5LTAyIOKUgklzdGFuYnVsIPCfh7nwn4e3IiwgImFkZCI6ICIxNjguMjIyLjY2LjE3IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
@@ -916,8 +902,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiVHVya2V5LTA0IOKUgklzdGFuYnVsIPCfh7nwn4e3IiwgImFk
 vmess://eyJ2IjogIjIiLCAicHMiOiAiVHVya2V5LTA1IOKUgklzdGFuYnVsIPCfh7nwn4e3IiwgImFkZCI6ICIxNjguMjIyLjY2LjE1IiwgInBvcnQiOiAiMTEzNzEiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogImNocm9tZSJ9
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiVHVya2V5LTA2IOKUgklzdGFuYnVsIPCfh7nwn4e3IiwgImFkZCI6ICIxNjguMjIyLjY2LjE3IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
-
-vless://1e6be268-2749-4fc4-4466-7ed1ca34f412@game.celvixo.ir:2087?encryption=none&security=none&type=ws&host=cp.xelzano.ir&path=%2F#Turkey-07%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
 
 vless://72f251fb-46a6-453d-6426-b926beb1867e@game.celvixo.ir:2087?encryption=none&security=none&type=ws&host=cp.xelzano.ir&path=%2F#Turkey-08%20%E2%94%82Istanbul%20%F0%9F%87%B9%F0%9F%87%B7
 
@@ -1138,10 +1122,6 @@ vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@ee2.relaysurf.icu:8443?encryption=n
 vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@ee3.relayhub.icu:8443?encryption=none&security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=ee3.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Estonia-02%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
 
 vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@ee1.relayhub.icu:8443?encryption=none&security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=ee1.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Estonia-03%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
-
-vless://645710cd-317d-420b-bb07-db6620cc65d0@87.232.116.50:443?encryption=none&security=tls&type=grpc&serviceName=67h2o3erm0t9imsj&mode=gun&sni=7sc8q8kwlv0z9d5h.cdn.cachefleet.com&fp=ios#Estonia-04%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
-
-vless://645710cd-317d-420b-bb07-db6620cc65d0@201.10.76.172:443?encryption=none&security=tls&type=grpc&serviceName=67h2o3erm0t9imsj&mode=gun&sni=7sc8q8kwlv0z9d5h.cdn.cachefleet.com&fp=edge#Estonia-05%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiQ3plY2hpYS0wMSDilIJQcmFndWUg8J+HqPCfh78iLCAiYWRkIjogIjkxLjE0Ni4xMjQuOCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
