@@ -38,7 +38,3 @@ vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.248.223:8443?security=tls&typ
 vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@fi2.relayhub.icu:8443?security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=fi2.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Finland-17%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
 vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@fi2.relayhub.icu:8443?security=tls&type=xhttp&host=fi2.relayhub.icu&path=%2Fconnect&mode=packet-up&sni=fi2.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome&packetEncoding=none#Finland-18%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://eb03ddc0-0f69-4190-a1b4-be3653af7a97@213.165.35.216:443?security=tls&type=ws&path=%2Fmedia%2Fws%2F&sni=usersilver.comparecarprices.org&fp=firefox#Finland-19%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://eb03ddc0-0f69-4190-a1b4-be3653af7a97@usersilver.comparecarprices.org:443?security=tls&type=ws&path=%2Fmedia%2Fws%2F&sni=usersilver.comparecarprices.org&fp=firefox#Finland-20%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE

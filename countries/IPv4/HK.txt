@@ -30,9 +30,3 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiSG9uZyBLb25nLTEyIOKUgkhvbmcgS29uZyDwn4et8J+HsCIs
 vmess://eyJ2IjogIjIiLCAicHMiOiAiSG9uZyBLb25nLTEzIOKUgkhvbmcgS29uZyDwn4et8J+HsCIsICJhZGQiOiAiMTUxLjI0Ny40NC4xNSIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiSG9uZyBLb25nLTE0IOKUgkhvbmcgS29uZyDwn4et8J+HsCIsICJhZGQiOiAiMTUxLjI0Ny40NC4xNyIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
-
-trojan://UX82473651@185.14.47.138:443?security=tls&type=tcp&sni=peaceful-lamprey.otter826.click&headerType=none#Hong%20Kong-15%20%E2%94%82Hong%20Kong%20%F0%9F%87%AD%F0%9F%87%B0
-
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?security=tls&type=tcp&sni=peaceful-lamprey.otter826.click#Hong%20Kong-16%20%E2%94%82Hong%20Kong%20%F0%9F%87%AD%F0%9F%87%B0
-
-trojan://UX82473651@185.14.47.138:443?security=tls&type=tcp&sni=peaceful-lamprey.otter826.click&fp=chrome#Hong%20Kong-17%20%E2%94%82Hong%20Kong%20%F0%9F%87%AD%F0%9F%87%B0
