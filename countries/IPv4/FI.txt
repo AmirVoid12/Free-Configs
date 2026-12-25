@@ -1,8 +1,8 @@
 #profile-title: 🇫🇮 AmirVoid12 | Finland | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 20 nodes exiting from Finland
-# generated 2026-12-25 01:15 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+# 15 nodes exiting from Finland
+# generated 2026-12-25 09:55 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
 vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wMSDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNSIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wMiDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNSIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
@@ -13,28 +13,22 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wNCDilIJIZWxzaW5raSDwn4er8J+HriIsICJh
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wNSDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS42IiwgInBvcnQiOiAiMTEzNzEiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wNiDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNyIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
+vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wNiDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS42IiwgInBvcnQiOiAiMTEzNzEiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wNyDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNyIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
+vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wNyDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNyIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wOCDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNyIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&fp=firefox#Finland-09%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wOSDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS4xNyIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0xMCDilIJIZWxzaW5raSDwn4er8J+HriIsICJhZGQiOiAiMTA3LjE0OS4zNS42IiwgInBvcnQiOiAiMTEzNzEiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
+vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@fi2.relayhub.icu:8443?security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=fi2.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Finland-10%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&alpn=h2%2Chttp%2F1.1&fp=firefox#Finland-11%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@fi2.relayhub.icu:8443?encryption=none&security=tls&type=xhttp&host=fi2.relayhub.icu&path=%2Fconnect&mode=packet-up&sni=fi2.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Finland-11%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@fi2.relayhub.icu:8443?encryption=none&security=tls&type=xhttp&host=fi2.relayhub.icu&path=%2Fconnect&mode=packet-up&sni=fi2.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Finland-12%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@fi2.relayhub.icu:8443?security=tls&type=xhttp&host=fi2.relayhub.icu&path=%2Fconnect&mode=packet-up&sni=fi2.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome&packetEncoding=none#Finland-12%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&fp=chrome#Finland-13%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.248.223:8443?encryption=none&security=tls&type=xhttp&host=fi1.relaysurf.icu&path=%2Fconnect&mode=packet-up&sni=fi1.relaysurf.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Finland-13%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.248.223:8443?encryption=none&security=tls&type=xhttp&host=fi1.relaysurf.icu&path=%2Fconnect&mode=packet-up&sni=fi1.relaysurf.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Finland-14%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.248.223:8443?encryption=none&security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=fi1.relaysurf.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Finland-14%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.248.223:8443?encryption=none&security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=fi1.relaysurf.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Finland-15%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.248.223:8443?security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=fi1.relaysurf.icu&alpn=h2%2Chttp%2F1.1&fp=firefox#Finland-16%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@fi2.relayhub.icu:8443?security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=fi2.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Finland-17%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@fi2.relayhub.icu:8443?security=tls&type=xhttp&host=fi2.relayhub.icu&path=%2Fconnect&mode=packet-up&sni=fi2.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome&packetEncoding=none#Finland-18%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
+vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.248.223:8443?security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=fi1.relaysurf.icu&alpn=h2%2Chttp%2F1.1&fp=firefox#Finland-15%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
