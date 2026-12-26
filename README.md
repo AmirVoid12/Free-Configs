@@ -5,11 +5,11 @@
 Free, health-checked proxy subscriptions, rebuilt every 3 hours, **grouped by the country each node really exits from** and named cleanly:
 
 ```
-USA-01 │Kansas 🇺🇸
-Canada-01 │Toronto 🇨🇦
+🇦🇹 Austria │ Vienna (1)
+🇦🇹 Austria │ Vienna (2)
 ```
 
-`US-01` is the fastest node in the United States. The same node keeps the same rank across its variants.
+`(1)` is the fastest config of that city. The same node keeps the same number across its variants.
 
 ## Subscriptions
 
@@ -163,7 +163,7 @@ MIT, see [LICENSE](LICENSE). Use responsibly and within the law where you live.
 
 `countries/IPv4/XX.txt` and `countries/IPv6/XX.txt` hold at most 20 best nodes per country. `configs.txt` is IPv4 only. `stable.txt` lists nodes that passed at least 80% of the last builds (needs 3 builds of history). A node whose country cannot be confirmed is published as Unknown.
 
-Every surviving node is measured through the node itself: median latency and jitter, download and upload. Hard floors (env-overridable): download >= 500 KB/s, upload >= 200 KB/s, median latency <= 1500 ms, jitter at most equal to the latency. A node under a floor is not published, even if a country then has fewer than 20. Inside a country configs are ranked by a composite score (0.30 stability, 0.25 download, 0.25 upload, 0.10 latency, 0.10 jitter, normalised within the run), so a node with huge download but almost no upload does not come first. All tests run on GitHub servers, **not inside Iran**, so speed on Iranian ISPs can differ.
+Every surviving node is measured through the node itself: median latency and jitter, download and upload. Hard floors (env-overridable): download >= 1500 KB/s, upload >= 500 KB/s, median latency <= 1000 ms, jitter at most 0.6 of the latency. A node under a floor is not published, even if a country then has fewer than 20. Inside a country configs are ranked by a composite score (0.30 stability, 0.25 download, 0.25 upload, 0.10 latency, 0.10 jitter, normalised within the run), so a node with huge download but almost no upload does not come first. All tests run on GitHub servers, **not inside Iran**, so speed on Iranian ISPs can differ.
 
 ## Test from inside Iran (free)
 

@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import base64
 import glob
+import json
 import os
 import sys
 
@@ -51,6 +52,24 @@ def decide(checked: list[str], alive: set[str]) -> set[str] | None:
     if survivors < min(MIN_KEEP, max(len(checked) // 2, 1)) or survivors / max(len(checked), 1) < MIN_SURVIVE_RATIO:
         return None
     return dead
+
+
+def refresh_index(path: str = "countries/index.json") -> None:
+    """Keep the per-country counts true after lines were removed."""
+    if not os.path.isfile(path):
+        return
+    with open(path, encoding="utf-8") as fh:
+        index = json.load(fh)
+    for entry in index["countries"]:
+        count = 0
+        for name in glob.glob(f"countries/*/{entry['code']}.txt"):
+            with open(name, encoding="utf-8") as fh:
+                count += len(links_in(fh.read()))
+        entry["nodes"] = entry["configs"] = count
+    index["countries"] = [e for e in index["countries"] if e["configs"]]
+    index["total_configs"] = sum(e["configs"] for e in index["countries"])
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(json.dumps(index, ensure_ascii=False, indent=2) + "\n")
 
 
 def main() -> int:
@@ -102,6 +121,7 @@ def main() -> int:
             if path in ("configs.txt", "configs_plain.txt") and os.path.isfile(twin):
                 with open(twin, "w", encoding="utf-8", newline="\n") as fh:
                     fh.write(base64.b64encode(new.encode()).decode())
+    refresh_index()
     print(f"watchdog: removed {len(dead)} dead configs")
     return 0
 

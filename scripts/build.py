@@ -735,6 +735,11 @@ def _publish(rows: list[dict], info: dict, sample_report: dict, sources: list[st
     arranged = geo.arrange(healthy, located)
     keep = [i for i, rank in enumerate(arranged.ranks) if rank <= MAX_PER_COUNTRY]
     arranged = geo.Arranged(*([column[i] for i in keep] for column in arranged))
+    # Unknown exit country means no honest name: leave those out.
+    keep = [i for i, code in enumerate(arranged.codes) if code != geo.UNKNOWN]
+    arranged = geo.Arranged(*([column[i] for i in keep] for column in arranged))
+    order = geo.group_cities(arranged, [cities.get(id(n), "") for n in arranged.nodes])
+    arranged = geo.Arranged(*([column[i] for i in order] for column in arranged))
     healthy = arranged.nodes
     stable = [stability.is_stable(history, node) for node in arranged.nodes]
 
@@ -802,7 +807,10 @@ def _publish(rows: list[dict], info: dict, sample_report: dict, sources: list[st
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     write_text(
         os.path.join(OUTPUT_DIR, STABLE_FILE),
-        "\n".join([f"#profile-title: {geo.GITHUB_ID} | Stable", "\n\n".join(stable_links)]) + "\n",
+        "\n".join([f"#profile-title: {geo.GITHUB_ID} | Stable",
+                   f"#profile-update-interval: {UPDATE_INTERVAL_DAYS}",
+                   f"#profile-web-page-url: {PROFILE_PAGE}",
+                   "\n\n".join(stable_links)]) + "\n",
     )
     write_plain(plain_links, counts, sources)
     countries_ready = os.path.exists(base64_path) and os.path.exists(
@@ -816,7 +824,11 @@ def _publish(rows: list[dict], info: dict, sample_report: dict, sources: list[st
     # rewrite the files and commit every day even when nothing actually
     # changed. The base64 file and the country files must exist too, or a
     # deleted one would never come back.
-    if countries_ready and signature(main_links) == signature(existing_links(output_path)):
+    import glob
+    committed_v6 = [l for p in glob.glob(os.path.join(OUTPUT_DIR, COUNTRIES_DIR, "IPv6", "*.txt"))
+                    for l in existing_links(p)]
+    if (countries_ready and signature(main_links) == signature(existing_links(output_path))
+            and signature([l for l in links if family(l) == "IPv6"]) == signature(committed_v6)):
         print(f"{OUTPUT_FILE} already up to date ({len(links)} configs); not rewriting")
         update_readmes(entries)
         return 0

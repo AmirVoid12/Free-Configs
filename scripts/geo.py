@@ -8,11 +8,10 @@ it" through the node itself. This module turns that into what gets published:
   node first inside a country),
 * one short, readable name per config:
 
-      🇺🇸 US-01 | F&F | AmirVoid12
-      ^flag ^code-rank | ^variant | ^GitHub ID
+      🇦🇹 Austria │ Vienna (1)
 
-  A node keeps one rank across all its variants, so "US-01" is the same node in
-  three flavours, and the first one is the fastest in that country,
+  A node keeps one number across all its variants; (1) is the best node of
+  that city,
 * one subscription file per country, and a table of them for the README.
 
 Everything here is pure data and string handling -- no network, no Xray -- so it
@@ -23,6 +22,7 @@ Change the GitHub ID shown in every config name in one place: GITHUB_ID.
 
 from __future__ import annotations
 
+import re
 from typing import NamedTuple
 
 # Shown at the end of every config name and in every profile title.
@@ -209,15 +209,27 @@ def variant_labels(prefixes: list[str]) -> list[str]:
     return labels
 
 
-SHORT_NAMES = {"US": "USA", "GB": "UK", "AE": "UAE"}
+def clean_name(code: str, number: int, label: str = "", city: str = "") -> str:
+    """``🇦🇹 Austria │ Vienna (1)``. ``label`` tells variants apart and is only
+    shown for the IPv6 one (or a later one)."""
+    name = f"{flag(code)} {country_name(code)}"
+    if city:
+        name += f" │ {city}"
+    name += f" ({number})"
+    return f"{name} · {label}" if label else name
 
 
-def clean_name(code: str, rank: int, width: int, label: str, city: str = "") -> str:
-    """``USA-01 │Kansas 🇺🇸``: country, rank, city, flag. ``label`` tells
-    variants apart and is only shown for the IPv6 one (or a later one)."""
-    where = UNKNOWN_NAME if code == UNKNOWN else SHORT_NAMES.get(code, country_name(code))
-    name = f"{where}-{rank:0{width}d} │{city or where} {flag(code)}"
-    return f"{name} {label}" if label else name
+def group_cities(arranged: Arranged, cities: list[str]) -> list[int]:
+    """Indexes of ``arranged.nodes`` with the nodes of one city side by side.
+    Countries keep their order; cities follow their best node."""
+    first: dict[tuple[str, str], int] = {}
+    for i, key in enumerate(zip(arranged.codes, cities)):
+        first.setdefault(key, i)
+    country: dict[str, int] = {}
+    for i, code in enumerate(arranged.codes):
+        country.setdefault(code, i)
+    return sorted(range(len(cities)), key=lambda i: (
+        country[arranged.codes[i]], first[arranged.codes[i], cities[i]], i))
 
 
 def name_published(published: list, arranged: Arranged, prefixes: list[str],
@@ -239,37 +251,40 @@ def name_published(published: list, arranged: Arranged, prefixes: list[str],
     elif len(owners) != len(published):
         raise ValueError("owners do not match published")
     labels = variant_labels(prefixes)
-    per_country: dict[str, int] = {}
-    for code in arranged.codes:
-        per_country[code] = per_country.get(code, 0) + 1
-    width = max(2, len(str(max(per_country.values(), default=1))))
-
+    numbers: dict[tuple[str, str], int] = {}
+    node_number: dict[int, int] = {}
+    first_config: dict[int, int] = {}
     codes: list[str] = []
     for index, config in enumerate(published):
         node_index = owners[index]
-        variant = index - owners.index(node_index)
+        variant = index - first_config.setdefault(node_index, index)
         code = arranged.codes[node_index]
+        city = cities[node_index] if cities else ""
+        if node_index not in node_number:
+            numbers[code, city] = numbers.get((code, city), 0) + 1
+            node_number[node_index] = numbers[code, city]
         # The first variant carries no label; the others need one to differ.
         label = "" if variant == 0 else labels[variant].split()[0]
-        city = cities[node_index] if cities else ""
-        config.tag = clean_name(code, arranged.ranks[node_index], width, label, city)
+        config.tag = clean_name(code, node_number[node_index], label, city)
         codes.append(code)
     return codes
+
+
+_TAG = re.compile(r"^(\S+) .+ \(\d+\)(?: · .+)?$")
 
 
 def country_of_tag(tag: str) -> str:
     """The country code a name made by :func:`clean_name` carries, or ""
     for a name that was not."""
-    head, sep, _ = tag.partition(" │")
-    where, dash, rank = head.rpartition("-")
-    if not (sep and dash and rank.isdigit()):
+    match = _TAG.match(tag)
+    if not match:
         return ""
-    if where == UNKNOWN_NAME:
+    mark = match.group(1)
+    if mark == UNKNOWN_FLAG:
         return UNKNOWN
-    for code in {**COUNTRY_NAMES, **SHORT_NAMES}:
-        if where in (SHORT_NAMES.get(code), COUNTRY_NAMES.get(code)):
-            return code
-    return where if is_country_code(where) else ""
+    if len(mark) == 2 and all(0x1F1E6 <= ord(c) <= 0x1F1FF for c in mark):
+        return "".join(chr(ord(c) - 0x1F1E6 + ord("A")) for c in mark)
+    return ""
 
 
 def link_without_name(link: str) -> str:
