@@ -24,5 +24,3 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiRmlubGFuZC0wOSDilIJIZWxzaW5raSDwn4er8J+HriIsICJh
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.248.223:8443?encryption=none&security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=fi1.relaysurf.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Finland-10%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.248.223:8443?security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=fi1.relaysurf.icu&fp=chrome#Finland-11%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.4.34:443?encryption=none&security=tls&type=xhttp&host=bc28780a.ferrin.uk&path=%2Ffi&mode=stream-one&sni=bc28780a.ferrin.uk&fp=firefox#Finland-12%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE

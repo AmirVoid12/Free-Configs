@@ -663,8 +663,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiSXJlbGFuZC0wOCDilIJEdWJsaW4g8J+HrvCfh6oiLCAiYWRk
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiSXJlbGFuZC0wOSDilIJEdWJsaW4g8J+HrvCfh6oiLCAiYWRkIjogIjE0OS4zNC4yNDMuMjQ0IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
-vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@aws32-6220.ir-learn.com:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&sni=aws32-6220.ir-learn.com&alpn=http%2F1.1&fp=chrome#Ireland-10%20%E2%94%82Dublin%20%F0%9F%87%AE%F0%9F%87%AA
-
 vmess://eyJ2IjogIjIiLCAicHMiOiAiSXJlbGFuZC0xMSDilIJEdWJsaW4g8J+HrvCfh6oiLCAiYWRkIjogIjE0OS4zNC4yNDMuMjQ0IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiSXJlbGFuZC0xMiDilIJEdWJsaW4g8J+HrvCfh6oiLCAiYWRkIjogIjE1MS4yNDUuMTQ5LjE3IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
@@ -676,10 +674,6 @@ vless://9dd9257b-60a9-4f6d-82e8-a24674aa1f86@52.210.159.34:443?encryption=none&s
 vless://23edfcca-b804-4fbf-a284-f54ca645192c@aws50-3e74.ir-learn.com:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dpk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai&sni=aws50-3e74.ir-learn.com&alpn=http%2F1.1&fp=chrome#Ireland-15%20%E2%94%82Dublin%20%F0%9F%87%AE%F0%9F%87%AA
 
 vless://50a6b5fc-c9f5-47f3-a419-d5f130afc5d9@aws14-9484.ir-learn.com:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dy9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji&sni=aws14-9484.ir-learn.com&alpn=http%2F1.1&fp=chrome#Ireland-16%20%E2%94%82Dublin%20%F0%9F%87%AE%F0%9F%87%AA
-
-vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@40.180.36.153:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&sni=aws32-6220.ir-learn.com&alpn=http%2F1.1#Ireland-17%20%E2%94%82Dublin%20%F0%9F%87%AE%F0%9F%87%AA
-
-vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@40.180.36.153:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&sni=aws32-6220.ir-learn.com&alpn=http%2F1.1&fp=chrome#Ireland-18%20%E2%94%82Dublin%20%F0%9F%87%AE%F0%9F%87%AA
 
 vless://9dd9257b-60a9-4f6d-82e8-a24674aa1f86@52.210.159.34:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Ds6878jcbfkaf2q39dlkwta071mrl6pbbxw5hb2oaq6h7g804vabf3w64ztw4y8vg&sni=aws77-6ead.ir-learn.com&alpn=http%2F1.1&fp=chrome&packetEncoding=xudp#Ireland-19%20%E2%94%82Dublin%20%F0%9F%87%AE%F0%9F%87%AA
 
@@ -863,8 +857,6 @@ vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.248.223:8443?encryption=none&
 
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.248.223:8443?security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=fi1.relaysurf.icu&fp=chrome#Finland-11%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
 
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.4.34:443?encryption=none&security=tls&type=xhttp&host=bc28780a.ferrin.uk&path=%2Ffi&mode=stream-one&sni=bc28780a.ferrin.uk&fp=firefox#Finland-12%20%E2%94%82Helsinki%20%F0%9F%87%AB%F0%9F%87%AE
-
 vmess://eyJ2IjogIjIiLCAicHMiOiAiQnVsZ2FyaWEtMDEg4pSCU29maWEg8J+Hp/Cfh6wiLCAiYWRkIjogIjgyLjIyLjk5LjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiQnVsZ2FyaWEtMDIg4pSCU29maWEg8J+Hp/Cfh6wiLCAiYWRkIjogIjgyLjIyLjk5LjYiLCAicG9ydCI6ICIxMTM3MSIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
@@ -993,21 +985,11 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiQ29sb21iaWEtMDYg4pSCQm9nb3RhIPCfh6jwn4e0IiwgImFk
 
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@132.243.65.220:8443?encryption=none&security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=ee3.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Estonia-01%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
 
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@132.243.65.36:8443?security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=ee1.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=firefox#Estonia-02%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
-
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@132.243.65.36:8443?encryption=none&security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=ee1.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Estonia-03%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
-
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@132.243.65.76:8443?encryption=none&security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=ee2.relaysurf.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Estonia-04%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
 
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@132.243.65.76:8443?encryption=none&security=tls&type=xhttp&host=132.243.65.76&path=%2Fconnect&mode=packet-up&sni=ee2.relaysurf.icu&fp=firefox#Estonia-05%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
 
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@132.243.65.36:8443?encryption=none&security=tls&type=xhttp&host=132.243.65.36&path=%2Fconnect&mode=packet-up&sni=ee1.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=firefox#Estonia-06%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
-
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@132.243.65.220:8443?encryption=none&security=tls&type=xhttp&host=132.243.65.220&path=%2Fconnect&mode=packet-up&sni=ee3.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=chrome#Estonia-07%20%E2%94%82Tallinn%20%F0%9F%87%AA%F0%9F%87%AA
-
-vless://05b8bddf-ff28-4504-b12a-33df21f52319@germanyhetz.onlineblog.ir:443?encryption=none&security=tls&type=httpupgrade&host=germanyhetz.onlineblog.ir&sni=germanyhetz.onlineblog.ir&fp=chrome&packetEncoding=xudp#Estonia-08%20%E2%94%82Estonia%20%F0%9F%87%AA%F0%9F%87%AA
-
-vless://05b8bddf-ff28-4504-b12a-33df21f52319@2.27.243.120:443?encryption=none&security=tls&type=httpupgrade&path=%2F&sni=germanyhetz.onlineblog.ir&fp=chrome#Estonia-09%20%E2%94%82Estonia%20%F0%9F%87%AA%F0%9F%87%AA
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiSHVuZ2FyeS0wMSDilIJWZWxlbmNlIPCfh63wn4e6IiwgImFkZCI6ICI4Ny4yMjkuMzUuOCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
@@ -1094,12 +1076,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAiR3JlZWNlLTA0IOKUgkF0aGVucyDwn4es8J+HtyIsICJhZGQi
 vmess://eyJ2IjogIjIiLCAicHMiOiAiR3JlZWNlLTA1IOKUgkF0aGVucyDwn4es8J+HtyIsICJhZGQiOiAiODIuNDcuMTc5LjE3IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
 vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?security=none&type=ws&host=uae.unixzone.us&path=%2F&fp=chrome#UAE-01%20%E2%94%82Dubai%20%F0%9F%87%A6%F0%9F%87%AA
-
-vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?security=false&type=ws&path=%2F&fp=chrome#UAE-02%20%E2%94%82Dubai%20%F0%9F%87%A6%F0%9F%87%AA
-
-vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?security=none&type=ws&host=uae.unixzone.us&path=%2F&sni=uae.unixzone.us#UAE-03%20%E2%94%82Dubai%20%F0%9F%87%A6%F0%9F%87%AA
-
-vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?security=none&type=ws&host=uae.unixzone.us&path=%2F&fp=firefox#UAE-04%20%E2%94%82Dubai%20%F0%9F%87%A6%F0%9F%87%AA
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAiQ3plY2hpYS0wMSDilIJQcmFndWUg8J+HqPCfh78iLCAiYWRkIjogIjkxLjE0Ni4xMjQuOCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
