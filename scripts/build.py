@@ -708,6 +708,7 @@ def _publish(rows: list[dict], info: dict, sample_report: dict, sources: list[st
     if real_run:
         history = stability.update(history, tested, healthy)
 
+    scores: dict[int, int] = {}
     if measured:
         # TASK 5: hard floors, then the composite score inside the run.
         floors: dict = {}
@@ -722,6 +723,8 @@ def _publish(rows: list[dict], info: dict, sample_report: dict, sources: list[st
             if reason != "ranked":
                 counts[f"dropped_{reason}"] = number
         order = [m["i"] for m in ranked]
+        # 0-100, relative to the other nodes of this run.
+        scores = {id(healthy[m["i"]]): min(100, round(m["score"] * 100)) for m in ranked}
         report.stage("above quality floors", len(order))
         print(f"  {len(order)}/{len(healthy)} above the quality floors")
     else:
@@ -757,12 +760,14 @@ def _publish(rows: list[dict], info: dict, sample_report: dict, sources: list[st
 
     owners = transform.published_owners(arranged.nodes)
     codes = geo.name_published(published, arranged, [v.prefix_name for v in transform.VARIANTS],
-                               [cities.get(id(node), "") for node in arranged.nodes], owners)
+                               [cities.get(id(node), "") for node in arranged.nodes], owners,
+                               [scores.get(id(node)) for node in arranged.nodes])
     links = [node.to_link() for node in published]
     # The plain output: the healthy nodes exactly as tested, named like the rest.
     plain_published = transform.plain_nodes(arranged.nodes, counts)
     geo.name_published(plain_published, arranged, [""],
-                       [cities.get(id(node), "") for node in arranged.nodes])
+                       [cities.get(id(node), "") for node in arranged.nodes],
+                       scores=[scores.get(id(node)) for node in arranged.nodes])
     plain_links = [node.to_link() for node in plain_published]
     entries = country_entries(links, codes, variants, owners)
     counts["country_summary"] = " · ".join(

@@ -5,11 +5,27 @@
 Free, health-checked proxy subscriptions, rebuilt every 3 hours, **grouped by the country each node really exits from** and named cleanly:
 
 ```
-🇦🇹 Austria │ Vienna (1)
-🇦🇹 Austria │ Vienna (2)
+🇦🇹 Austria │ Vienna (1) ⭐92
+🇦🇹 Austria │ Vienna (2) ⭐85
 ```
 
 `(1)` is the fastest config of that city. The same node keeps the same number across its variants.
+
+## Config score
+
+Every config gets a score from the build system, shown after ⭐ in its name (0 to 100, higher is better).
+
+| Measure | Weight |
+| --- | ---: |
+| Stability across runs | 30% |
+| Download speed | 25% |
+| Upload speed | 25% |
+| Latency | 10% |
+| Jitter | 10% |
+
+- `(1)` is the highest-scored config of its city. Countries are listed alphabetically.
+- The score compares the nodes of one build with each other, so it can change from build to build.
+- Tests run on GitHub servers, not inside Iran.
 
 ## Subscriptions
 
@@ -85,7 +101,7 @@ The table is rewritten by every build. Nodes whose country could not be determin
 2. **Transform** every node: Cloudflare-only, TLS, fixed endpoints, masking parameters, several published variants (`scripts/transform.py`).
 3. **Health check** each node through a real Xray-core, several rounds, from the build machine (`scripts/healthcheck.py`).
 4. **Locate** every healthy node by its real exit IP (see below).
-5. **Arrange and name**: biggest country first, fastest node first inside a country, one clean name per config (`scripts/geo.py`).
+5. **Arrange and name**: countries alphabetically, best-scored node first inside a city, one clean name with a score per config (`scripts/geo.py`).
 6. **Publish** `configs.txt`, `configs_base64.txt`, `countries/IPv4|IPv6/XX.txt` and the tables above, and commit them.
 
 A GitHub Action runs this every 3 hours (`.github/workflows/build.yml`) and can be started by hand from the Actions tab.

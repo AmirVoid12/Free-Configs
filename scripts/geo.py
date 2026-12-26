@@ -155,8 +155,8 @@ def arrange(healthy: list, located: dict[int, str], max_per_server: int = MAX_PE
     """Order ``healthy`` country by country.
 
     ``located`` maps an index into ``healthy`` to a country code; a missing
-    index is an unknown country. The biggest country comes first (ties broken
-    by code), unknown last. Inside a country the incoming order is kept, which
+    index is an unknown country. Countries are in alphabetical order, unknown
+    last. Inside a country the incoming order is kept, which
     is the health check's fastest-first order -- so rank 1 is the fastest node
     that country has.
     """
@@ -164,7 +164,7 @@ def arrange(healthy: list, located: dict[int, str], max_per_server: int = MAX_PE
     sizes: dict[str, int] = {}
     for code in codes:
         sizes[code] = sizes.get(code, 0) + 1
-    country_order = sorted(sizes, key=lambda c: (c == UNKNOWN, -sizes[c], c))
+    country_order = sorted(sizes, key=lambda c: (c == UNKNOWN, country_name(c), c))
     place = {code: position for position, code in enumerate(country_order)}
     order = sorted(range(len(healthy)), key=lambda i: (place[codes[i]], i))
     # A country must not be twenty copies of one server: keep the best
@@ -209,13 +209,16 @@ def variant_labels(prefixes: list[str]) -> list[str]:
     return labels
 
 
-def clean_name(code: str, number: int, label: str = "", city: str = "") -> str:
+def clean_name(code: str, number: int, label: str = "", city: str = "",
+               score: int | None = None) -> str:
     """``🇦🇹 Austria │ Vienna (1)``. ``label`` tells variants apart and is only
     shown for the IPv6 one (or a later one)."""
     name = f"{flag(code)} {country_name(code)}"
     if city:
         name += f" │ {city}"
     name += f" ({number})"
+    if score is not None:
+        name += f" ⭐{score}"
     return f"{name} · {label}" if label else name
 
 
@@ -233,7 +236,8 @@ def group_cities(arranged: Arranged, cities: list[str]) -> list[int]:
 
 
 def name_published(published: list, arranged: Arranged, prefixes: list[str],
-                   cities: list[str] | None = None, owners: list[int] | None = None) -> list[str]:
+                   cities: list[str] | None = None, owners: list[int] | None = None,
+                   scores: list[int | None] | None = None) -> list[str]:
     """Give every published config its clean name; returns the codes used.
 
     ``published`` is what transform.finalise made from ``arranged.nodes``: each
@@ -265,12 +269,13 @@ def name_published(published: list, arranged: Arranged, prefixes: list[str],
             node_number[node_index] = numbers[code, city]
         # The first variant carries no label; the others need one to differ.
         label = "" if variant == 0 else labels[variant].split()[0]
-        config.tag = clean_name(code, node_number[node_index], label, city)
+        config.tag = clean_name(code, node_number[node_index], label, city,
+                                scores[node_index] if scores else None)
         codes.append(code)
     return codes
 
 
-_TAG = re.compile(r"^(\S+) .+ \(\d+\)(?: · .+)?$")
+_TAG = re.compile(r"^(\S+) .+ \(\d+\)(?: ⭐\d+)?(?: · .+)?$")
 
 
 def country_of_tag(tag: str) -> str:
