@@ -20,10 +20,10 @@ def _env(name: str, default: float) -> float:
         return default
 
 
-MIN_DOWN_KBPS = _env("MIN_DOWN_KBPS", 1500)
-MIN_UP_KBPS = _env("MIN_UP_KBPS", 500)
-MAX_LATENCY_MS = _env("MAX_LATENCY_MS", 1000)
-MAX_JITTER_RATIO = _env("MAX_JITTER_RATIO", 0.6)    # jitter / latency
+MIN_DOWN_KBPS = _env("MIN_DOWN_KBPS", 500)
+MIN_UP_KBPS = _env("MIN_UP_KBPS", 200)
+MAX_LATENCY_MS = _env("MAX_LATENCY_MS", 1500)
+MAX_JITTER_RATIO = _env("MAX_JITTER_RATIO", 1.0)    # jitter / latency
 
 
 def floor_problem(m: dict) -> str | None:
