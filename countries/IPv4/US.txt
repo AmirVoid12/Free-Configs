@@ -21,8 +21,6 @@ vless://1966b41c-2b1d-4377-96b4-be1fcf9d7adf@32.190.223.207:443?encryption=none&
 
 vless://9015c509-fcfe-46b9-b417-cebac4a0273b@52.32.174.95:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dai6vmhp33s654tgkqkt6iswsb1v3p4my2ootmzy8tpuo7wuxc5j18t30a5aldjud&sni=aws36-dec3.ir-learn.com&alpn=http%2F1.1&fp=chrome&packetEncoding=xudp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%E2%94%82%20Boardman%20%283%29%20%E2%AD%9084
 
-vless://9015c509-fcfe-46b9-b417-cebac4a0273b@aws36-dec3.ir-learn.com:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dai6vmhp33s654tgkqkt6iswsb1v3p4my2ootmzy8tpuo7wuxc5j18t30a5aldjud&sni=aws36-dec3.ir-learn.com&alpn=http%2F1.1&fp=chrome&packetEncoding=xudp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%E2%94%82%20Boardman%20%284%29%20%E2%AD%9081
-
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcyDilIIgU2VhdHRsZSAoMSkg4q2QODUiLCAiYWRkIjogIjE3My4yMzIuMjAxLjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcyDilIIgU2VhdHRsZSAoMikg4q2QODQiLCAiYWRkIjogIjE3My4yMzIuMjAxLjE1IiwgInBvcnQiOiAiMTEzNzEiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
