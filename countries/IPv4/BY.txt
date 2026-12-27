@@ -1,6 +1,0 @@
-#profile-title: 🇧🇾 AmirVoid12 | Belarus | PattNG / PattN
-#profile-update-interval: 1
-#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from Belarus
-# generated 2026-12-26 23:52 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?encryption=none&security=none&type=xhttp&path=%2F&mode=auto&packetEncoding=xudp#%F0%9F%87%A7%F0%9F%87%BE%20Belarus%20%E2%94%82%20Minsk%20%281%29%20%E2%AD%9036
