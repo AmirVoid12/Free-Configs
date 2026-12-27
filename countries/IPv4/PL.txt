@@ -35,8 +35,4 @@ vless://96d5b5b4-31c1-40ab-b9c8-ce1a8c7f2c0f@138.124.242.87:10444?security=tls&t
 
 vless://96d5b5b4-31c1-40ab-b9c8-ce1a8c7f2c0f@138.124.242.87:10444?encryption=none&security=tls&type=grpc&serviceName=api.v0e5d&sni=docs.mediadocs.online&alpn=h2&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2816%29%20%E2%AD%9040
 
-vless://a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9@pl.puflino.com:443?encryption=none&security=tls&type=tcp&sni=pl.edgyeft.uk&alpn=h2%2Chttp%2F1.1&fp=unsafe#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2817%29%20%E2%AD%9038
-
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.56.117:8443?security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=pl1.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2818%29%20%E2%AD%9036
-
-vless://a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9@pl.puflino.com:443?security=tls&type=tcp&host=pl.puflino.com&path=%2F&sni=pl.edgyeft.uk&alpn=h2%2Chttp%2F1.1&fp=unsafe&headerType=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2819%29%20%E2%AD%9035
