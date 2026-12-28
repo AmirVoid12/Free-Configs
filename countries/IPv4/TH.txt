@@ -1,6 +1,0 @@
-#profile-title: 🇹🇭 AmirVoid12 | Thailand | PattNG / PattN
-#profile-update-interval: 1
-#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from Thailand
-# generated 2026-12-27 19:35 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HufCfh60gVGhhaWxhbmQg4pSCIEJhbmdrb2sgKDEpIOKtkDE2IiwgImFkZCI6ICI4LjIxMy4xOTUuMzgiLCAicG9ydCI6ICIzMTY3NCIsICJpZCI6ICI1OWNiNDU0Ny05MGRmLTRhNDItODBhOS1mNjEwZDE1YjAzMjMiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIi8xMTEiLCAidGxzIjogIm5vbmUiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
