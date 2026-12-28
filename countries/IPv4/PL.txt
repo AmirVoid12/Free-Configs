@@ -21,16 +21,8 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7EgUG9sYW5kIOKUgiBXYXJzYXcgKDgpIOKtkDQ3
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7EgUG9sYW5kIOKUgiBXYXJzYXcgKDkpIOKtkDQ2IiwgImFkZCI6ICIxNzguOTUuMjI0LjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7EgUG9sYW5kIOKUgiBXYXJzYXcgKDEwKSDirZA0NiIsICJhZGQiOiAiODQuMjAuNC44NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
-
 vless://96d5b5b4-31c1-40ab-b9c8-ce1a8c7f2c0f@138.124.242.87:10444?encryption=none&security=tls&type=grpc&serviceName=api.v0e5d&sni=docs.mediadocs.online&alpn=h2&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2811%29%20%E2%AD%9045
-
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7EgUG9sYW5kIOKUgiBXYXJzYXcgKDEyKSDirZA0NCIsICJhZGQiOiAiODQuMjAuNC44NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vless://96d5b5b4-31c1-40ab-b9c8-ce1a8c7f2c0f@138.124.242.87:10444?security=tls&type=grpc&serviceName=api.v0e5d&sni=docs.mediadocs.online&alpn=h2&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2813%29%20%E2%AD%9044
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7EgUG9sYW5kIOKUgiBXYXJzYXcgKDE0KSDirZA0MyIsICJhZGQiOiAiODQuMjAuNC44NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
-
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.56.117:8443?security=tls&type=xhttp&path=%2Fconnect&mode=packet-up&sni=pl1.relayhub.icu&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2815%29%20%E2%AD%9043
-
-vless://42e7accd-8b78-4265-8ad9-79e6f60e9916@31.77.113.31:443?encryption=none&security=tls&type=grpc&serviceName=%2Fgrpc&sni=pl2.cdnconnect.org&alpn=h2&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2817%29%20%E2%AD%9040

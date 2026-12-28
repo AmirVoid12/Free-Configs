@@ -3,4 +3,3 @@
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 1 nodes exiting from Indonesia
 # generated 2026-12-28 00:44 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://d50a4001-5263-4e79-be17-9a8e39aa2bcc@23.27.98.35:443?security=tls&type=tcp&sni=ins.burmy.xyz&fp=chrome&flow=xtls-rprx-vision#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%E2%94%82%20Jakarta%20%281%29%20%E2%AD%9042
