@@ -5,12 +5,6 @@
 # generated 2026-12-28 00:44 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HqPCfh78gQ3plY2hpYSDilIIgUHJhZ3VlICgxKSDirZA0NyIsICJhZGQiOiAiOTEuMTQ2LjEyNC44IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@81.2.237.88:8443?encryption=none&security=tls&type=tcp&sni=arubcheck2.footballfantasyforum.com&alpn=h2%2Chttp%2F1.1&fp=chrome&headerType=none#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%E2%94%82%20Prague%20%282%29%20%E2%AD%9038
-
-vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@arubcheck2.footballfantasyforum.com:8443?encryption=none&security=tls&type=tcp&sni=arubcheck2.footballfantasyforum.com&alpn=h2%2Chttp%2F1.1&fp=chrome&headerType=none#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%E2%94%82%20Prague%20%283%29%20%E2%AD%9038
-
-vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@arubcheck2.footballfantasyforum.com:8443?security=tls&type=tcp&host=arubcheck2.footballfantasyforum.com&path=%2F&sni=arubcheck2.footballfantasyforum.com&alpn=h2%2Chttp%2F1.1&fp=chrome&headerType=none#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%E2%94%82%20Prague%20%284%29%20%E2%AD%9038
-
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HqPCfh78gQ3plY2hpYSDilIIgUHJhZ3VlICg1KSDirZAzNiIsICJhZGQiOiAiOTEuMTQ2LjEyNC44IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HqPCfh78gQ3plY2hpYSDilIIgUHJhZ3VlICg2KSDirZAzNiIsICJhZGQiOiAiOTEuMTQ2LjEyNC44IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
