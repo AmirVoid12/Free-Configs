@@ -33,12 +33,8 @@ vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.56.117:8443?security=tls&type
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7EgUG9sYW5kIOKUgiBXYXJzYXcgKDE1KSDirZA0MyIsICJhZGQiOiAiODQuMjAuNC44NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vless://786a8581-f9a3-4511-826f-8de315de4e52@179.253.95.106:2053?security=tls&type=xhttp&host=streamlive.portal-guard.com&path=%2Fassets%2Fstream-7e92c4%2F&mode=auto&sni=streamlive.portal-guard.com&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2816%29%20%E2%AD%9042
-
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7EgUG9sYW5kIOKUgiBXYXJzYXcgKDE3KSDirZA0MSIsICJhZGQiOiAiODQuMjAuNC44NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7EgUG9sYW5kIOKUgiBXYXJzYXcgKDE4KSDirZA0MSIsICJhZGQiOiAiODQuMjAuNC44NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.56.117:8443?security=tls&type=xhttp&path=%2Fconnect&sni=pl1.relayhub.icu&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2819%29%20%E2%AD%9041
-
-vless://932fc3dd-5fb7-439b-8a2f-22280fdcea86@179.253.95.181:2053?encryption=none&security=tls&type=xhttp&host=streamlive.portal-guard.com&path=%2Fassets%2Fstream-7e92c4%2F&mode=auto&sni=streamlive.portal-guard.com&alpn=h2&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2820%29%20%E2%AD%9041

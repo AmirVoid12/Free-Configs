@@ -21,12 +21,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HpvCfh7ogQXVzdHJhbGlhIOKUgiBCcmlzYmFuZSAoMikg
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HpvCfh7ogQXVzdHJhbGlhIOKUgiBCcmlzYmFuZSAoMykg4q2QNDMiLCAiYWRkIjogIjE1OC4xNzMuMTguMjA4IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vless://cc6d1712-d08a-4462-b468-772f3aa772d9@203.57.51.177:8443?type=ws&host=203.57.51.177&path=%2F&headerType=none#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20%E2%94%82%20Brisbane%20%284%29%20%E2%AD%9039
-
-vless://cc6d1712-d08a-4462-b468-772f3aa772d9@203.57.51.177:8443?type=ws&host=203.57.51.177&path=%2F#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20%E2%94%82%20Brisbane%20%285%29%20%E2%AD%9038
-
-vless://cc6d1712-d08a-4462-b468-772f3aa772d9@203.57.51.177:8443?type=ws&amp%3Bhost=203.57.51.177&amp%3Bpath=%2F#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20%E2%94%82%20Brisbane%20%286%29%20%E2%AD%9033
-
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HpvCfh7kgQXVzdHJpYSDilIIgVmllbm5hICgxKSDirZA0OSIsICJhZGQiOiAiODIuMTEwLjYwLjQyIiwgInBvcnQiOiAiMTEzNzEiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HpvCfh7kgQXVzdHJpYSDilIIgVmllbm5hICgyKSDirZA0OCIsICJhZGQiOiAiODIuMTEwLjYwLjQyIiwgInBvcnQiOiAiMTEzNzEiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
@@ -289,10 +283,6 @@ vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&s
 
 vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2815%29%20%E2%AD%9041
 
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.6.128:443?encryption=none&security=tls&type=xhttp&host=bc28780a.ferrin.uk&path=%2Ffi&mode=stream-one&sni=bc28780a.ferrin.uk&alpn=h2&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2816%29%20%E2%AD%9029
-
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.7:443?encryption=none&security=tls&type=xhttp&host=bc28780a.ferrin.uk&path=%2Ffi&mode=stream-one&sni=bc28780a.ferrin.uk&alpn=h2&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2817%29%20%E2%AD%9023
-
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hq/Cfh7cgRnJhbmNlIOKUgiBSb3ViYWl4ICgxKSDirZA1MCIsICJhZGQiOiAiNzkuMTM3Ljk5LjE4MyIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hq/Cfh7cgRnJhbmNlIOKUgiBSb3ViYWl4ICgyKSDirZA1MCIsICJhZGQiOiAiNDYuMTA1LjIyMi4xNTMiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
@@ -531,11 +521,7 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hr/Cfh7UgSmFwYW4g4pSCIEt5b3RvICgyKSDirZA0NSIs
 
 vless://8344360f-0349-4784-a19f-33fd92e89389@188.114.98.0:443?encryption=none&security=tls&type=grpc&host=sync.2ml.bid&serviceName=v3-direct&mode=gun&sni=sync.2ml.bid#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%E2%94%82%20Inzai%20%281%29%20%E2%AD%9045
 
-trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@lv.bloody-vpn.fun:443?security=tls&type=grpc&serviceName=reserve&sni=lv.bloody-vpn.fun&alpn=h2&fp=chrome#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%94%82%20Riga%20%281%29%20%E2%AD%9039
-
 vless://a7eb55b9-4309-4c82-a50b-913ea60afa58@api.ferrin.uk:443?encryption=none&security=tls&type=xhttp&path=%2Flv&mode=stream-one&sni=a7eb55b9.ferrin.uk&alpn=h2&fp=firefox#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%94%82%20Riga%20%282%29%20%E2%AD%9038
-
-vless://2ac8e704-85c5-4253-9a49-669fa5a102f7@lv.bloody-vpn.fun:443?encryption=none&security=tls&type=ws&path=%2Fvpn&sni=lv.bloody-vpn.fun#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%94%82%20Riga%20%283%29%20%E2%AD%9034
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HsvCfh74gTWFsYXlzaWEg4pSCIEt1YWxhIEx1bXB1ciAoMSkg4q2QMjYiLCAiYWRkIjogIjQ3LjI1MC4xMzUuMjQ0IiwgInBvcnQiOiAiMTAwMDAiLCAiaWQiOiAiYWVkYzY2YjgtOTlkNy00YTIxLTgzMTAtNjE4NzBlN2Y4NzBkIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICIiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
@@ -707,15 +693,11 @@ vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.56.117:8443?security=tls&type
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7EgUG9sYW5kIOKUgiBXYXJzYXcgKDE1KSDirZA0MyIsICJhZGQiOiAiODQuMjAuNC44NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vless://786a8581-f9a3-4511-826f-8de315de4e52@179.253.95.106:2053?security=tls&type=xhttp&host=streamlive.portal-guard.com&path=%2Fassets%2Fstream-7e92c4%2F&mode=auto&sni=streamlive.portal-guard.com&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2816%29%20%E2%AD%9042
-
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7EgUG9sYW5kIOKUgiBXYXJzYXcgKDE3KSDirZA0MSIsICJhZGQiOiAiODQuMjAuNC44NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7EgUG9sYW5kIOKUgiBXYXJzYXcgKDE4KSDirZA0MSIsICJhZGQiOiAiODQuMjAuNC44NCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.56.117:8443?security=tls&type=xhttp&path=%2Fconnect&sni=pl1.relayhub.icu&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2819%29%20%E2%AD%9041
-
-vless://932fc3dd-5fb7-439b-8a2f-22280fdcea86@179.253.95.181:2053?encryption=none&security=tls&type=xhttp&host=streamlive.portal-guard.com&path=%2Fassets%2Fstream-7e92c4%2F&mode=auto&sni=streamlive.portal-guard.com&alpn=h2&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2820%29%20%E2%AD%9041
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7kgUG9ydHVnYWwg4pSCIFBvcnRvICgxKSDirZA0NSIsICJhZGQiOiAiMTg1LjIyMi4yMDMuMTciLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
@@ -786,8 +768,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuPCfh6wgU2luZ2Fwb3JlIOKUgiBTaW5nYXBvcmUgKDE3
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuPCfh6wgU2luZ2Fwb3JlIOKUgiBTaW5nYXBvcmUgKDE4KSDirZA0MyIsICJhZGQiOiAiMTUuMjM1LjIxMi4xODQiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuPCfh6wgU2luZ2Fwb3JlIOKUgiBTaW5nYXBvcmUgKDE5KSDirZA0MyIsICJhZGQiOiAiMTQ5Ljg4LjEwNy40MSIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
-
-vless://4e45bb9e-df5c-430d-8204-d43b12ae528a@138.2.100.146:8443?encryption=none&security=none&type=ws&host=138.2.100.146&path=%2F#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%E2%94%82%20Kampong%20Loyang%20%281%29%20%E2%AD%9043
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuPCfh7AgU2xvdmFraWEg4pSCIEJyYXRpc2xhdmEgKDEpIOKtkDQ5IiwgImFkZCI6ICIxNzguODMuMTUwLjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
@@ -971,8 +951,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HufCfh7cgVHVya2V5IOKUgiBJc3RhbmJ1bCAoNSkg4q2Q
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HufCfh7cgVHVya2V5IOKUgiBJc3RhbmJ1bCAoNikg4q2QNDciLCAiYWRkIjogIjE2OC4yMjIuNjYuMTciLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
-vless://898c7d44-2d72-4074-1bfe-00c626fca338@game.celvixo.ir:2087?encryption=none&security=none&type=ws&host=cp.xelzano.ir&path=%2F#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%E2%94%82%20Istanbul%20%287%29%20%E2%AD%9034
-
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh6YgVWtyYWluZSDilIIgS3lpdiAoMSkg4q2QNDUiLCAiYWRkIjogIjE3OC45NC4yMzcuNiIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh6YgVWtyYWluZSDilIIgS3lpdiAoMikg4q2QNDUiLCAiYWRkIjogIjE3OC45NC4yMzcuNiIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
@@ -1022,10 +1000,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrPCfh6cgVW5pdGVkIEtpbmdkb20g4pSCIExvbmRvbiAo
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?type=tcp&path=%2F&headerType=none#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%E2%94%82%20London%20%2816%29%20%E2%AD%9044
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrPCfh6cgVW5pdGVkIEtpbmdkb20g4pSCIExvbmRvbiAoMTcpIOKtkDQ0IiwgImFkZCI6ICI4Ny44Mi42MS4xMjUiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
-
-vless://ac1b5675-ee9a-4501-82e9-49f1944d7aa0@192.9.150.46:443?type=ws&host=192.9.150.46#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%E2%94%82%20San%20Jose%20%281%29%20%E2%AD%9096
-
-vless://21c3e20d-f0e2-4d6c-b489-bc8801686fed@152.67.255.223:443?security=none&type=ws&path=%2F&sni=152.67.255.223#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%E2%94%82%20San%20Jose%20%282%29%20%E2%AD%9083
 
 vless://1439cc9b-8906-45fc-aff0-205df9826cdf@44.227.253.200:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dlnspu70n21dxyww3i8ka654tpw7fl9i5u5fwsx585nm1fg7m3ndp60rnobzbqgl0&sni=aws99-11a7.ir-learn.com&alpn=http%2F1.1&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%E2%94%82%20Boardman%20%281%29%20%E2%AD%9095
 

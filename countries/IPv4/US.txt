@@ -3,10 +3,6 @@
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 20 nodes exiting from United States
 # generated 2026-12-28 22:07 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://ac1b5675-ee9a-4501-82e9-49f1944d7aa0@192.9.150.46:443?type=ws&host=192.9.150.46#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%E2%94%82%20San%20Jose%20%281%29%20%E2%AD%9096
-
-vless://21c3e20d-f0e2-4d6c-b489-bc8801686fed@152.67.255.223:443?security=none&type=ws&path=%2F&sni=152.67.255.223#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%E2%94%82%20San%20Jose%20%282%29%20%E2%AD%9083
-
 vless://1439cc9b-8906-45fc-aff0-205df9826cdf@44.227.253.200:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dlnspu70n21dxyww3i8ka654tpw7fl9i5u5fwsx585nm1fg7m3ndp60rnobzbqgl0&sni=aws99-11a7.ir-learn.com&alpn=http%2F1.1&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%E2%94%82%20Boardman%20%281%29%20%E2%AD%9095
 
 vless://535dc4e2-6a46-423e-9dd8-256fbd31d1c6@aws27-a0b2.ir-learn.com:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60&sni=aws27-a0b2.ir-learn.com&alpn=http%2F1.1&fp=chrome&packetEncoding=xudp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%E2%94%82%20Boardman%20%282%29%20%E2%AD%9091
