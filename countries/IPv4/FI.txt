@@ -32,13 +32,3 @@ vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&s
 vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2814%29%20%E2%AD%9042
 
 vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2815%29%20%E2%AD%9042
-
-vless://4cb693b4-3d8e-43f3-858f-2e0bb0718a3a@91.215.43.248:443?encryption=none&security=tls&type=ws&path=%2Fgateway%2Fv1%2Fws%2F0b9a45f442be0384dc7d896585f0f588&sni=sand.my.kempekl.online&alpn=http%2F1.1&fp=ios#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2816%29%20%E2%AD%9035
-
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.6.128:443?encryption=none&security=tls&type=xhttp&host=bc28780a.ferrin.uk&path=%2Ffi&mode=stream-one&sni=bc28780a.ferrin.uk&alpn=h2&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2817%29%20%E2%AD%9034
-
-vless://4cb693b4-3d8e-43f3-858f-2e0bb0718a3a@91.215.43.248:443?encryption=none&security=tls&type=ws&path=%2Fgateway%2Fv1%2Fws%2F0b9a45f442be0384dc7d896585f0f588&sni=sand.my.kempekl.online&alpn=http%2F1.1&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2818%29%20%E2%AD%9034
-
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.4.34:443?encryption=none&security=tls&type=xhttp&host=bc28780a.ferrin.uk&path=%2Ffi&mode=stream-one&sni=bc28780a.ferrin.uk&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2819%29%20%E2%AD%9029
-
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?encryption=none&security=tls&type=xhttp&host=bc28780a.ferrin.uk&path=%2Ffi&mode=stream-one&sni=bc28780a.ferrin.uk&alpn=h2&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2820%29%20%E2%AD%9029

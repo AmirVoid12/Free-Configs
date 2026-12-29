@@ -3,4 +3,3 @@
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 1 nodes exiting from Russia
 # generated 2026-12-29 05:41 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://e006929e-f674-001a-adfb-7f02f72a25b1@171.22.138.4:18443?encryption=none&security=tls&type=xhttp&host=cdn.vmmeneger.space&path=%2Ftransport%2Fxhttp&mode=packet-up&sni=cdn.vmmeneger.space&extra=%7B%22scMaxEachPostBytes%22%3A%2232768-65536%22%2C%22scMinPostsIntervalMs%22%3A%220-1%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22uplinkHTTPMethod%22%3A%22POST%22%7D#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%E2%94%82%20Saint%20Petersburg%20%281%29%20%E2%AD%9037
