@@ -60,14 +60,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HpvCfh7kgQXVzdHJpYSDilIIgVmllbm5hICgxOSkg4q2Q
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HpvCfh7kgQXVzdHJpYSDilIIgVmllbm5hICgyMCkg4q2QNDYiLCAiYWRkIjogIjMxLjc3LjExNy4xNyIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vless://8d562809-fcba-4612-a8bb-e5e008c36112@134.17.14.102:443?encryption=none&security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fupload%2F8a3f1c5be24d2854&mode=stream-one&sni=byw-3.avito.business&alpn=h2&fp=firefox&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A%222%22%2C%22hKeepAlivePeriod%22%3A45%2C%22hMaxRequestTimes%22%3A%221200-1800%22%2C%22hMaxReusableSecs%22%3A%223600-6000%22%7D%2C%22noGRPCHeader%22%3Afalse%7D#%F0%9F%87%A7%F0%9F%87%BE%20Belarus%20%E2%94%82%20Minsk%20%281%29%20%E2%AD%9044
-
-vless://8d562809-fcba-4612-a8bb-e5e008c36112@134.17.14.124:443?encryption=none&security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fupload%2F8a3f1c5be24d2854&mode=stream-one&sni=byw-2.avito.business&alpn=h2&fp=firefox&extra=%7B#%F0%9F%87%A7%F0%9F%87%BE%20Belarus%20%E2%94%82%20Minsk%20%282%29%20%E2%AD%9044
-
-vless://8d562809-fcba-4612-a8bb-e5e008c36112@134.17.14.124:443?encryption=none&security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fupload%2F8a3f1c5be24d2854&mode=stream-one&sni=byw-2.avito.business&alpn=h2&fp=firefox&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A%222%22%2C%22hKeepAlivePeriod%22%3A45%2C%22hMaxRequestTimes%22%3A%221200-1800%22%2C%22hMaxReusableSecs%22%3A%223600-6000%22%7D%2C%22noGRPCHeader%22%3Afalse%7D#%F0%9F%87%A7%F0%9F%87%BE%20Belarus%20%E2%94%82%20Minsk%20%283%29%20%E2%AD%9042
-
-vless://8d562809-fcba-4612-a8bb-e5e008c36112@134.17.14.124:443?encryption=none&security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fupload%2F8a3f1c5be24d2854&mode=stream-one&sni=byw-2.avito.business&alpn=h2&fp=chrome&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A%222%22%2C%22hKeepAlivePeriod%22%3A45%2C%22hMaxRequestTimes%22%3A%221200-1800%22%2C%22hMaxReusableSecs%22%3A%223600-6000%22%7D%2C%22noGRPCHeader%22%3Afalse%7D#%F0%9F%87%A7%F0%9F%87%BE%20Belarus%20%E2%94%82%20Minsk%20%284%29%20%E2%AD%9042
-
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hp/Cfh6ogQmVsZ2l1bSDilIIgQnJ1c3NlbHMgKDEpIOKtkDQ5IiwgImFkZCI6ICI4Mi4xNTIuMTkyLjE4MyIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hp/Cfh6ogQmVsZ2l1bSDilIIgQnJ1c3NlbHMgKDIpIOKtkDQ5IiwgImFkZCI6ICI4Mi4xNTIuMTkyLjQ1IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
@@ -306,12 +298,6 @@ vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&s
 
 vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2815%29%20%E2%AD%9040
 
-vless://841c058b-4667-43ca-9b61-d6d8cb98b8f4@201.34.151.247:455?security=tls&type=grpc&serviceName=buratino&sni=s1.24buratino.ru&alpn=h2&fp=qq#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2816%29%20%E2%AD%9036
-
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.6.128:443?encryption=none&security=tls&type=xhttp&host=bc28780a.ferrin.uk&path=%2Ffi&mode=stream-one&sni=bc28780a.ferrin.uk&alpn=h2&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2817%29%20%E2%AD%9032
-
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.7:443?encryption=none&security=tls&type=xhttp&host=bc28780a.ferrin.uk&path=%2Ffi&mode=stream-one&sni=bc28780a.ferrin.uk&alpn=h2&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2818%29%20%E2%AD%9028
-
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hq/Cfh7cgRnJhbmNlIOKUgiBQYXJpcyAoMSkg4q2QNTAiLCAiYWRkIjogIjE3OC45My45MS44IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hq/Cfh7cgRnJhbmNlIOKUgiBQYXJpcyAoMikg4q2QNTAiLCAiYWRkIjogIjE3OC45My45MS4xNyIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
@@ -411,8 +397,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrfCfh7AgSG9uZyBLb25nIOKUgiBIb25nIEtvbmcgKDIp
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrfCfh7AgSG9uZyBLb25nIOKUgiBIb25nIEtvbmcgKDMpIOKtkDQ1IiwgImFkZCI6ICI4Ny44My4xNzEuOCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrfCfh7AgSG9uZyBLb25nIOKUgiBIb25nIEtvbmcgKDQpIOKtkDQxIiwgImFkZCI6ICIxNTEuMjQ3LjQ0LjYiLCAicG9ydCI6ICIxMTM3MSIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogIm5vbmUiLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
-
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrfCfh7AgSG9uZyBLb25nIOKUgiBIb25nIEtvbmcgKDUpIOKtkDQxIiwgImFkZCI6ICIxNTYuMjI2LjE2OS4zNiIsICJwb3J0IjogIjEyNzUzIiwgImlkIjogImU5Yjc5NzZmLTQ0YzctNDdjMi05OGNiLTQ3MTQ4MWEwMjJkYiIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAid3MiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiaGsyLmtrZ2V6aS5jbG91ZG5zLmJlIiwgInBhdGgiOiAiL2FkZmF2dmF3ZCIsICJ0bHMiOiAiIiwgInNuaSI6ICJoazIua2tnZXppLmNsb3VkbnMuYmUiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrfCfh7AgSG9uZyBLb25nIOKUgiBIb25nIEtvbmcgKDYpIOKtkDM5IiwgImFkZCI6ICIxNTEuMjQ3LjQ0LjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
@@ -726,8 +710,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7EgUG9sYW5kIOKUgiBXYXJzYXcgKDExKSDirZA0
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7EgUG9sYW5kIOKUgiBXYXJzYXcgKDEyKSDirZA0NCIsICJhZGQiOiAiMTc4Ljk1LjIyNC44IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
-vless://d78cfeb8-5286-4d0e-8fa8-96c0bd173a24@179.253.95.188:2053?encryption=none&security=tls&type=xhttp&host=streamlive.portal-guard.com&path=%2Fassets%2Fstream-7e92c4%2F&mode=auto&sni=streamlive.portal-guard.com&alpn=h2&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2813%29%20%E2%AD%9042
-
 vless://803f82ac-82e6-46e1-9eec-845324aa63c6@179.253.95.160:2053?security=tls&type=xhttp&host=streamlive.portal-guard.com&path=%2Fassets%2Fstream-7e92c4%2F&mode=auto&sni=streamlive.portal-guard.com&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2814%29%20%E2%AD%9040
 
 vless://803f82ac-82e6-46e1-9eec-845324aa63c6@179.253.95.160:2053?encryption=none&security=tls&type=xhttp&path=%2Fassets%2Fstream-7e92c4%2F&mode=auto&sni=streamlive.portal-guard.com&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2815%29%20%E2%AD%9037
@@ -737,8 +719,6 @@ vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?encryption=none&sec
 vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?encryption=none&security=tls&type=ws&host=pl01.importmsk.org&path=%2Fapi%2Fv2%2Fstream&sni=pl01.importmsk.org&alpn=http%2F1.1&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2817%29%20%E2%AD%9036
 
 vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?security=tls&type=ws&host=pl01.importmsk.org&path=%2Fapi%2Fv2%2Fstream&sni=pl01.importmsk.org&alpn=http%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2818%29%20%E2%AD%9036
-
-vless://925a00dc-07cc-4c03-b6b5-fe7a58305f06@L1.abol.ahbpanel.ir:8080?encryption=none&security=none&type=ws&host=L1.abol.ahbpanel.ir&path=%2Fws#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2819%29%20%E2%AD%9035
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7kgUG9ydHVnYWwg4pSCIExpc2JvbiAoMSkg4q2QNDYiLCAiYWRkIjogIjE4NS4yMzEuMjMzLjE0NiIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogImZpcmVmb3gifQ==
 

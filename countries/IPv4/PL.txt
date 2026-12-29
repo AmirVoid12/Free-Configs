@@ -27,8 +27,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7EgUG9sYW5kIOKUgiBXYXJzYXcgKDExKSDirZA0
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7EgUG9sYW5kIOKUgiBXYXJzYXcgKDEyKSDirZA0NCIsICJhZGQiOiAiMTc4Ljk1LjIyNC44IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
 
-vless://d78cfeb8-5286-4d0e-8fa8-96c0bd173a24@179.253.95.188:2053?encryption=none&security=tls&type=xhttp&host=streamlive.portal-guard.com&path=%2Fassets%2Fstream-7e92c4%2F&mode=auto&sni=streamlive.portal-guard.com&alpn=h2&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2813%29%20%E2%AD%9042
-
 vless://803f82ac-82e6-46e1-9eec-845324aa63c6@179.253.95.160:2053?security=tls&type=xhttp&host=streamlive.portal-guard.com&path=%2Fassets%2Fstream-7e92c4%2F&mode=auto&sni=streamlive.portal-guard.com&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2814%29%20%E2%AD%9040
 
 vless://803f82ac-82e6-46e1-9eec-845324aa63c6@179.253.95.160:2053?encryption=none&security=tls&type=xhttp&path=%2Fassets%2Fstream-7e92c4%2F&mode=auto&sni=streamlive.portal-guard.com&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2815%29%20%E2%AD%9037
@@ -38,5 +36,3 @@ vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?encryption=none&sec
 vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?encryption=none&security=tls&type=ws&host=pl01.importmsk.org&path=%2Fapi%2Fv2%2Fstream&sni=pl01.importmsk.org&alpn=http%2F1.1&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2817%29%20%E2%AD%9036
 
 vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?security=tls&type=ws&host=pl01.importmsk.org&path=%2Fapi%2Fv2%2Fstream&sni=pl01.importmsk.org&alpn=http%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2818%29%20%E2%AD%9036
-
-vless://925a00dc-07cc-4c03-b6b5-fe7a58305f06@L1.abol.ahbpanel.ir:8080?encryption=none&security=none&type=ws&host=L1.abol.ahbpanel.ir&path=%2Fws#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%94%82%20Warsaw%20%2819%29%20%E2%AD%9035

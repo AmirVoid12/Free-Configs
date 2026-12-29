@@ -32,9 +32,3 @@ vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&s
 vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2814%29%20%E2%AD%9041
 
 vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?encryption=none&security=tls&type=xhttp&host=fi2.detectivegame.world&path=%2Fxh&mode=auto&sni=fi2.detectivegame.world&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2815%29%20%E2%AD%9040
-
-vless://841c058b-4667-43ca-9b61-d6d8cb98b8f4@201.34.151.247:455?security=tls&type=grpc&serviceName=buratino&sni=s1.24buratino.ru&alpn=h2&fp=qq#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2816%29%20%E2%AD%9036
-
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.6.128:443?encryption=none&security=tls&type=xhttp&host=bc28780a.ferrin.uk&path=%2Ffi&mode=stream-one&sni=bc28780a.ferrin.uk&alpn=h2&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2817%29%20%E2%AD%9032
-
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.7:443?encryption=none&security=tls&type=xhttp&host=bc28780a.ferrin.uk&path=%2Ffi&mode=stream-one&sni=bc28780a.ferrin.uk&alpn=h2&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2818%29%20%E2%AD%9028
