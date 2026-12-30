@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-30 13:53 UTC",
-  "total_configs": 554,
+  "total_configs": 553,
   "countries": [
     {
       "code": "AR",
@@ -342,8 +342,8 @@
       "code": "TR",
       "name": "Turkey",
       "flag": "🇹🇷",
-      "nodes": 7,
-      "configs": 7,
+      "nodes": 6,
+      "configs": 6,
       "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/TR.txt"
     },
     {
