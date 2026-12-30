@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-30 21:20 UTC",
-  "total_configs": 554,
+  "total_configs": 553,
   "countries": [
     {
       "code": "AR",
@@ -182,7 +182,7 @@
       "code": "JP",
       "name": "Japan",
       "flag": "🇯🇵",
-      "nodes": 20,
+      "nodes": 21,
       "configs": 21,
       "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/JP.txt"
     },
@@ -198,8 +198,8 @@
       "code": "LV",
       "name": "Latvia",
       "flag": "🇱🇻",
-      "nodes": 3,
-      "configs": 3,
+      "nodes": 2,
+      "configs": 2,
       "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/LV.txt"
     },
     {
