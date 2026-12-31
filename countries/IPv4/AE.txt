@@ -1,5 +1,0 @@
-#profile-title: 🇦🇪 AmirVoid12 | United Arab Emirates | PattNG / PattN
-#profile-update-interval: 1
-#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from United Arab Emirates
-# generated 2026-12-31 01:47 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
