@@ -19,11 +19,7 @@ vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@34.255.236.200:443?encryption=none&
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrvCfh6ogSXJlbGFuZCDilIIgRHVibGluICg4KSDirZA0NiIsICJhZGQiOiAiMTUxLjI0NS4xNDkuMTUiLCAicG9ydCI6ICIxMTM3MSIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrvCfh6ogSXJlbGFuZCDilIIgRHVibGluICg5KSDirZA0NiIsICJhZGQiOiAiMTUxLjI0NS4xNDkuOCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
-
 vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@34.255.236.200:443?encryption=none&security=tls&type=ws&host=aws23-5f99.ir-learn.com&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&sni=aws23-5f99.ir-learn.com&alpn=http%2F1.1#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%E2%94%82%20Dublin%20%2810%29%20%E2%AD%9045
-
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrvCfh6ogSXJlbGFuZCDilIIgRHVibGluICgxMSkg4q2QNDUiLCAiYWRkIjogIjE1MS4yNDUuMTQ5LjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
 
 vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@aws23-5f99.ir-learn.com:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&sni=aws23-5f99.ir-learn.com#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%E2%94%82%20Dublin%20%2812%29%20%E2%AD%9045
 
@@ -34,5 +30,3 @@ vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?encryption=none&s
 vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@aws23-5f99.ir-learn.com:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&sni=aws23-5f99.ir-learn.com&alpn=http%2F1.1&fp=chrome#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%E2%94%82%20Dublin%20%2815%29%20%E2%AD%9043
 
 vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@aws23-5f99.ir-learn.com:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&sni=aws23-5f99.ir-learn.com&alpn=http%2F1.1&fp=chrome&packetEncoding=xudp#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%E2%94%82%20Dublin%20%2816%29%20%E2%AD%9035
-
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrvCfh6ogSXJlbGFuZCDilIIgRHVibGluICgxNykg4q2QMzEiLCAiYWRkIjogIjE1MS4yNDUuMTQ5LjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
