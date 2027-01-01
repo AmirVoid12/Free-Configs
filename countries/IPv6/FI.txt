@@ -1,6 +1,0 @@
-#profile-title: 🇫🇮 AmirVoid12 | Finland | PattNG / PattN
-#profile-update-interval: 1
-#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 1 nodes exiting from Finland
-# generated 2027-01-01 01:59 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://cd174603-9b7b-4903-9a39-eca81b5000f8@[2a06:98c1:3120::7]:443?encryption=mlkem768x25519plus.native.0rtt.Qj4JW1rSiOMfJjdlSX5r3uzv4Axf2DsLt5wP1YmSYhI&security=tls&type=xhttp&host=uk-tunned.nexavps.ir&path=%2Fxh&mode=packet-up&sni=uk-tunned.nexavps.ir&alpn=h2&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0&flow=xtls-rprx-vision&extra=%7B%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%7D%7D#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%94%82%20Helsinki%20%2819%29%20%E2%AD%9037%20%C2%B7%20IPv6
