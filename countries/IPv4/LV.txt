@@ -1,14 +1,8 @@
 #profile-title: 🇱🇻 AmirVoid12 | Latvia | PattNG / PattN
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 5 nodes exiting from Latvia
-# generated 2026-12-31 10:11 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@lv.bloody-vpn.fun:443?security=tls&type=grpc&serviceName=reserve&sni=lv.bloody-vpn.fun&alpn=h2&fp=chrome#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%94%82%20Riga%20%281%29%20%E2%AD%9049
+# 2 nodes exiting from Latvia
+# generated 2027-01-01 01:59 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://2ac8e704-85c5-4253-9a49-669fa5a102f7@lv.bloody-vpn.fun:443?encryption=none&security=tls&type=ws&path=%2Fvpn&sni=lv.bloody-vpn.fun#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%94%82%20Riga%20%281%29%20%E2%AD%9044
 
-vless://2ac8e704-85c5-4253-9a49-669fa5a102f7@lv.bloody-vpn.fun:443?encryption=none&security=tls&type=ws&path=%2Fvpn&sni=lv.bloody-vpn.fun#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%94%82%20Riga%20%282%29%20%E2%AD%9043
-
-vless://c41d4411-a8d7-4ac4-83ed-4f0398f171ed@31.76.104.19:2083?security=tls&type=ws&path=%2Fvless-ws&sni=onecloudstream.com&fp=chrome&headerType=none#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%94%82%20Riga%20%283%29%20%E2%AD%9043
-
-trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?security=tls&type=grpc&serviceName=reserve&sni=lv.bloody-vpn.fun&alpn=h2&fp=chrome#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%94%82%20Riga%20%284%29%20%E2%AD%9040
-
-vless://c41d4411-a8d7-4ac4-83ed-4f0398f171ed@31.76.104.19:2083?security=tls&type=ws&path=%2Fvless-ws&sni=onecloudstream.com&fp=firefox&packetEncoding=none#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%94%82%20Riga%20%285%29%20%E2%AD%9036
+trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?security=tls&type=grpc&serviceName=reserve&sni=lv.bloody-vpn.fun&alpn=h2&fp=chrome#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%94%82%20Riga%20%282%29%20%E2%AD%9042

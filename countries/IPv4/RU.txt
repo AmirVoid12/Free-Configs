@@ -1,0 +1,12 @@
+#profile-title: 🇷🇺 AmirVoid12 | Russia | PattNG / PattN
+#profile-update-interval: 1
+#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
+# 4 nodes exiting from Russia
+# generated 2027-01-01 01:59 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+vless://68e18236-7c1d-4649-b7a1-34a530e50b16@193.111.204.15:8444?encryption=none&security=tls&type=xhttp&host=ru-370-ebky.tunel-to-russia.site&path=%2Fxh&mode=auto&sni=ru-370-ebky.tunel-to-russia.site&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%E2%94%82%20Moscow%20%281%29%20%E2%AD%9039
+
+vless://68e18236-7c1d-4649-b7a1-34a530e50b16@185.126.66.103:8444?encryption=none&security=tls&type=xhttp&host=ru-366-72e2.tunel-to-russia.site&path=%2Fxh&mode=auto&sni=ru-366-72e2.tunel-to-russia.site&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%E2%94%82%20Moscow%20%282%29%20%E2%AD%9036
+
+vless://68e18236-7c1d-4649-b7a1-34a530e50b16@185.126.66.103:8444?security=tls&type=xhttp&path=%2Fxh&sni=ru-366-72e2.tunel-to-russia.site&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%E2%94%82%20Moscow%20%283%29%20%E2%AD%9036
+
+vless://68e18236-7c1d-4649-b7a1-34a530e50b16@185.126.66.103:8444?security=tls&type=xhttp&host=ru-366-72e2.tunel-to-russia.site&path=%2Fxh&mode=auto&sni=ru-366-72e2.tunel-to-russia.site&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%E2%94%82%20Moscow%20%284%29%20%E2%AD%9034
