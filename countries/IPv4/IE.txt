@@ -19,8 +19,4 @@ vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@34.255.236.200:443?security=tls&typ
 
 vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@aws23-5f99.ir-learn.com:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&sni=aws23-5f99.ir-learn.com&alpn=http%2F1.1&fp=chrome&packetEncoding=xudp#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%E2%94%82%20Dublin%20%288%29%20%E2%AD%9039
 
-vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@aws23-5f99.ir-learn.com:443?encryption=none&security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&sni=aws23-5f99.ir-learn.com&fp=chrome#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%E2%94%82%20Dublin%20%289%29%20%E2%AD%9034
-
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrvCfh6ogSXJlbGFuZCDilIIgRHVibGluICgxMCkg4q2QMzEiLCAiYWRkIjogIjE1MS4yNDUuMTQ5LjE3IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
-
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrvCfh6ogSXJlbGFuZCDilIIgRHVibGluICgxMSkg4q2QMjciLCAiYWRkIjogIjE1MS4yNDUuMTQ5LjgiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
