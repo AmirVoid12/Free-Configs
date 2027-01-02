@@ -17,8 +17,6 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrPCfh6cgVW5pdGVkIEtpbmdkb20g4pSCIExvbmRvbiAo
 
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&type=tcp&sni=57.129.131.200#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%E2%94%82%20London%20%287%29%20%E2%AD%9044
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrPCfh6cgVW5pdGVkIEtpbmdkb20g4pSCIExvbmRvbiAoOCkg4q2QNDIiLCAiYWRkIjogIjg3LjgyLjYxLjYiLCAicG9ydCI6ICIxMTM3MSIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
-
 vless://dc928b4f-eb57-4323-922f-431402cfb5b6@aws22-55f9.ir-learn.com:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dkpstb9kellqitkw6ozatix4tljfm503fbha83r6ei3jcc7me00zz1p285s2kphdj&sni=aws22-55f9.ir-learn.com&alpn=http%2F1.1&fp=chrome#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%E2%94%82%20London%20%289%29%20%E2%AD%9042
 
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrPCfh6cgVW5pdGVkIEtpbmdkb20g4pSCIExvbmRvbiAoMTApIOKtkDQyIiwgImFkZCI6ICIzOC4xMTQuMTIwLjEwMCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
