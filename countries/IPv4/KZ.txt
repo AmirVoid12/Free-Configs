@@ -1,8 +1,0 @@
-#profile-title: 🇰🇿 AmirVoid12 | Kazakhstan | PattNG / PattN
-#profile-update-interval: 1
-#profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
-# 3 nodes exiting from Kazakhstan
-# generated 2027-01-02 02:00 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&type=tcp&path=%2F&sni=kz1.yndx-game.com&fp=chrome&flow=xtls-rprx-vision&headerType=none#%F0%9F%87%B0%F0%9F%87%BF%20Kazakhstan%20%E2%94%82%20Almaty%20%281%29%20%E2%AD%9038
-
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?encryption=none&security=tls&type=tcp&sni=kz1.yndx-game.com&alpn=h2%2Chttp%2F1.1&fp=chrome&flow=xtls-rprx-vision&headerType=none#%F0%9F%87%B0%F0%9F%87%BF%20Kazakhstan%20%E2%94%82%20Almaty%20%282%29%20%E2%AD%9031

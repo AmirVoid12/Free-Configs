@@ -2,9 +2,9 @@
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/AmirVoid12/Free-Configs
 # 3 nodes exiting from Latvia
-# generated 2027-01-02 02:00 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+# generated 2027-01-02 10:02 UTC -- every country: https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
 trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@lv.bloody-vpn.fun:443?security=tls&type=grpc&serviceName=reserve&sni=lv.bloody-vpn.fun&alpn=h2&fp=chrome#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%94%82%20Riga%20%281%29%20%E2%AD%9051
 
 trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?security=tls&type=grpc&serviceName=reserve&sni=lv.bloody-vpn.fun&alpn=h2&fp=chrome#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%94%82%20Riga%20%282%29%20%E2%AD%9046
 
-vless://2ac8e704-85c5-4253-9a49-669fa5a102f7@lv.bloody-vpn.fun:443?encryption=none&security=tls&type=ws&path=%2Fvpn&sni=lv.bloody-vpn.fun#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%94%82%20Riga%20%283%29%20%E2%AD%9044
+vless://2ac8e704-85c5-4253-9a49-669fa5a102f7@lv.bloody-vpn.fun:443?encryption=none&security=tls&type=ws&path=%2Fvpn&sni=lv.bloody-vpn.fun#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%94%82%20Riga%20%283%29%20%E2%AD%9042
